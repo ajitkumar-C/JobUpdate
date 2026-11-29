@@ -1,5 +1,22 @@
 [
   {
+    "id": "tripura-cau-cf-senior-research-fellow",
+    "title": "CAU-CF Recruitment 2026 – Senior Research Fellow Posts",
+    "shortInfo": "CAU-CF has announced notification for Senior Research Fellow posts. Required qualification: M.Sc, M.Phil / Ph.D. Last date to apply: 10-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "10-12-26",
+    "officialWebsite": "https://cau.ac.in/wp-content/uploads/2026/11/Notification-1.pdf",
+    "notificationLink": "https://cau.ac.in/wp-content/uploads/2026/11/Notification-1.pdf",
+    "applyOnlineLink": "https://cau.ac.in/wp-content/uploads/2026/11/Notification-1.pdf",
+    "state": "Tripura",
+    "stateCode": "tripura",
+    "scrapedAt": "2026-11-29"
+  },
+  {
     "id": "tripura-tpgl-chief-financial-officer-cfo-cum-company-secretary-",
     "title": "TPGL Recruitment 2026 – Chief Financial Officer (CFO) cum Company Secretary (CS) Posts",
     "shortInfo": "TPGL has announced notification for Chief Financial Officer (CFO) cum Company Secretary (CS) posts. Required qualification: ICWA, Company Secretary, Chartered Accountant. Last date to apply: 10-12-26.",
@@ -14,7 +31,7 @@
     "applyOnlineLink": "https://tsecl.in/sites/default/files/2026-10/Advertisement%20for%20the%20post%20of%20CFO-cum-CS%20in%20TPGL.pdf",
     "state": "Tripura",
     "stateCode": "tripura",
-    "scrapedAt": "2026-11-28"
+    "scrapedAt": "2026-11-29"
   },
   {
     "id": "tripura-nit agartala-more-field-assistant-project-associate",
@@ -31,7 +48,7 @@
     "applyOnlineLink": "https://nita.ac.in/MO_13-11-2026_Advt-Staff-GK-MHSS-Nov26_admin.pdf",
     "state": "Tripura",
     "stateCode": "tripura",
-    "scrapedAt": "2026-11-28"
+    "scrapedAt": "2026-11-29"
   },
   {
     "id": "tripura-iocl eastern region-technician-apprentice-trade-apprentice-other-posts",
@@ -48,7 +65,7 @@
     "applyOnlineLink": "https://nats.education.gov.in/student_register.php",
     "state": "Tripura",
     "stateCode": "tripura",
-    "scrapedAt": "2026-11-28",
+    "scrapedAt": "2026-11-29",
     "fees": [
       {
         "category": "Fee",
@@ -385,7 +402,7 @@
     "applyOnlineLink": "https://nita.ac.in/MO_10-11-2026_CampusDoctor-Nov26_admin.pdf",
     "state": "Tripura",
     "stateCode": "tripura",
-    "scrapedAt": "2026-11-28"
+    "scrapedAt": "2026-11-29"
   },
   {
     "id": "tripura-ongc-apprentices-last-date-extended-",
@@ -402,7 +419,7 @@
     "applyOnlineLink": "https://nats.education.gov.in",
     "state": "Tripura",
     "stateCode": "tripura",
-    "scrapedAt": "2026-11-28",
+    "scrapedAt": "2026-11-29",
     "fees": [],
     "dates": [
       {
@@ -753,7 +770,7 @@
     "applyOnlineLink": "https://recruitment.industriestripura.in/",
     "state": "Tripura",
     "stateCode": "tripura",
-    "scrapedAt": "2026-11-28",
+    "scrapedAt": "2026-11-29",
     "fees": [
       {
         "category": "All Candidates",
@@ -819,6 +836,6 @@
     "applyOnlineLink": "https://tsecl.in/sites/default/files/2026-10/Advertisement%20for%20the%20post%20of%20General%20Manager%20(Human%20Resource)%20in%20TPGL.pdf",
     "state": "Tripura",
     "stateCode": "tripura",
-    "scrapedAt": "2026-11-28"
+    "scrapedAt": "2026-11-29"
   }
 ]

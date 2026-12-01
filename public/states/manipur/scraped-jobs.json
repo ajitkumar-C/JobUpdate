@@ -1,5 +1,151 @@
 [
   {
+    "id": "manipur-svnirtar-deo-nurse-special-educator-social-worker-amp-other",
+    "title": "SVNIRTAR Recruitment 2026 – DEO, Nurse, Special Educator, Social Worker &amp; Other Posts",
+    "shortInfo": "SVNIRTAR has announced notification for DEO, Nurse, Special Educator, Social Worker &amp; Other posts. Required qualification: 10th, Degree, D.Ed/B.Ed, MA, Diploma, BPT, M.Phil. Last date to apply: 30-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "75",
+    "lastDate": "30-12-26",
+    "officialWebsite": "https://svnirtar.nic.in",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ee8fe9093fbbb687bef15a38facc44d2/uploads/2026/11/202611301356947385.pdf",
+    "applyOnlineLink": "https://recruitment.svnirtar.in/",
+    "state": "Manipur",
+    "stateCode": "manipur",
+    "scrapedAt": "2026-12-01",
+    "fees": [
+      {
+        "category": "General/OBC/EWS",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "SC/ST",
+        "fee": "Rs. 250/-"
+      },
+      {
+        "category": "PwD",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "30/11/2026"
+      },
+      {
+        "event": "Online Application Link Activation",
+        "date": "01/12/2026"
+      },
+      {
+        "event": "Last Date for Online Application",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Last Date for Receipt of Hard Copy",
+        "date": "14/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Clinical Psychologist / Rehabilitation Psychologist (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Occupational Therapist (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Audiologist and Speech Language Pathologist - ASLP (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Early Interventionist (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Special Educator (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physiotherapist (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Nurse (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Social Worker (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Activity Teacher (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Trained Caregivers (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Data Entry Operator (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Aya/Cleaner (Outsourced)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website https://svnirtar.nic.in or https://recruitment.svnirtar.in.",
+      "The online application link will be activated on 01.12.2026 after 05:00 PM.",
+      "Fill in the online application form with all required details.",
+      "Pay the application fee online through the payment gateway available on the portal (General/OBC/EWS: Rs.500/-; SC/ST: Rs.250/-; PwD: Exempted).",
+      "Upload all required documents.",
+      "Submit the online application before 30.12.2026.",
+      "Take a printout of the online generated application and send the hard copy along with self-attested copies of relevant documents to: The Director, SVNIRTAR, Olatpur, Post: Bairoi, Dist.: Cuttack, Odisha, PIN: 754010 on or before 14.01.2027.",
+      "The envelope should be superscribed with “Application for the post of ………………………”.",
+      "Candidates applying for multiple posts must submit separate applications with separate fees for each post."
+    ]
+  },
+  {
     "id": "manipur-manipur university-junior-research-fellow",
     "title": "Manipur University Recruitment 2026 – Junior Research Fellow Posts",
     "shortInfo": "Manipur University has announced notification for Junior Research Fellow posts. Required qualification: M.Sc, M.Phil / Ph.D. Last date to apply: 05-12-26.",
@@ -14,7 +160,7 @@
     "applyOnlineLink": "https://www.manipuruniv.ac.in/upload/recruitmentDBTbotany23nov2026.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "manipur-cau-osd-works-",
@@ -31,7 +177,7 @@
     "applyOnlineLink": "https://cau.ac.in/wp-content/uploads/2026/11/osd_works_2.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "manipur-ibsd-scientist-c-scientist-d-and-more",
@@ -48,7 +194,7 @@
     "applyOnlineLink": "https://ibsd.gov.in/notice-tender-vacancy/job-portal",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "manipur-iocl eastern region-technician-apprentice-trade-apprentice-other-posts",
@@ -65,7 +211,7 @@
     "applyOnlineLink": "https://nats.education.gov.in/student_register.php",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-11-30",
+    "scrapedAt": "2026-12-01",
     "fees": [
       {
         "category": "Fee",
@@ -388,91 +534,6 @@
     ]
   },
   {
-    "id": "manipur-manipur agriculture department-block-technology-manager-btm-assistant-technology-",
-    "title": "Manipur Agriculture Department Recruitment 2026 – Block Technology Manager (BTM), Assistant Technology Manager (ATM) Posts",
-    "shortInfo": "Manipur Agriculture Department has announced notification for Block Technology Manager (BTM), Assistant Technology Manager (ATM) posts. Required qualification: Graduate / PG (Agri / Allied Sector) + Computer. Last date to apply: 26-11-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "138",
-    "lastDate": "26-11-26",
-    "officialWebsite": "https://agrimanipur.mn.gov.in",
-    "notificationLink": "https://agrimanipur.mn.gov.in/wp-content/uploads/2026/11/Recruitment.pdf",
-    "applyOnlineLink": "https://agrimanipurrecruitment.com/",
-    "state": "Manipur",
-    "stateCode": "manipur",
-    "scrapedAt": "2026-11-30",
-    "fees": [
-      {
-        "category": "UR Candidates",
-        "fee": "Rs. 800"
-      },
-      {
-        "category": "ST/SC/OBC Candidates",
-        "fee": "Rs. 500"
-      },
-      {
-        "category": "PwD Candidates",
-        "fee": "Exempted"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Date of Notification",
-        "date": "05/11/2026"
-      },
-      {
-        "event": "Date of Issue of Online Form",
-        "date": "06/11/2026"
-      },
-      {
-        "event": "Last Date of Submission of Online Form",
-        "date": "26/11/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Block Technology Manager (BTM)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Assistant Technology Manager (ATM)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official website of the Department of Agriculture, Government of Manipur.",
-      "Fill in the online application form in the prescribed format within the stipulated period.",
-      "Pay the prescribed processing fee online: Rs. 800 for UR candidates, Rs. 500 for ST/SC/OBC candidates. PwD candidates are exempted from the fee.",
-      "Submit the application form online before the last date i.e., 26th November 2026.",
-      "Keep a copy of the submitted application for future reference."
-    ]
-  },
-  {
-    "id": "manipur-manipur agriculture department-assistant-technology-manager-atm-block-technology-",
-    "title": "Manipur Agriculture Department Recruitment 2026 – Assistant Technology Manager (ATM), Block Technology Manager (BTM) Posts",
-    "shortInfo": "Manipur Agriculture Department has announced notification for Assistant Technology Manager (ATM), Block Technology Manager (BTM) posts. Required qualification: Post Graduate, M.Phil / Ph.D, Graduate. Last date to apply: 26-11-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "2",
-    "lastDate": "26-11-26",
-    "officialWebsite": "https://agrimanipurrecruitment.com/",
-    "notificationLink": "https://agrimanipurrecruitment.com/",
-    "applyOnlineLink": "https://agrimanipurrecruitment.com/",
-    "state": "Manipur",
-    "stateCode": "manipur",
-    "scrapedAt": "2026-11-30"
-  },
-  {
     "id": "manipur-rims-assistant-professor",
     "title": "RIMS Recruitment 2026 – Assistant Professor Posts",
     "shortInfo": "RIMS has announced notification for Assistant Professor posts. Required qualification: M.Ed, M.Phil / Ph.D, Diploma, MBBS. Last date to apply: 30-11-26.",
@@ -487,6 +548,6 @@
     "applyOnlineLink": "https://rims.edu.in/rimsman/wp-content/uploads/Advt-AP-22-10-2026.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   }
 ]

@@ -1,5 +1,168 @@
 [
   {
+    "id": "jharkhand-svnirtar-deo-nurse-special-educator-social-worker-amp-other",
+    "title": "SVNIRTAR Recruitment 2026 – DEO, Nurse, Special Educator, Social Worker &amp; Other Posts",
+    "shortInfo": "SVNIRTAR has announced notification for DEO, Nurse, Special Educator, Social Worker &amp; Other posts. Required qualification: 10th, Degree, D.Ed/B.Ed, MA, Diploma, BPT, M.Phil. Last date to apply: 30-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "75",
+    "lastDate": "30-12-26",
+    "officialWebsite": "https://svnirtar.nic.in",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ee8fe9093fbbb687bef15a38facc44d2/uploads/2026/11/202611301356947385.pdf",
+    "applyOnlineLink": "https://recruitment.svnirtar.in/",
+    "state": "Jharkhand",
+    "stateCode": "jharkhand",
+    "scrapedAt": "2026-12-01",
+    "fees": [
+      {
+        "category": "General/OBC/EWS",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "SC/ST",
+        "fee": "Rs. 250/-"
+      },
+      {
+        "category": "PwD",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "30/11/2026"
+      },
+      {
+        "event": "Online Application Link Activation",
+        "date": "01/12/2026"
+      },
+      {
+        "event": "Last Date for Online Application",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Last Date for Receipt of Hard Copy",
+        "date": "14/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Clinical Psychologist / Rehabilitation Psychologist (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Occupational Therapist (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Audiologist and Speech Language Pathologist - ASLP (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Early Interventionist (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Special Educator (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physiotherapist (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Nurse (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Social Worker (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Activity Teacher (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Trained Caregivers (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Data Entry Operator (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Aya/Cleaner (Outsourced)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website https://svnirtar.nic.in or https://recruitment.svnirtar.in.",
+      "The online application link will be activated on 01.12.2026 after 05:00 PM.",
+      "Fill in the online application form with all required details.",
+      "Pay the application fee online through the payment gateway available on the portal (General/OBC/EWS: Rs.500/-; SC/ST: Rs.250/-; PwD: Exempted).",
+      "Upload all required documents.",
+      "Submit the online application before 30.12.2026.",
+      "Take a printout of the online generated application and send the hard copy along with self-attested copies of relevant documents to: The Director, SVNIRTAR, Olatpur, Post: Bairoi, Dist.: Cuttack, Odisha, PIN: 754010 on or before 14.01.2027.",
+      "The envelope should be superscribed with “Application for the post of ………………………”.",
+      "Candidates applying for multiple posts must submit separate applications with separate fees for each post."
+    ]
+  },
+  {
+    "id": "jharkhand-sameti jharkhand-deputy-director-faculty",
+    "title": "SAMETI Jharkhand Recruitment 2026 – Deputy Director / Faculty Posts",
+    "shortInfo": "SAMETI Jharkhand has announced notification for Deputy Director / Faculty posts. Required qualification: PG. Last date to apply: 15-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "6",
+    "lastDate": "15-12-26",
+    "officialWebsite": "https://sameti.org/EOI/2026-27/req/Advertisement.pdf",
+    "notificationLink": "https://sameti.org/EOI/2026-27/req/Advertisement.pdf",
+    "applyOnlineLink": "https://sameti.org/EOI/2026-27/req/Advertisement.pdf",
+    "state": "Jharkhand",
+    "stateCode": "jharkhand",
+    "scrapedAt": "2026-12-01"
+  },
+  {
     "id": "jharkhand-iiit ranchi-placement-senior-consultant-training-amp-more",
     "title": "IIIT Ranchi Recruitment 2026 – Placement, Senior Consultant Training &amp; More Posts",
     "shortInfo": "IIIT Ranchi has announced notification for Placement, Senior Consultant Training &amp; More posts. Required qualification: MBA / PGDM, M.Phil / Ph.D, B.Tech / B.E. Last date to apply: 18-12-26.",
@@ -14,7 +177,7 @@
     "applyOnlineLink": "https://iiitranchi.ac.in/docs/updates/Advt_TAP_Cell_271126.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-csir-nml-technician-apprentice-graduate-apprentice",
@@ -31,7 +194,7 @@
     "applyOnlineLink": "https://nml.res.in/sites/default/files/Advt%20of%20Apprentice%20052026_0.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-palamau district court-member-secretary",
@@ -48,7 +211,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec05845f3cb43a07259b2e4724dfa5c5/uploads/2026/11/2026112875.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-niamt-guest-faculty",
@@ -65,7 +228,7 @@
     "applyOnlineLink": "https://niamt.ac.in/WriteReadData/Advt-EE-Faculty-27112026.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-jharkhand finance department-additional-program-director-program-director",
@@ -82,7 +245,7 @@
     "applyOnlineLink": "https://finance.jharkhand.gov.in/download%5Coth_updates%5C27112026_529.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-atma khunti-block-technical-manager-accountant-cum-clerk-amp-m",
@@ -99,7 +262,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s301f78be6f7cad02658508fe4616098a9/uploads/2026/11/17957678039489.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-crpf-anesthesia-specialist-doctor-amp-more-walk-in-",
@@ -116,7 +279,7 @@
     "applyOnlineLink": "https://crpf.mha.gov.in/Upload/Document/WALK-IN-INTERVIEW_IN_CRPF_FREE_OF%20COST_3391120261-443.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-iit (ism) dhanbad-project-associate-i",
@@ -133,7 +296,7 @@
     "applyOnlineLink": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/1415/Project%20Associate_2026-11-26_09-17-23.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-district ayush medical officer, dhanbad-yoga-instructor",
@@ -150,7 +313,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s337f0e884fbad9667e38940169d0a3c95/uploads/17955985933510.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-aps ranchi-headmistress-vice-principal",
@@ -167,7 +330,7 @@
     "applyOnlineLink": "https://www.apsranchi.com/uploads/notices/Advt_VP_HM.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-bhel-supervisor-trainee",
@@ -184,7 +347,7 @@
     "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
+    "scrapedAt": "2026-12-01",
     "fees": [
       {
         "category": "UR/EWS/OBC",
@@ -280,7 +443,7 @@
     "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
+    "scrapedAt": "2026-12-01",
     "fees": [
       {
         "category": "UR/EWS/OBC",
@@ -383,7 +546,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/aiims-deoghar-senior-resident-2026/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
+    "scrapedAt": "2026-12-01",
     "fees": [
       {
         "category": "UR",
@@ -703,7 +866,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3df877f3865752637daa540ea9cbc474f/uploads/2026/11/17954122349173.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-vbu-associate-professor-assistant-professor",
@@ -720,7 +883,7 @@
     "applyOnlineLink": "https://www.vbu.ac.in/ftpwebapps/vbu/resources/vbu_web/vacancies/vacancies3017.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-nabard-junior-project-associate-senior-project-associate",
@@ -737,7 +900,7 @@
     "applyOnlineLink": "https://ibpsreg.ibps.in/nabardoct26/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
+    "scrapedAt": "2026-12-01",
     "fees": [
       {
         "category": "SC/ST/PWBD",
@@ -942,7 +1105,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3559cb990c9dffd8675f6bc2186971dc2/uploads/2026/11/17951750308496.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-aiims deoghar-udc-executive-engineer",
@@ -959,7 +1122,7 @@
     "applyOnlineLink": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/deputation_phase_15_final_advt_18112026031653423.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-jcsti-graduate-apprentice-engineering-technician-apprent",
@@ -976,7 +1139,7 @@
     "applyOnlineLink": "https://jcsti.jharkhand.gov.in/document/advertisement/AMAR04112026130229_001.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-aiims deoghar-security-officer-biomedical-engineer",
@@ -993,7 +1156,7 @@
     "applyOnlineLink": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/contractual_advertisement_nov_2026_final_copypdf_18112026040543172.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-nusrl ranchi-resident-warden-mts",
@@ -1010,7 +1173,7 @@
     "applyOnlineLink": "https://nusrlranchi.ac.in/wp-content/uploads/2026/11/Recruitment-Notification-Nov-2026.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-jut ranchi-graduate-apprentices",
@@ -1027,7 +1190,7 @@
     "applyOnlineLink": "https://jutranchi.ac.in/wp-content/uploads/2026/11/NATS-Re-Advt..pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-nlc-executive-engineer-mechanical-executive-engineer-e",
@@ -1044,7 +1207,7 @@
     "applyOnlineLink": "https://web.nlcindia.in/rec112026/index.php",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
+    "scrapedAt": "2026-12-01",
     "fees": [
       {
         "category": "UR / EWS / OBC (NCL) Candidates",
@@ -1277,7 +1440,7 @@
     "applyOnlineLink": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/1180/Post%20Doctoral%20Fellow%20(PDF)_2026-11-17_11-37-19.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-jharkhand home guard corps-rural-home-guard-urban-home-guard",
@@ -1294,7 +1457,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/jharkhand-home-guard-recruitment-2026/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
+    "scrapedAt": "2026-12-01",
     "fees": [
       {
         "category": "All Candidates",
@@ -1366,7 +1529,7 @@
     "applyOnlineLink": "https://nats.education.gov.in/student_register.php",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
+    "scrapedAt": "2026-12-01",
     "fees": [
       {
         "category": "Fee",
@@ -1703,7 +1866,7 @@
     "applyOnlineLink": "https://rvnl.org/RVNL_cms/uploads/careers/65_civil_rnc.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-dcpu ranchi-counsellor",
@@ -1720,7 +1883,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s32b8a61594b1f4c4db0902a8a395ced93/uploads/2026/11/17944735262557.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-iim ranchi-manager-academics-",
@@ -1737,7 +1900,7 @@
     "applyOnlineLink": "https://iimranchi.ac.in/media/2026/11/NTR_ADVT_NOVEMBER_2026.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-jserc-electricity-ombudsman",
@@ -1754,7 +1917,7 @@
     "applyOnlineLink": "https://jserc.org/ombudsman2026.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-aiims deoghar-health-economist-scientist-c-field-investigator",
@@ -1771,358 +1934,7 @@
     "applyOnlineLink": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/advertisements_3_06112026105608372.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
-  },
-  {
-    "id": "jharkhand-ongc-apprentices-last-date-extended-",
-    "title": "ONGC Recruitment 2026 – Apprentices (Last Date Extended) Posts",
-    "shortInfo": "ONGC has announced notification for Apprentices (Last Date Extended) posts. Required qualification: 10th Pass, 12th Pass, ITI, Diploma, B.Sc, B.Com, B.B.A, Any Graduate, B.E, B.Tech. Last date to apply: 29-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "3047",
-    "lastDate": "29-11-26",
-    "officialWebsite": "https://ongcindia.com/",
-    "notificationLink": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
-    "applyOnlineLink": "https://nats.education.gov.in",
-    "state": "Jharkhand",
-    "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
-    "fees": [],
-    "dates": [
-      {
-        "event": "Issue of Advertisement & Opening of Online Application Portal",
-        "date": "29/10/2026"
-      },
-      {
-        "event": "Last Date for Receipt of Applications (Extended Upto)",
-        "date": "29/11/2026"
-      },
-      {
-        "event": "Date of Result/Selection",
-        "date": "15/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Computer Operator and Programming Assistant (COPA)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Electrician",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Electronics Mechanic",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Fitter",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Lab Chemist/Analyst - Petroleum Products",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Secretarial Office Assistant – Oil & Gas",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Accounts Executive",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Civil Executive (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Civil Executive (Diploma)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Petroleum Executive",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Fire Safety Technician (Oil & Gas)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Executive HR – Oil & Gas",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Draughtsman (Civil)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Instrument Mechanic",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Mechanic Diesel",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Mechanical Executive (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Mechanic Refrigeration and Air Conditioning",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Welder (Gas & Electric)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Instrumentation Executive (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Electronics Executive (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Electrical Executive (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Store Keeper (Petroleum Products)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Stenographer (English)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Machinist",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Mechanic Repair & Maintenance of Vehicles",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Surveyor",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Library Assistant",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Medical Laboratory Technician (Pathology)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Computer Science Executive (Oil & Gas)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Electrical Executive (Oil & Gas)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Electronics & Telecom Executive (Oil & Gas)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Mechanical Executive (Oil & Gas)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Instrumentation Executive (Oil & Gas)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Computer Science Executive (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Electronics Executive (NATS Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Civil Executive (NATS Diploma)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Instrumentation Executive (NATS Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Electronics Executive (Graduate - NATS)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Executive Finance (Oil & Gas)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Fire Safety Supervisor (Oil & Gas)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Electronics and Telecommunications Executive (Oil & Gas)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Computer Science Executive (Diploma)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Electronics & Telecommunication Executive (Diploma)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Electrical Executive (Diploma)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Check eligibility criteria carefully including educational qualification, age, and domicile/district requirements as per Annexure-1.",
-      "For NAPS trades: Register and apply through the National Apprenticeship Promotion Scheme portal at https://apprenticeshipindia.gov.in (available from 29.10.2026).",
-      "For NATS trades: Register and apply through the National Apprenticeship Training Scheme portal at https://nats.education.gov.in (available from 29.10.2026).",
-      "Ensure all registration details, educational qualifications, and other particulars are correctly entered before submitting the application.",
-      "A candidate can apply for only one trade and one work centre. If applications are submitted for more than one work centre/trade, apprenticeship will be allocated at one centre and for one trade only at management’s discretion.",
-      "Regularly monitor the official ONGC website (www.ongcapprentices.ongc.co.in) and the respective NAPS/NATS portals for updates.",
-      "Last date for receipt of applications: 20.11.2026."
-    ]
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-iocl-trade-apprentice-and-more-technician-apprentice",
@@ -2139,7 +1951,7 @@
     "applyOnlineLink": "https://plapps.indianoilpipelines.in/PLApprentice/user/main?adv_no=MTQ=&Digest=qOLTAc7VxS7RbGmNVXuktQ",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
+    "scrapedAt": "2026-12-01",
     "fees": [
       {
         "category": "Fee",
@@ -2232,158 +2044,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s369421f032498c97020180038fddb8e24/uploads/2026/11/17939536158683.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
-  },
-  {
-    "id": "jharkhand-dhs ramgarh-more-staff-nurse-pharmacist",
-    "title": "DHS Ramgarh Recruitment 2026 – More, Staff Nurse, Pharmacist Posts",
-    "shortInfo": "DHS Ramgarh has announced notification for More, Staff Nurse, Pharmacist posts. Required qualification: PG Diploma, GNM, Post Graduate, B.Sc, ANM, M.Phil / Ph.D, BCA, 12TH, Diploma, Graduate. Last date to apply: 27-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "32",
-    "lastDate": "27-11-26",
-    "officialWebsite": "https://www.ramgarh.nic.in/",
-    "notificationLink": "https://cdn.s3waas.gov.in/s3e165421110ba03099a1c0393373c5b43/uploads/2026/11/17938706374462.pdf",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/dhs-ramgarh-recruitment-2026/",
-    "state": "Jharkhand",
-    "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
-    "fees": [
-      {
-        "category": "Fee",
-        "fee": "Not Mentioned"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Closing Date to Fill Application Form",
-        "date": "27/11/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Pharmacist",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Staff Nurse (GNM)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "NBSU Staff Nurse (GNM)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "NCD Multi Rehabilitation Worker",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Psychiatric Nurse",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Clinical Psychologist",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "NCD Counsellor",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Psychiatric Social Worker",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Accountant",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "STS",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "STLS",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "TBHV",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Public-Private Mix Coordinator",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Lab Technician",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Block Data Manager",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Arsh Counsellor",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official website.",
-      "Click on the recruitment section.",
-      "Select the desired post to apply for.",
-      "Fill the application form carefully.",
-      "Upload the necessary documents.",
-      "Submit the form before the deadline."
-    ]
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-nlc-graduate-executive-trainee",
@@ -2400,7 +2061,7 @@
     "applyOnlineLink": "https://web.nlcindia.in/rec102026/index.php",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
+    "scrapedAt": "2026-12-01",
     "fees": [
       {
         "category": "UR / EWS / OBC (NCL) Candidates",
@@ -2487,7 +2148,7 @@
     "applyOnlineLink": "https://recruitment.jharkhand.gov.in/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
+    "scrapedAt": "2026-12-01",
     "fees": [
       {
         "category": "Unreserved / Extremely Backward Class / Backward Class / Economically Weaker Section",
@@ -2660,235 +2321,7 @@
     "applyOnlineLink": "https://jserc.org/director2026-final.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
-  },
-  {
-    "id": "jharkhand-aees-principal-pgt-prt-tgt-balvatika-teacher-librarian-",
-    "title": "AEES Recruitment 2026 – Principal, PGT, PRT, TGT, Balvatika Teacher, Librarian &amp; Other (Last Date Extended) Posts",
-    "shortInfo": "AEES has announced notification for Principal, PGT, PRT, TGT, Balvatika Teacher, Librarian &amp; Other (Last Date Extended) posts. Required qualification: Relevant degree, B.Ed, CTET. Last date to apply: 29-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "254",
-    "lastDate": "29-11-26",
-    "officialWebsite": "https://aees.gov.in",
-    "notificationLink": "https://www.aees.gov.in/DOCUMENTS/rv/2.(%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80%20%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B5%E0%A4%BE%E0%A4%A6)%20AEES_Recruitment_Notice_01_2026_29.10.2026.pdf",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/aees-teacher-recruitment-2026/",
-    "state": "Jharkhand",
-    "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
-    "fees": [
-      {
-        "category": "General/OBC/EWS (Application Fee + Processing Fee)",
-        "fee": "Rs. 750 + Rs. 250 = Rs. 1000 (plus GST)"
-      },
-      {
-        "category": "Women/SC/ST/PwBD/Ex-Servicemen (Processing Fee only)",
-        "fee": "Rs. 250 (plus GST)"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Opening of online application process and payment of Application fee",
-        "date": "02/11/2026"
-      },
-      {
-        "event": "Last date of online submission of applications (Extended Upto)",
-        "date": "29/11/2026"
-      },
-      {
-        "event": "Last date for payment of application fee (Extended Upto)",
-        "date": "29/11/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Principal",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Vice-Principal",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "PGT English",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "PGT Mathematics",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "PGT Biology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "PGT Chemistry",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "PGT Physics",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "PGT Computer Science",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "PGT Commerce",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "PGT Economics",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "PGT History",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "TGT English",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "TGT Social Studies",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "TGT Hindi-Sanskrit",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "TGT Mathematics-Physics",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "TGT Chemistry-Biology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "TGT Computer Science",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "TGT P&HE (Male)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "TGT P&HE (Female)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "TGT Art Education",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "TGT Marathi",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Librarian",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Primary Teacher (PRT)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Primary Teacher (Music)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Balvatika Teacher",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the Online Application Portal of AEES at https://aees.onlineregistrationforms.com",
-      "Register and create a valid account using a personal email ID and mobile number.",
-      "Fill in the online application form carefully with correct details (name, date of birth, category, etc. as per Class X certificate).",
-      "Upload scanned copies of required documents (photograph, signature, certificates, etc.) using a proper scanner.",
-      "Select the post(s) for which you wish to apply. Within PGTs, apply for only one subject; within TGTs, apply for only one subject.",
-      "Pay the application fee and processing fee online via Debit Card/Credit Card/Net Banking.",
-      "Submit the application form and generate the Confirmation Page. Keep a printout for future reference.",
-      "Do NOT send the printout to AEES by post. Bring it at the time of Skill Test/Interview along with self-attested copies of certificates."
-    ]
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-jharkhand home guard-rural-home-guard-urban-home-guard",
@@ -2905,7 +2338,7 @@
     "applyOnlineLink": "https://recruitment.jharkhand.gov.in/Login",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
+    "scrapedAt": "2026-12-01",
     "fees": [
       {
         "category": "All Candidates",
@@ -2962,7 +2395,7 @@
     "applyOnlineLink": "https://iitism.ac.in/storage/notice-documents/notice_6ae1f4c77b7381793193159.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-iit(ism) dhanbad-deputy-registrar",
@@ -2979,7 +2412,7 @@
     "applyOnlineLink": "https://iitism.ac.in/storage/notice-documents/notice_6ae1f4c77b7381793193159.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-jhalsa-permanent-lok-adalat-chairman",
@@ -2996,7 +2429,7 @@
     "applyOnlineLink": "https://jhalsa.org/pdfs/notice_15-10-2026.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-jhalsa-permanent-lok-adalat-chairman",
@@ -3013,7 +2446,7 @@
     "applyOnlineLink": "https://jhalsa.org/pdfs/notice_15-10-2026.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30"
+    "scrapedAt": "2026-12-01"
   },
   {
     "id": "jharkhand-aai-graduate-apprentice-diploma-apprentice-iti-apprent",
@@ -3030,7 +2463,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/aai-er-apprentice-recruitment-2026/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-11-30",
+    "scrapedAt": "2026-12-01",
     "fees": [],
     "dates": [
       {

@@ -1,5 +1,148 @@
 [
   {
+    "id": "goa-konkan railway-graduate-apprentice-technician-apprentice",
+    "title": "Konkan Railway Recruitment 2026 – Graduate Apprentice, Technician Apprentice Posts",
+    "shortInfo": "Konkan Railway has announced notification for Graduate Apprentice, Technician Apprentice posts. Required qualification: BE/B.Tech, Diploma, BA, B.Sc, BBA, B.Com. Last date to apply: 18-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "113",
+    "lastDate": "18-12-26",
+    "officialWebsite": "https://konkanrailway.com",
+    "notificationLink": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20for%20engagement%20of%20Apprentice%20Trainee_2.pdf",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/krcl-apprentice-recruitment-2026/",
+    "state": "Goa",
+    "stateCode": "goa",
+    "scrapedAt": "2026-12-03",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Release Date",
+        "date": "01/12/2026"
+      },
+      {
+        "event": "Document Verification at Ratnagiri (Day 1)",
+        "date": "10/12/2026"
+      },
+      {
+        "event": "Document Verification at Ratnagiri (Day 2)",
+        "date": "11/12/2026"
+      },
+      {
+        "event": "Document Verification at Madgaon (Day 1)",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Document Verification at Madgaon (Day 2)",
+        "date": "18/12/2026"
+      },
+      {
+        "event": "Last Scheduled Document Verification Date",
+        "date": "18/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Graduate Apprentices (Engineering) - BE Civil Engineering",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentices (Engineering) - BE Electrical Engineering",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentices (Engineering) - BE Electronics Engineering",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentices (Engineering) - BE Mechanical Engineering",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician Apprentices (Diploma) - Civil",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician Apprentices (Diploma) - Electrical",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician Apprentices (Diploma) - Electronics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician Apprentices (Diploma) - Mechanical",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentices (General Stream)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official Konkan Railway website at konkanrailway.com.",
+      "Download the latest Apprentice Special Drive notification dated 1 December 2026.",
+      "Check the discipline-wise vacancies, educational qualifications and age requirements.",
+      "Visit the official NATS registration portal.",
+      "Complete student registration if not already registered.",
+      "Ensure that your NATS ID is valid and approved before document verification.",
+      "Obtain the prescribed medical fitness certificate from an eligible Government Doctor.",
+      "Arrange original certificates and one set of self-attested photocopies of all applicable documents.",
+      "Attend document verification at Ratnagiri or Madgaon on the notified dates.",
+      "Complete registration at the venue between 9:00 AM and 12:00 Noon."
+    ]
+  },
+  {
+    "id": "goa-dlsa-para-legal-volunteers",
+    "title": "DLSA Recruitment 2026 – Para Legal Volunteers Posts",
+    "shortInfo": "DLSA has announced notification for Para Legal Volunteers posts. Required qualification: 12th Pass. Last date to apply: 31-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "10",
+    "lastDate": "31-12-26",
+    "officialWebsite": "https://cdnbbsr.s3waas.gov.in/s3ec02b08354f3688c4e4e8c52c207d7d5/uploads/2026/12/2026120176.pdf",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec02b08354f3688c4e4e8c52c207d7d5/uploads/2026/12/2026120176.pdf",
+    "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec02b08354f3688c4e4e8c52c207d7d5/uploads/2026/12/2026120176.pdf",
+    "state": "Goa",
+    "stateCode": "goa",
+    "scrapedAt": "2026-12-03"
+  },
+  {
     "id": "goa-nit goa-faculty-civil-engineering-",
     "title": "NIT Goa Recruitment 2026 – Faculty (Civil Engineering) Posts",
     "shortInfo": "NIT Goa has announced notification for Faculty (Civil Engineering) posts. Required qualification: M.E / M.Tech, M.Phil / Ph.D. Last date to apply: 15-12-26.",
@@ -14,7 +157,7 @@
     "applyOnlineLink": "https://nitgoa.ac.in/uploads/Advt-CVE%2030nov2026.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "goa-concor-general-manager-c-amp-o-e-6-senior-general-manager",
@@ -31,7 +174,7 @@
     "applyOnlineLink": "https://cms.concorindia.co.in:8000/uploads/cms/pdf/Ygoa5XCE1SRfmDi_CON_HR-eOF_062(14)_1_2019-CO_correspondence_1103994_2026_PA-AREA-II_30-11-2026_06-31-56pm.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "goa-gscert-junior-research-fellow",
@@ -48,7 +191,7 @@
     "applyOnlineLink": "https://scert.goa.gov.in/wp-content/uploads/2026/11/Add-Websote.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "goa-mahadayi prawah-director-member-amp-more",
@@ -65,7 +208,7 @@
     "applyOnlineLink": "https://apwd.and.nic.in/Admin/Uploads/1170.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "goa-nit goa-sports-sas-officer-student-activity",
@@ -82,7 +225,7 @@
     "applyOnlineLink": "https://nitgoa.ac.in/uploads/Advt-SAS-officer-temporary%2027nov2026.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "goa-dhs goa-research-coordinator-laboratory-technician-amp-mor",
@@ -99,7 +242,7 @@
     "applyOnlineLink": "https://dhs.goa.gov.in/cms-gov-be/storage/app/public/uploads/newsNotices/IMq4mE2lxUKpSO2EjBK9h3ItOQX14IgT2Cnw8q9q.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "goa-gmfc-college-counsellor-assistant-professor",
@@ -116,7 +259,7 @@
     "applyOnlineLink": "https://gmfc.ac.in/wp-content/uploads/2026/11/website-advert.docx",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "goa-gsl-asst-superintendent-stores-commercial-asst-superin",
@@ -133,58 +276,7 @@
     "applyOnlineLink": "https://goashipyard.in/storage/clients_logo/1795240391.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "goa-dspca south goa-accountant-cum-clerk",
-    "title": "DSPCA South Goa Recruitment 2026 – Accountant cum Clerk Posts",
-    "shortInfo": "DSPCA South Goa has announced notification for Accountant cum Clerk posts. Required qualification: B.Com. Last date to apply: 30-11-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://cdn.s3waas.gov.in/s3d840cc5d906c3e9c84374c8919d2074e/uploads/2026/11/17951763552407.pdf",
-    "notificationLink": "https://cdn.s3waas.gov.in/s3d840cc5d906c3e9c84374c8919d2074e/uploads/2026/11/17951763552407.pdf",
-    "applyOnlineLink": "https://cdn.s3waas.gov.in/s3d840cc5d906c3e9c84374c8919d2074e/uploads/2026/11/17951763552407.pdf",
-    "state": "Goa",
-    "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "goa-gtdc-manager-marketing-",
-    "title": "GTDC Recruitment 2026 – Manager (Marketing) Posts",
-    "shortInfo": "GTDC has announced notification for Manager (Marketing) posts. Required qualification: PG Diploma, MBA / PGDM. Last date to apply: 30-11-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://www.goa.gov.in/wp-content/uploads/2026/10/Goa-Tourism-Development-Corporation-Ltd-ADV.pdf",
-    "notificationLink": "https://www.goa.gov.in/wp-content/uploads/2026/10/Goa-Tourism-Development-Corporation-Ltd-ADV.pdf",
-    "applyOnlineLink": "https://www.goa.gov.in/wp-content/uploads/2026/10/Goa-Tourism-Development-Corporation-Ltd-ADV.pdf",
-    "state": "Goa",
-    "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "goa-iim shillong-young-professional",
-    "title": "IIM Shillong Recruitment 2026 – Young Professional Posts",
-    "shortInfo": "IIM Shillong has announced notification for Young Professional posts. Required qualification: PG. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "5",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://www.iimshillong.ac.in/wp-content/uploads/2026/11/Young-Professionals-Recruitment-GoAP.pdf",
-    "notificationLink": "https://www.iimshillong.ac.in/wp-content/uploads/2026/11/Young-Professionals-Recruitment-GoAP.pdf",
-    "applyOnlineLink": "https://www.iimshillong.ac.in/wp-content/uploads/2026/11/Young-Professionals-Recruitment-GoAP.pdf",
-    "state": "Goa",
-    "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "goa-hg&amp;cd-marine-home-guard-home-guard-volunteer",
@@ -201,7 +293,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/goa-home-guard-civil-defence-recruitment-2026/",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-02",
+    "scrapedAt": "2026-12-03",
     "fees": [
       {
         "category": "Application Form Fee",
@@ -263,75 +355,7 @@
     "applyOnlineLink": "https://gssc.goa.gov.in/docs/whats-new/vacancy-circular.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "goa-icar ccari-young-professional-i",
-    "title": "ICAR CCARI Recruitment 2026 – Young Professional-I Posts",
-    "shortInfo": "ICAR CCARI has announced notification for Young Professional-I posts. Required qualification: BFSc, B.Sc. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "3",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://ccari.res.in/YPI091126.pdf",
-    "notificationLink": "https://ccari.res.in/YPI091126.pdf",
-    "applyOnlineLink": "https://ccari.res.in/YPI091126.pdf",
-    "state": "Goa",
-    "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "goa-gspcb-multi-tasking-staff",
-    "title": "GSPCB Recruitment 2026 – Multi-tasking Staff Posts",
-    "shortInfo": "GSPCB has announced notification for Multi-tasking Staff posts. Required qualification: ITI, 10th. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "2",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://cbes.goa.gov.in/advertisement?id=152ea1ed750dc7877f8783434cd0dd5b",
-    "notificationLink": "https://cbes.goa.gov.in/advertisement?id=152ea1ed750dc7877f8783434cd0dd5b",
-    "applyOnlineLink": "https://cbes.goa.gov.in/advertisement?id=152ea1ed750dc7877f8783434cd0dd5b",
-    "state": "Goa",
-    "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "goa-nit goa-junior-research-fellow",
-    "title": "NIT Goa Recruitment 2026 – Junior Research Fellow Posts",
-    "shortInfo": "NIT Goa has announced notification for Junior Research Fellow posts. Required qualification: B.Tech / B.E, M.E / M.Tech. Last date to apply: 01-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "01-12-26",
-    "officialWebsite": "https://nitgoa.ac.in/uploads/JRF-advt-civil%2010nov26.pdf",
-    "notificationLink": "https://nitgoa.ac.in/uploads/JRF-advt-civil%2010nov26.pdf",
-    "applyOnlineLink": "https://nitgoa.ac.in/uploads/JRF-advt-civil%2010nov26.pdf",
-    "state": "Goa",
-    "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "goa-gspcb-scientific-assistant-and-more-mts",
-    "title": "GSPCB Recruitment 2026 – Scientific Assistant and More, MTS Posts",
-    "shortInfo": "GSPCB has announced notification for Scientific Assistant and More, MTS posts. Required qualification: Post Graduate, ITI, 10TH. Last date to apply: 30-11-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "8",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://www.goa.gov.in/wp-content/uploads/2026/11/Advt-GSPCB.pdf",
-    "notificationLink": "https://www.goa.gov.in/wp-content/uploads/2026/11/Advt-GSPCB.pdf",
-    "applyOnlineLink": "https://www.goa.gov.in/wp-content/uploads/2026/11/Advt-GSPCB.pdf",
-    "state": "Goa",
-    "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "goa-dll-technician-electronics-",
@@ -348,7 +372,7 @@
     "applyOnlineLink": "https://dgll.nic.in/sites/default/files/2026-10/Tech%20(Electronics)_0.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "goa-mormugao port authority-dy-chief-vigilance-officer",
@@ -365,7 +389,7 @@
     "applyOnlineLink": "https://mormugaoport.gov.in/careers_doc/view/1792674622860546.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "goa-mormugao port authority-deputy-chief-mechanical-engineer",
@@ -382,6 +406,6 @@
     "applyOnlineLink": "https://onlinevacancy.shipmin.nic.in/home/dwnld_advt/659",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   }
 ]

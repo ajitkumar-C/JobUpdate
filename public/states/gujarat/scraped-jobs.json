@@ -1,5 +1,284 @@
 [
   {
+    "id": "gujarat-aiims rajkot-senior-resident",
+    "title": "AIIMS Rajkot Recruitment 2026 – Senior Resident Posts",
+    "shortInfo": "AIIMS Rajkot has announced notification for Senior Resident posts. Required qualification: MD/MS/DNB/MCh/MDS/M.Sc with Ph.D in relevant specialization. Last date to apply: 11-01-27.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "98",
+    "lastDate": "11-01-27",
+    "officialWebsite": "https://www.aiimsrajkot.edu.in",
+    "notificationLink": "https://www.aiimsrajkot.edu.in/api/files/AIIMS_RJT_SR_Rect_Advt04%20web.pdf",
+    "applyOnlineLink": "https://forms.gle/NppHEoRBexmmrgp56",
+    "state": "Gujarat",
+    "stateCode": "gujarat",
+    "scrapedAt": "2026-12-03",
+    "fees": [
+      {
+        "category": "General/OBC/EWS (Male)",
+        "fee": "Rs. 1180/- (including GST)"
+      },
+      {
+        "category": "SC/ST/PwBD/Women",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "01/12/2026"
+      },
+      {
+        "event": "Last Date of Submission of Online Application",
+        "date": "11/01/2027"
+      },
+      {
+        "event": "Qualifying Examination Pass Deadline",
+        "date": "28/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Anaesthesiology (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anatomy (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Biochemistry (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Burns & Plastic Surgery (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Community & Family Medicine (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Dentistry (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Dermatology, Venereology and Leprology (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "ENT (Otorhinolaryngology) (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Forensic Medicine & Toxicology (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "General Medicine (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "General Surgery (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Hospital Administration (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Microbiology (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Neurosurgery (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Nuclear Medicine (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Obstetrics & Gynaecology (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Ophthalmology (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Orthopaedics (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Paediatrics (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Paediatric Surgery (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pathology/Lab Medicine (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physiology (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physical Medicine & Rehabilitation (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Psychiatry (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pulmonary Medicine (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Radio Diagnosis (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Radiation Oncology (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Transfusion Medicine & Blood Bank (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Trauma & Emergency (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Urology (Current + Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates must apply online through the web-link available on the website of AIIMS Rajkot (www.aiimsrajkot.edu.in).",
+      "Click the link to apply online: https://forms.gle/NppHEoRBexmmrgp56",
+      "A candidate can apply in maximum two departments. In case of two departments, candidates have to apply separately for each department and also pay application fee for each application, if applicable.",
+      "Candidates must fill all the fields of online application form correctly. There is no provision for correcting the details once submitted.",
+      "Pay the non-refundable application fee of Rs. 1180/- (including GST) online via: https://erp.eshiksa.net/DirectFeesv3/AIIMSRajkotRecruitment (SC, ST, PwBD, and women candidates are exempted).",
+      "Candidates are not required to send hard copy of the application or any document. However, they must keep a PDF and/or printout of the duly filled online application form and proof of payment of application fee.",
+      "Last date for submission of online application: 11th January, 2027 (16:00 Hrs)."
+    ]
+  },
+  {
+    "id": "gujarat-gmrc-deputy-general-manager",
+    "title": "GMRC Recruitment 2026 – Deputy General Manager Posts",
+    "shortInfo": "GMRC has announced notification for Deputy General Manager posts. Required qualification: B.Tech / B.E. Last date to apply: 16-12-26.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "16-12-26",
+    "officialWebsite": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/12/Recruitment-Notification-of-DGM-RS-2122026.pdf",
+    "notificationLink": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/12/Recruitment-Notification-of-DGM-RS-2122026.pdf",
+    "applyOnlineLink": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/12/Recruitment-Notification-of-DGM-RS-2122026.pdf",
+    "state": "Gujarat",
+    "stateCode": "gujarat",
+    "scrapedAt": "2026-12-03"
+  },
+  {
     "id": "gujarat-sdau-assistant-professor",
     "title": "SDAU Recruitment 2026 – Assistant Professor Posts",
     "shortInfo": "SDAU has announced notification for Assistant Professor posts. Required qualification: M.Sc, M.Phil / Ph.D. Last date to apply: 11-12-26.",
@@ -14,7 +293,7 @@
     "applyOnlineLink": "http://dcs.sdau.edu.in/Uploads/news/Document%2053%20(3).pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-aiims rajkot-laboratory-technician-pts-deo-amp-more",
@@ -31,7 +310,7 @@
     "applyOnlineLink": "https://www.aiimsrajkot.edu.in/api/files/VRDL_Syndromic%20Surveillance%20Recruitments.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-svnit-teaching-assistants",
@@ -48,7 +327,7 @@
     "applyOnlineLink": "https://www.svnit.ac.in/Data/jobs/2026/December/Recruitment%20of%20Teaching%20Assistant_DoAI_15%20December%202026.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-jau-professor-principal-amp-more",
@@ -65,7 +344,7 @@
     "applyOnlineLink": "https://www.jau.in/storage/document/dynamic_document//advt_03_2026_20261201_2119.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-iim ahmedabad-assistant-general-manager",
@@ -82,7 +361,7 @@
     "applyOnlineLink": "https://hr.iima.ac.in/jobs/applyjob/hire/DyKIQk1QFNPB9KGl9GqQaFVOOhT93wO2SCuELI2WhOumKtajPscu6Ezbl2dL5Di46ChdrzOMF2o3e8.dXYxXWg--",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-iim ahmedabad-vice-president-advisor-research-",
@@ -99,7 +378,7 @@
     "applyOnlineLink": "https://hr.iima.ac.in/jobs/applyjob/hire/rjr1hMRoy~Wqet8NE004GAKUH1.XcfdOPj42gd.6jhGDswMkFSIHOAa3iiXFGep4nbllgnnS5L0fjbNeFZSwaw--",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-iima-assistant-general-manager",
@@ -116,7 +395,7 @@
     "applyOnlineLink": "https://hr.iima.ac.in/jobs/applyjob/hire/0o3UXHjj5CbpsGILbqXKziZyIRhuCyW3~Bv.IS.o17xuU1S1Zmo9wPnaq8H30gyAWrEYeD5yKuPPsVGHv6WdNA--",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-psb-physiotherapist",
@@ -133,7 +412,7 @@
     "applyOnlineLink": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113016122442093.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-aau-senior-research-fellow-young-professional-amp-more",
@@ -150,7 +429,7 @@
     "applyOnlineLink": "https://aau.in/sites/default/files/walkin_interview_RA_SRF_JRF_YP_cont_aau_career_nov_2026.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-gmrc-manager-joint-general-manager-amp-more",
@@ -167,7 +446,7 @@
     "applyOnlineLink": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/11/Recruitment-Notification-Planning-and-Design.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-bknmu-statistical-analyst-research-advisor-facilitator",
@@ -184,7 +463,7 @@
     "applyOnlineLink": "https://www.bknmu.edu.in/uploads/assest/detailedadvertisementph11302026120446579.D.FacilationCentre_ContractualPosts.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-gsssb-manager-guest-house-rest-house-manager-grade-2",
@@ -201,7 +480,7 @@
     "applyOnlineLink": "https://gsssb.gujarat.gov.in/ViewFile?fileName=4naZ%E2%9C%BF8wS64TzwZ61AZrbMP4tvDBt3Mj8UPSd1xKcshtE32SWSO8YhI70lepA7uKFzmO3%E2%9C%A4LMxa2ZgiUap7pzBW4G4OwKCuSR6yopH7IPwUET9WEgYpahayqcGArtkVT4zrMLyaj%E2%9C%BFKzB37cvJGZ5ztJw%E2%99%AC%E2%99%AC",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-prl-post-doctoral-fellow",
@@ -218,7 +497,7 @@
     "applyOnlineLink": "https://www.prl.res.in/~notices/websitedocs/2026/11/27/ADVT_152026-27-11-2026-12-02-08.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-gsssb-laboratory-technician-class-3",
@@ -235,7 +514,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/gsssb-laboratory-technician-class-3-recruitment-2026-apply-online-for-227-posts/",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02",
+    "scrapedAt": "2026-12-03",
     "fees": [
       {
         "category": "Unreserved (General) Category",
@@ -311,7 +590,7 @@
     "applyOnlineLink": "https://vnsgu.ac.in/uploads/assetlinks/401b4f45-8b68-4c0c-b7a8-86bc51e02901.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-aiims rajkot-technical-officer-knowledge-management-",
@@ -328,7 +607,7 @@
     "applyOnlineLink": "https://www.aiimsrajkot.edu.in/api/files/EM212025%20Technical%20officer%20knowdlege%20Management.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-jau-young-professional-field-worker-amp-more",
@@ -345,7 +624,7 @@
     "applyOnlineLink": "https://www.jau.in/storage/document/dynamic_document//ars_amreli_srf_yp_fw_2026_20261126_2106.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-eil-associate-engineer",
@@ -362,7 +641,7 @@
     "applyOnlineLink": "https://recruitment.eil.co.in/",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02",
+    "scrapedAt": "2026-12-03",
     "fees": [
       {
         "category": "Fee",
@@ -515,7 +794,7 @@
     "applyOnlineLink": "https://iima.ac.in/sites/default/files/2026-11/JD_Executive-Placement.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-iit gandhinagar-project-associate-ii",
@@ -532,7 +811,7 @@
     "applyOnlineLink": "https://drive.google.com/uc?export=download&#038;id=1MSsC_b9OFqUf-_9EN_bx9Z1hAVpTTPIF",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-iit gandhinagar-project-associate-i-videographer-",
@@ -549,7 +828,7 @@
     "applyOnlineLink": "https://drive.google.com/uc?export=download&#038;id=1LqBd9t7YMiJ1Qwx4YHLuGz4k2qAVzD4X",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-iitram-deputy-registrar",
@@ -566,7 +845,7 @@
     "applyOnlineLink": "https://iitram.ac.in/frontend/Career/20261125_Recruitment-Advt-DR_on_Deputation.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-esic-senior-resident-full-time-specialist-part-time-spe",
@@ -583,7 +862,7 @@
     "applyOnlineLink": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_ENGAGEMENT_OF_CONTRACTUAL_FULL_TIME_SPECIALIST_FTCS_PART_TIME_SPECIALIST_PTCS_AND_SENIOR_RESIDENT_ON_CONTRACT_BASIS_HELD_ON_DATED_08_12_2026_IN_ESIC_HOSPITAL_VAPI_GUJARAT_1795601285.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-rari-senior-research-fellow",
@@ -600,7 +879,7 @@
     "applyOnlineLink": "https://ccras.nic.in/wp-content/uploads/2026/11/25112026-Advertisement-for-SRF-for-website-25-11-2026.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-sdau-junior-research-fellow",
@@ -617,7 +896,7 @@
     "applyOnlineLink": "http://dcs.sdau.edu.in/Uploads/news/JRF.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-nardes gnfc-trainer",
@@ -634,7 +913,7 @@
     "applyOnlineLink": "https://www.gnfc.in/wp-content/uploads/2026/08/NARDES-Recruitment-Advertisement.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-gsssb-food-safety-officer-fso-last-date-extended-",
@@ -651,7 +930,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/gsssb-fso-recruitment-2026/",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02",
+    "scrapedAt": "2026-12-03",
     "fees": [
       {
         "category": "Unreserved (General) Category",
@@ -709,7 +988,7 @@
     "applyOnlineLink": "https://niperahm.ac.in/wp-content/uploads/2026/11/Recruitment-Project-Technical-Support-%E2%80%93-III-under-ICMR-Funded-Project.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-niper ahmedabad-various-posts",
@@ -726,7 +1005,7 @@
     "applyOnlineLink": "https://niperahm.ac.in/wp-content/uploads/2026/11/Advertisement-Project-hiring-_PRS-I_ICMR_AS.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-gprb-152-police-constable-motor-transport-supervisor-mo",
@@ -743,7 +1022,7 @@
     "applyOnlineLink": "https://gprb.gujarat.gov.in/writereaddata/portal/images/pdf/GPRB%20News%20Paper%20Advertisement%20Dt_19112026.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-iim ahmedabad-research-associate-senior-research-associate",
@@ -760,7 +1039,7 @@
     "applyOnlineLink": "https://iima.ac.in/sites/default/files/2026-11/Advertisement-%20RA%20position%20at%20IIMA%20with%20Prof%20Saral%20Mukherjee_November%202026.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-iit gandhinagar-program-assistant-i",
@@ -777,7 +1056,7 @@
     "applyOnlineLink": "https://drive.usercontent.google.com/download?id=1CroNZY5uZoJ6_QIjYXbrpPhWfri-movj&#038;export=download",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-iit gandhinagar-junior-research-fellow",
@@ -794,7 +1073,7 @@
     "applyOnlineLink": "https://drive.google.com/uc?export=download&#038;id=1D4QpA0OMq2lQoLQUjx40wM_cdqzkjRz1",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-nirma university-junior-research-fellow",
@@ -811,24 +1090,7 @@
     "applyOnlineLink": "https://nirmawebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/11/Advertisement-for-JRF_NU_Major_231126.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-dau-post-doctoral-fellow",
-    "title": "DAU Recruitment 2026 – Post-doctoral Fellow Posts",
-    "shortInfo": "DAU has announced notification for Post-doctoral Fellow posts. Required qualification: M.E / M.Tech, B.Tech / B.E, M.Phil / Ph.D. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://www.daiict.ac.in/node/7209",
-    "notificationLink": "https://www.daiict.ac.in/node/7209",
-    "applyOnlineLink": "https://www.daiict.ac.in/node/7209",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-gmrc-manager-additional-general-manager",
@@ -845,7 +1107,7 @@
     "applyOnlineLink": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/11/Recruitment-notification-of-Rolling-Stock-dept-21112026.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-gsssb-assistant-technical-class-iii",
@@ -862,7 +1124,7 @@
     "applyOnlineLink": "https://gsssb.gujarat.gov.in/Notification",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-nabard-junior-project-associate-senior-project-associate",
@@ -879,7 +1141,7 @@
     "applyOnlineLink": "https://ibpsreg.ibps.in/nabardoct26/",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02",
+    "scrapedAt": "2026-12-03",
     "fees": [
       {
         "category": "SC/ST/PWBD",
@@ -1084,7 +1346,7 @@
     "applyOnlineLink": "https://ojas.gujarat.gov.in/AdvtList.aspx?type=lCxUjNjnTp8%3d",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02",
+    "scrapedAt": "2026-12-03",
     "fees": [],
     "dates": [
       {
@@ -1176,57 +1438,6 @@
     ]
   },
   {
-    "id": "gujarat-smimer-research-scientist-i-research-scientist-ii",
-    "title": "SMIMER Recruitment 2026 – Research Scientist-I, Research Scientist-II Posts",
-    "shortInfo": "SMIMER has announced notification for Research Scientist-I, Research Scientist-II posts. Required qualification: M.Sc, M.Phil / Ph.D, Diploma, DNB, MBBS, MS / MD, PG Diploma. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "2",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://www.suratmunicipal.gov.in/Contents/Jobs/Opening/1854681.pdf",
-    "notificationLink": "https://www.suratmunicipal.gov.in/Contents/Jobs/Opening/1854681.pdf",
-    "applyOnlineLink": "https://www.suratmunicipal.gov.in/Contents/Jobs/Opening/1854681.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-iima-software-engineer",
-    "title": "IIMA Recruitment 2026 – Software Engineer Posts",
-    "shortInfo": "IIMA has announced notification for Software Engineer posts. Required qualification: B.Tech / B.E, MCA. Last date to apply: n/a.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "n/a",
-    "officialWebsite": "https://www.iima.ac.in/sites/default/files/2026-11/JD-Software%20Engineer.pdf",
-    "notificationLink": "https://www.iima.ac.in/sites/default/files/2026-11/JD-Software%20Engineer.pdf",
-    "applyOnlineLink": "https://www.iima.ac.in/sites/default/files/2026-11/JD-Software%20Engineer.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-iit gandhinagar-project-research-scientist-i",
-    "title": "IIT Gandhinagar Recruitment 2026 – Project Research Scientist I Posts",
-    "shortInfo": "IIT Gandhinagar has announced notification for Project Research Scientist I posts. Required qualification: M.Phil / Ph.D, 12th, Graduate, 10th. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://drive.usercontent.google.com/download?id=1pKKjAyKfPHFYK-DWjLh44qa7YKPpITWD&#038;export=download",
-    "notificationLink": "https://drive.usercontent.google.com/download?id=1pKKjAyKfPHFYK-DWjLh44qa7YKPpITWD&#038;export=download",
-    "applyOnlineLink": "https://drive.usercontent.google.com/download?id=1pKKjAyKfPHFYK-DWjLh44qa7YKPpITWD&#038;export=download",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
     "id": "gujarat-dpa-chief-medical-officer",
     "title": "DPA Recruitment 2026 – Chief Medical Officer Posts",
     "shortInfo": "DPA has announced notification for Chief Medical Officer posts. Required qualification: PG Diploma, Diploma, MBBS. Last date to apply: 26-12-26.",
@@ -1241,7 +1452,7 @@
     "applyOnlineLink": "https://www.deendayalport.gov.in/uploads/Sub_Press_Advertisement_of_Filling_up_of_the_post_36383a8629.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-gujarat biotechnology university-project-associate-i-senior-research-fellow",
@@ -1258,7 +1469,7 @@
     "applyOnlineLink": "https://gbu.edu.in/wp-content/uploads/2026/11/SRF_PA-I_Advertisement_DBT_Psychiatric_PGx_GBU-19112026.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-gbu-junior-research-fellow",
@@ -1275,7 +1486,7 @@
     "applyOnlineLink": "https://gbu.edu.in/wp-content/uploads/2026/11/JRF-advertisement-JRF-01_DFA-19112026.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-chhotaudepur district-additional-public-prosecutor-female-public-prosecu",
@@ -1292,7 +1503,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3e2a2dcc36a08a345332c751b2f2e476c/uploads/2026/11/17950008227667.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-smc-chief-fire-officer-instrumentation-technician",
@@ -1309,7 +1520,7 @@
     "applyOnlineLink": "https://www.suratmunicipal.gov.in/Contents/Jobs/Opening/1658557.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-dpa-chief-engineer",
@@ -1326,41 +1537,7 @@
     "applyOnlineLink": "https://onlinevacancy.shipmin.nic.in/home/dwnld_advt/672",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-gfgnl-junior-technical-engineer-districts-",
-    "title": "GFGNL Recruitment 2026 – Junior Technical Engineer (Districts) Posts",
-    "shortInfo": "GFGNL has announced notification for Junior Technical Engineer (Districts) posts. Required qualification: B.Tech / B.E. Last date to apply: 01-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "01-12-26",
-    "officialWebsite": "https://bharatnet.gujarat.gov.in/jobs/detail/junior-technical-engineer-districts-56",
-    "notificationLink": "https://bharatnet.gujarat.gov.in/jobs/detail/junior-technical-engineer-districts-56",
-    "applyOnlineLink": "https://bharatnet.gujarat.gov.in/jobs/detail/junior-technical-engineer-districts-56",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-ku-senior-research-fellow-junior-research-fellow",
-    "title": "KU Recruitment 2026 – Senior Research Fellow, Junior Research Fellow Posts",
-    "shortInfo": "KU has announced notification for Senior Research Fellow, Junior Research Fellow posts. Required qualification: MFSc. Last date to apply: 01-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "3",
-    "lastDate": "01-12-26",
-    "officialWebsite": "https://www.kamdhenuuni.edu.in/Content/images/2026/2099.pdf",
-    "notificationLink": "https://www.kamdhenuuni.edu.in/Content/images/2026/2099.pdf",
-    "applyOnlineLink": "https://www.kamdhenuuni.edu.in/Content/images/2026/2099.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-niper ahmedabad-accountant-system-engineer",
@@ -1377,24 +1554,7 @@
     "applyOnlineLink": "https://niperahm.ac.in/wp-content/uploads/2026/11/EMPLOYMENT-NOTIFICATION_2026.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-sggu-course-co-ordinator",
-    "title": "SGGU Recruitment 2026 – Course Co-ordinator Posts",
-    "shortInfo": "SGGU has announced notification for Course Co-ordinator posts. Required qualification: PG. Last date to apply: 01-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "01-12-26",
-    "officialWebsite": "https://sggu.ac.in/uploads/recruitement/1794808704_6af13c063a911_Study_Centre_Co_Ordinator.pdf",
-    "notificationLink": "https://sggu.ac.in/uploads/recruitement/1794808704_6af13c063a911_Study_Centre_Co_Ordinator.pdf",
-    "applyOnlineLink": "https://sggu.ac.in/uploads/recruitement/1794808704_6af13c063a911_Study_Centre_Co_Ordinator.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-gsv-associate-professor-professor",
@@ -1411,7 +1571,7 @@
     "applyOnlineLink": "http://gsv.ac.in/storage/app/media/Advertisement_GSV_Facultuy_Nov2026.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-dpa-senior-deputy-traffic-manager",
@@ -1428,24 +1588,7 @@
     "applyOnlineLink": "https://onlinevacancy.shipmin.nic.in/home/dwnld_advt/669",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-smc-honorary-super-speciality-consultant",
-    "title": "SMC Recruitment 2026 – Honorary Super Speciality Consultant Posts",
-    "shortInfo": "SMC has announced notification for Honorary Super Speciality Consultant posts. Required qualification: M.Ch, DNB, DM. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "25",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://www.suratmunicipal.gov.in/Contents/Jobs/Opening/1851563.pdf",
-    "notificationLink": "https://www.suratmunicipal.gov.in/Contents/Jobs/Opening/1851563.pdf",
-    "applyOnlineLink": "https://www.suratmunicipal.gov.in/Contents/Jobs/Opening/1851563.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-isro sac-graduate-apprentice-technician-apprentice-trade-ap",
@@ -1462,7 +1605,7 @@
     "applyOnlineLink": "https://careers.sac.gov.in/",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02",
+    "scrapedAt": "2026-12-03",
     "fees": [
       {
         "category": "Fee",
@@ -1691,7 +1834,7 @@
     "applyOnlineLink": "https://www.deendayalport.gov.in/uploads/Filling_up_the_post_of_Deputy_Director_EDP_by_Absorption_Deputation_in_DPA_1_ee576c783d.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-dpa-senior-assistant-estate-manager-deputy-estate-mana",
@@ -1708,7 +1851,7 @@
     "applyOnlineLink": "https://www.deendayalport.gov.in/uploads/Filling_up_the_post_of_Deputy_Estate_Manager_and_Senior_Assistant_Estate_Manager_in_Deendayal_Port_Authority_on_Absorption_Deputation_1_c6070e5174.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-smc-barber-female-barber-male-",
@@ -1725,7 +1868,7 @@
     "applyOnlineLink": "https://www.suratmunicipal.gov.in/Contents/Jobs/Opening/1064762.pdf?ver=6291",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-smc-associate-professor-assistant-professor",
@@ -1742,7 +1885,7 @@
     "applyOnlineLink": "https://www.suratmunicipal.gov.in/recruitment/",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02",
+    "scrapedAt": "2026-12-03",
     "fees": [],
     "dates": [
       {
@@ -1855,21 +1998,21 @@
     ]
   },
   {
-    "id": "gujarat-iocl-trade-apprentice-and-more-technician-apprentice",
-    "title": "IOCL Recruitment 2026 – Trade Apprentice and More, Technician Apprentice Posts",
-    "shortInfo": "IOCL has announced notification for Trade Apprentice and More, Technician Apprentice posts. Required qualification: Graduate, ITI, 12TH, Diploma. Last date to apply: 05-12-26.",
+    "id": "gujarat-iocl-trade-apprentice-and-more-technician-apprentice-la",
+    "title": "IOCL Recruitment 2026 – Trade Apprentice and More, Technician Apprentice (Last Date Extended) Posts",
+    "shortInfo": "IOCL has announced notification for Trade Apprentice and More, Technician Apprentice (Last Date Extended) posts. Required qualification: Graduate, ITI, 12TH, Diploma. Last date to apply: 12-12-26.",
     "category": "Others",
     "categoryIcon": "🏢",
     "categoryMarathi": "Others",
     "district": "State Level",
     "vacancies": "500",
-    "lastDate": "05-12-26",
+    "lastDate": "12-12-26",
     "officialWebsite": "https://iocl.com/",
     "notificationLink": "https://iocl.com/admin/img/Apprenticeships/Files/c1ee9de273284203b8546936356b9787.pdf",
     "applyOnlineLink": "https://plapps.indianoilpipelines.in/PLApprentice/user/main?adv_no=MTQ=&Digest=qOLTAc7VxS7RbGmNVXuktQ",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02",
+    "scrapedAt": "2026-12-03",
     "fees": [
       {
         "category": "Fee",
@@ -1882,8 +2025,8 @@
         "date": "06/11/2026"
       },
       {
-        "event": "Last Date of Submission of Online Application",
-        "date": "05/12/2026"
+        "event": "Last Date of Submission of Online Application (Extended Upto)",
+        "date": "12/12/2026"
       }
     ],
     "vacancyList": [
@@ -1948,198 +2091,6 @@
     ]
   },
   {
-    "id": "gujarat-smc-assistant-town-planner-deputy-town-planner",
-    "title": "SMC Recruitment 2026 – Assistant Town Planner, Deputy Town Planner Posts",
-    "shortInfo": "SMC has announced notification for Assistant Town Planner, Deputy Town Planner posts. Required qualification: M.Arch, B.Tech / B.E, PG Diploma, Post Graduate, M.Plan, B.Plan, B.Arch. Last date to apply: 30-11-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "70",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://www.suratmunicipal.gov.in",
-    "notificationLink": "https://www.suratmunicipal.gov.in/Contents/Jobs/Opening/1559726.pdf",
-    "applyOnlineLink": "https://www.suratmunicipal.gov.in/recruitment/",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02",
-    "fees": [
-      {
-        "category": "General (Unreserved)",
-        "fee": "Rs. 500/-"
-      },
-      {
-        "category": "Reserved Categories (All category women, SEBC, EWS, SC, ST, Divyang)",
-        "fee": "Rs. 400/-"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Online Application Start Date",
-        "date": "16/11/2026"
-      },
-      {
-        "event": "Online Application Last Date",
-        "date": "30/11/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Deputy Town Planner",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Assistant Town Planner",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official website: https://www.suratmunicipal.gov.in",
-      "Complete User Registration by entering Email Address, Mobile Number, and Captcha, then verify OTP sent to mobile.",
-      "Complete Account setup with First Name, Last Name, and Password.",
-      "Verify Email Address by clicking the verification link sent to your email.",
-      "Login with registered Email/Mobile and Password.",
-      "Fill in User Profile with Personal Details (Name, Date of Birth, Aadhaar Card Number, Address, Language Known).",
-      "From HOME, click ‘Apply Now’ against the desired cadre.",
-      "Fill in Personal Details in the application form (mandatory fields marked with red asterisk *).",
-      "Fill in Educational Qualification details including degree, marks/grade, university, year of passing.",
-      "Fill in Experience Details including institution name, designation, nature of work, duration, and monthly salary.",
-      "Tick mark required Documents in the Documents Details section.",
-      "Enter the system-generated CAPTCHA code.",
-      "Read and accept the Declaration, then click ‘Submit Application’.",
-      "Upload Photograph (JPG/JPEG/PNG, max 150KB, 5cm height x 3.6cm width) and Signature (JPG/JPEG/PNG, max 50KB, 2.5cm height x 7.5cm width, black/blue ink on white paper).",
-      "Preview the application form, verify all details, and click ‘Confirm &amp; Pay’.",
-      "Pay the application fee online via Debit Card/Credit Card/Net Banking.",
-      "Download and print the payment receipt and application form.",
-      "Note: Once confirmed and paid, no changes can be made to the application."
-    ]
-  },
-  {
-    "id": "gujarat-gsssb-sub-registrar-grade-1-sub-registrar-grade-2-assist",
-    "title": "GSSSB Recruitment 2026 – Sub Registrar Grade-1, Sub Registrar Grade-2, Assistant Tribal Development Officer, Social Welfare Inspector, Office Superintendent, Office Assistant, Head Clerk, Senior Clerk, Junior Clerk Posts",
-    "shortInfo": "GSSSB has announced notification for Sub Registrar Grade-1, Sub Registrar Grade-2, Assistant Tribal Development Officer, Social Welfare Inspector, Office Superintendent, Office Assistant, Head Clerk, Senior Clerk, Junior Clerk posts. Required qualification: Bachelor's Degree, Basic computer knowledge, Knowledge of Gujarati / Hindi. Last date to apply: 30-11-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1237",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://gsssb.gujarat.gov.in",
-    "notificationLink": "https://gsssb.gujarat.gov.in/ViewFile?fileName=4naZ%E2%9C%BF8wS64TzwZ61AZrbMP4tvDBt3Mj8UPSd1xKcshtE%E2%9C%BFh5gox9G2usBm22%E2%9C%A4xwdAnIj1jqyzYCyj2qEIxvMuD%E2%9C%BFB64oZac4kjPFr6fUOmvFG7CyOBtLDDLGcgEyyJgdn73pJzEosthn42IdDNDrTpYg%E2%99%AC%E2%99%AC",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/gsssb-cce-2-0-recruitment-2026/",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02",
-    "fees": [
-      {
-        "category": "Unreserved (General) Category",
-        "fee": "Rs. 500/-"
-      },
-      {
-        "category": "Reserved Categories (All Women, SEBC, SC, ST, EWS, Divyang, Ex-Servicemen)",
-        "fee": "Rs. 400/-"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Online Application Start Date",
-        "date": "05/11/2026"
-      },
-      {
-        "event": "Online Application Last Date",
-        "date": "30/11/2026"
-      },
-      {
-        "event": "Exam Fee Payment Last Date",
-        "date": "02/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Sub Registrar, Grade-1",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Sub Registrar, Grade-2",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Assistant Tribal Development Officer",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Social Welfare Inspector",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Office Superintendent",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Office Assistant",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Head Clerk",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Clerk",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Junior Clerk",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official website https://ojas.gujarat.gov.in",
-      "Click on ‘Online Application’ and select GSSSB.",
-      "Click on the advertisement for Advertisement No. 468/202627 – Gujarat Subordinate Services Class-III (Group-A and Group-B) Combined Competitive Examination.",
-      "Complete OTR (One Time Registration) if not already done.",
-      "Fill in Personal Details and Educational Details in the application form.",
-      "Accept the Assurance/Declaration and click ‘Save’.",
-      "Note the generated Application Number.",
-      "Upload passport-size photograph (5cm x 3.6cm, JPG, max 15KB) and signature (2.5cm x 7.5cm, JPG, max 15KB).",
-      "Confirm the application to generate a Confirmation Number.",
-      "Pay the examination fee online (Debit Card / Internet Banking / UPI / Wallets) by 02/12/2026 (23:59 hours).",
-      "Download and print the application form for future reference."
-    ]
-  },
-  {
     "id": "gujarat-aiims rajkot-post-doctoral-certificate-course-forensic-and-medi",
     "title": "AIIMS Rajkot Recruitment 2026 – Post-Doctoral Certificate Course (Forensic and Medical Jurisprudence; Cross-Sectional Imaging) Posts",
     "shortInfo": "AIIMS Rajkot has announced notification for Post-Doctoral Certificate Course (Forensic and Medical Jurisprudence; Cross-Sectional Imaging) posts. Required qualification: DNB, MS / MD. Last date to apply: 12-12-26.",
@@ -2154,160 +2105,7 @@
     "applyOnlineLink": "https://www.aiimsrajkot.edu.in/api/files/Advt%20of%20PDCC%20January%202027%20session%20AIIMS%20Rajkot.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-niper ahmedabad-junior-research-fellow",
-    "title": "NIPER Ahmedabad Recruitment 2026 – Junior Research Fellow Posts",
-    "shortInfo": "NIPER Ahmedabad has announced notification for Junior Research Fellow posts. Required qualification: Post Graduate, M.Sc, M.Phil / Ph.D. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://niperahm.ac.in/wp-content/uploads/2026/11/Advertisement-Project-hiring-_JRF_GSBTM_BS-Copy.pdf",
-    "notificationLink": "https://niperahm.ac.in/wp-content/uploads/2026/11/Advertisement-Project-hiring-_JRF_GSBTM_BS-Copy.pdf",
-    "applyOnlineLink": "https://niperahm.ac.in/wp-content/uploads/2026/11/Advertisement-Project-hiring-_JRF_GSBTM_BS-Copy.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-niper-ahmedabad-junior-research-fellow",
-    "title": "NIPER-Ahmedabad Recruitment 2026 – Junior Research Fellow Posts",
-    "shortInfo": "NIPER-Ahmedabad has announced notification for Junior Research Fellow posts. Required qualification: M.Phil / Ph.D, M.Sc, Post Graduate. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://niperahm.ac.in/wp-content/uploads/2026/11/Advertisement-Project-hiring-_JRF_GSBTM_BS-Copy.pdf",
-    "notificationLink": "https://niperahm.ac.in/wp-content/uploads/2026/11/Advertisement-Project-hiring-_JRF_GSBTM_BS-Copy.pdf",
-    "applyOnlineLink": "https://niperahm.ac.in/wp-content/uploads/2026/11/Advertisement-Project-hiring-_JRF_GSBTM_BS-Copy.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-gnlu-deputy-registrar",
-    "title": "GNLU Recruitment 2026 – Deputy Registrar Posts",
-    "shortInfo": "GNLU has announced notification for Deputy Registrar posts. Required qualification: Other. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://gnlu.ac.in//Content/gnlu/pdf/careers/GNLU-S-RP-01-2026%20dated%2030.10.2026%20GNLU%20Silvassa%20Deputy%20Registrar%20advertisement.pdf",
-    "notificationLink": "https://gnlu.ac.in//Content/gnlu/pdf/careers/GNLU-S-RP-01-2026%20dated%2030.10.2026%20GNLU%20Silvassa%20Deputy%20Registrar%20advertisement.pdf",
-    "applyOnlineLink": "https://gnlu.ac.in//Content/gnlu/pdf/careers/GNLU-S-RP-01-2026%20dated%2030.10.2026%20GNLU%20Silvassa%20Deputy%20Registrar%20advertisement.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-dpa-deputy-chief-vigilance-officer",
-    "title": "DPA Recruitment 2026 – Deputy Chief Vigilance Officer Posts",
-    "shortInfo": "DPA has announced notification for Deputy Chief Vigilance Officer posts. Required qualification: . Last date to apply: 30-11-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://www.deendayalport.gov.in/uploads/Filling_up_the_post_of_Dy_CVO_in_DPA_on_Deputation_basis_1_d77cb08ff8.pdf",
-    "notificationLink": "https://www.deendayalport.gov.in/uploads/Filling_up_the_post_of_Dy_CVO_in_DPA_on_Deputation_basis_1_d77cb08ff8.pdf",
-    "applyOnlineLink": "https://www.deendayalport.gov.in/uploads/Filling_up_the_post_of_Dy_CVO_in_DPA_on_Deputation_basis_1_d77cb08ff8.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-gnlu-deputy-registrar",
-    "title": "GNLU Recruitment 2026 – Deputy Registrar Posts",
-    "shortInfo": "GNLU has announced notification for Deputy Registrar posts. Required qualification: Other. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://gnlu.ac.in//Content/gnlu/pdf/careers/GNLU-S-RP-01-2026%20dated%2030.10.2026%20GNLU%20Silvassa%20Deputy%20Registrar%20advertisement.pdf",
-    "notificationLink": "https://gnlu.ac.in//Content/gnlu/pdf/careers/GNLU-S-RP-01-2026%20dated%2030.10.2026%20GNLU%20Silvassa%20Deputy%20Registrar%20advertisement.pdf",
-    "applyOnlineLink": "https://gnlu.ac.in//Content/gnlu/pdf/careers/GNLU-S-RP-01-2026%20dated%2030.10.2026%20GNLU%20Silvassa%20Deputy%20Registrar%20advertisement.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-income tax department gujarat-junior-standing-counsel-senior-standing-counsel",
-    "title": "Income Tax Department Gujarat Recruitment 2026 – Junior Standing Counsel, Senior Standing Counsel Posts",
-    "shortInfo": "Income Tax Department Gujarat has announced notification for Junior Standing Counsel, Senior Standing Counsel posts. Required qualification: . Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "2",
-    "lastDate": "30-11-26",
-    "officialWebsite": "http://incometaxgujarat.gov.in/uploads/documents/counclier_instruction_30_10_26_merged.pdf",
-    "notificationLink": "http://incometaxgujarat.gov.in/uploads/documents/counclier_instruction_30_10_26_merged.pdf",
-    "applyOnlineLink": "http://incometaxgujarat.gov.in/uploads/documents/counclier_instruction_30_10_26_merged.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-vnsgu-office-superintendent",
-    "title": "VNSGU Recruitment 2026 – Office Superintendent Posts",
-    "shortInfo": "VNSGU has announced notification for Office Superintendent posts. Required qualification: Graduate. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://vnsgu.ac.in/uploads/assetlinks/c02f4631-ca31-43c2-adfd-8cf0130ca05b.pdf",
-    "notificationLink": "https://vnsgu.ac.in/uploads/assetlinks/c02f4631-ca31-43c2-adfd-8cf0130ca05b.pdf",
-    "applyOnlineLink": "https://vnsgu.ac.in/uploads/assetlinks/c02f4631-ca31-43c2-adfd-8cf0130ca05b.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-aiims rajkot-laboratory-technician",
-    "title": "AIIMS Rajkot Recruitment 2026 – Laboratory Technician Posts",
-    "shortInfo": "AIIMS Rajkot has announced notification for Laboratory Technician posts. Required qualification: DMLT, BMLT. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://www.aiimsrajkot.edu.in/api/files/NOHP-PCZ%20LT%20%20RECRUITMENT%2026-10-2026.pdf",
-    "notificationLink": "https://www.aiimsrajkot.edu.in/api/files/NOHP-PCZ%20LT%20%20RECRUITMENT%2026-10-2026.pdf",
-    "applyOnlineLink": "https://www.aiimsrajkot.edu.in/api/files/NOHP-PCZ%20LT%20%20RECRUITMENT%2026-10-2026.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-aiims rajkot-laboratory-technician-mts",
-    "title": "AIIMS Rajkot Recruitment 2026 – Laboratory Technician, MTS Posts",
-    "shortInfo": "AIIMS Rajkot has announced notification for Laboratory Technician, MTS posts. Required qualification: B.Sc, 12TH, 10TH, Diploma. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "2",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://www.aiimsrajkot.edu.in/api/files/VRDL%20Lab%20Technician%20and%20MTS%20RECRUITMENT.pdf",
-    "notificationLink": "https://www.aiimsrajkot.edu.in/api/files/VRDL%20Lab%20Technician%20and%20MTS%20RECRUITMENT.pdf",
-    "applyOnlineLink": "https://www.aiimsrajkot.edu.in/api/files/VRDL%20Lab%20Technician%20and%20MTS%20RECRUITMENT.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "gujarat-svnit-professor",
@@ -2324,23 +2122,6 @@
     "applyOnlineLink": "https://www.svnit.ac.in/Data/jobs/2026/October/1.%20Notification%20Professor%20Oct%202026.pdf",
     "state": "Gujarat",
     "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "gujarat-svnit-assistant-professor-grade-i",
-    "title": "SVNIT Recruitment 2026 – Assistant Professor Grade-I Posts",
-    "shortInfo": "SVNIT has announced notification for Assistant Professor Grade-I posts. Required qualification: M.Phil / Ph.D. Last date to apply: 30-11-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "17",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://www.svnit.ac.in/Data/jobs/2026/October/1.%20NOTIFICATION%20-%20ASSISTANT%20PROFESSOR%20GRADE-I%20-%20OCT.%202026.pdf",
-    "notificationLink": "https://www.svnit.ac.in/Data/jobs/2026/October/1.%20NOTIFICATION%20-%20ASSISTANT%20PROFESSOR%20GRADE-I%20-%20OCT.%202026.pdf",
-    "applyOnlineLink": "https://www.svnit.ac.in/Data/jobs/2026/October/1.%20NOTIFICATION%20-%20ASSISTANT%20PROFESSOR%20GRADE-I%20-%20OCT.%202026.pdf",
-    "state": "Gujarat",
-    "stateCode": "gujarat",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   }
 ]

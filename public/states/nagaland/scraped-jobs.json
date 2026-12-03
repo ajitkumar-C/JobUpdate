@@ -14,7 +14,7 @@
     "applyOnlineLink": "https://kohimahighcourt.gov.in/storage/notice/1166/1795763226_xOFc3tfwOH6I.pdf",
     "state": "Nagaland",
     "stateCode": "nagaland",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "nagaland-nit nagaland-junior-research-fellow",
@@ -31,7 +31,7 @@
     "applyOnlineLink": "https://www.nitnagaland.ac.in/templates/g5_helium/PDF/RECRUITMENT/CSIR_JRF_Advertisement_2026.pdf",
     "state": "Nagaland",
     "stateCode": "nagaland",
-    "scrapedAt": "2026-12-02"
+    "scrapedAt": "2026-12-03"
   },
   {
     "id": "nagaland-iocl eastern region-technician-apprentice-trade-apprentice-other-posts",
@@ -48,7 +48,7 @@
     "applyOnlineLink": "https://nats.education.gov.in/student_register.php",
     "state": "Nagaland",
     "stateCode": "nagaland",
-    "scrapedAt": "2026-12-02",
+    "scrapedAt": "2026-12-03",
     "fees": [
       {
         "category": "Fee",
@@ -368,80 +368,6 @@
       "Ensure all profile details (Caste, Educational background, Personal credentials, aggregate percentage) are correctly appearing in the application before submission.",
       "Application window: 13th November 2026 (10:00 AM) to 12th December 2026 (5:00 PM).",
       "Candidates applying for more than one discipline code will be summarily rejected. Apply for ANY ONE DISCIPLINE CODE ONLY."
-    ]
-  },
-  {
-    "id": "nagaland-directorate of horticulture nagaland-driver",
-    "title": "Directorate of Horticulture Nagaland Recruitment 2026 – Driver Posts",
-    "shortInfo": "Directorate of Horticulture Nagaland has announced notification for Driver posts. Required qualification: 8th. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "2",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://ipr.nagaland.gov.in/sites/default/files/2026-11/DOC-20261112-WA0053.pdf",
-    "notificationLink": "https://ipr.nagaland.gov.in/sites/default/files/2026-11/DOC-20261112-WA0053.pdf",
-    "applyOnlineLink": "https://ipr.nagaland.gov.in/sites/default/files/2026-11/DOC-20261112-WA0053.pdf",
-    "state": "Nagaland",
-    "stateCode": "nagaland",
-    "scrapedAt": "2026-12-02"
-  },
-  {
-    "id": "nagaland-nagaland police-constable-gd-",
-    "title": "Nagaland Police Recruitment 2026 – Constable (GD) Posts",
-    "shortInfo": "Nagaland Police has announced notification for Constable (GD) posts. Required qualification: Class-6 Pass, Class-8 Pass. Last date to apply: 30-11-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1137",
-    "lastDate": "30-11-26",
-    "officialWebsite": "https://police.nagaland.gov.in",
-    "notificationLink": "https://police.nagaland.gov.in/wp-content/uploads/2026/10/advertisement-2026.pdf",
-    "applyOnlineLink": "https://nagalandpolicerecruitment.in",
-    "state": "Nagaland",
-    "stateCode": "nagaland",
-    "scrapedAt": "2026-12-02",
-    "fees": [
-      {
-        "category": "All Candidates",
-        "fee": "₹300/-"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Opening Date for Online Application",
-        "date": "31/10/2026"
-      },
-      {
-        "event": "Closing Date for Online Application",
-        "date": "30/11/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Constable (GD) - Court Compliance Posts",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Constable (GD) - Backlog Vacancies",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the Nagaland Police Registration Portal at https://nagalandpolicerecruitment.in.",
-      "Fill in the Online Application Form with accurate details.",
-      "Upload self-attested photocopies of required documents: Educational Qualification certificates, Proof of Identity (Aadhaar/PAN/Driving License/EPIC), Indigenous Inhabitant Certificate, Scheduled Tribe/Backward Tribe Certificate, and Proof of Date of Birth (Birth Certificate/Matriculation Admit Card).",
-      "Pay the non-refundable examination fee of ₹300/- online.",
-      "Submit the application and download the Admit Card generated upon successful completion.",
-      "If applicable, provide details of the relevant Writ Petition (for Respondents/Petitioners covered by the High Court judgments)."
     ]
   }
 ]

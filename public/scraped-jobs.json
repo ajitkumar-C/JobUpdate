@@ -1050,47 +1050,91 @@
     "totalVacanciesCount": "Refer to Notification"
   },
   {
-    "id": "latest-jobs-uksssc-constable-various-2026",
-    "title": "UKSSSC Constable Various Post Recruitment 2026",
+    "id": "latest-jobs-iocl-panipath-refinary-apprentice-2026",
+    "title": "IOCL Panipath Refinary Apprentice Recruitment 2026",
     "category": "Latest Jobs",
     "postDate": "2026-12-05",
-    "shortInfo": "UKSSSC Constable Various Post Recruitment 2026. Read notification for detailed information.",
-    "applicationStart": "08 December 2026",
-    "applicationLastDate": "30 December 2026",
-    "feeLastDate": "30 December 2026",
-    "examDate": "Notify Later",
-    "admitCardDate": "Before Exam",
-    "resultDate": "Will Be Updated Here Soon",
+    "shortInfo": "IOCL Panipath Refinary Apprentice Recruitment 2026. Read notification for detailed information.",
+    "applicationStart": "04 December 2026",
+    "applicationLastDate": "20 December 2026",
+    "feeLastDate": "20 December 2026",
+    "examDate": "To be announced",
+    "admitCardDate": "To be announced",
     "fees": {
-      "generalObc": "₹ 300/–",
-      "scStPh": "₹ 150/-",
-      "paymentMode": "Payment Mode (Online): You can make the payment using the following methods:\n\nDebit Card\nCredit Card\nInternet Banking\nIMPS\nCash Card / Mobile Wallet"
+      "generalObc": "Refer to Notification",
+      "scStPh": "Refer to Notification",
+      "paymentMode": "Payment Mode (Online): You can make the payment using the following methods:"
     },
     "ageLimit": {
-      "min": "18 – 21 Years",
-      "max": "25 – 35 years Post Wise",
+      "min": "18 Years",
+      "max": "24 Years",
       "relaxationText": "Age relaxation applies as per rules."
     },
     "vacancies": [
       {
-        "postName": "UKSSSC Constable Various Post",
-        "totalPost": "Refer to Notification",
-        "eligibility": "See official guidelines"
+        "postName": "Trade Apprentice – Attendant Operator (Chemical Plant)",
+        "totalPost": "60",
+        "eligibility": "Refer to official notification details"
+      },
+      {
+        "postName": "Trade Apprentice (Fitter) (Mechanical)",
+        "totalPost": "50",
+        "eligibility": "Refer to official notification details"
+      },
+      {
+        "postName": "Technician Apprentice (Chemical)",
+        "totalPost": "45",
+        "eligibility": "Refer to official notification details"
+      },
+      {
+        "postName": "Technician Apprentice (Mechanical)",
+        "totalPost": "40",
+        "eligibility": "Refer to official notification details"
+      },
+      {
+        "postName": "Technician Apprentice (Electrical)",
+        "totalPost": "60",
+        "eligibility": "Refer to official notification details"
+      },
+      {
+        "postName": "Technician Apprentice (Instrumentation)",
+        "totalPost": "26",
+        "eligibility": "Refer to official notification details"
+      },
+      {
+        "postName": "Trade Apprentice- Secretarial Assistant (Panipat)",
+        "totalPost": "19",
+        "eligibility": "Refer to official notification details"
+      },
+      {
+        "postName": "Trade Apprentice- Secretarial Assistant (New Delhi)",
+        "totalPost": "07",
+        "eligibility": "Refer to official notification details"
+      },
+      {
+        "postName": "Trade Apprentice- Accountant",
+        "totalPost": "01",
+        "eligibility": "Refer to official notification details"
+      },
+      {
+        "postName": "Trade Apprentice- Data Entry Operator (Fresher)",
+        "totalPost": "16",
+        "eligibility": "Refer to official notification details"
       }
     ],
     "importantLinks": {
-      "applyOnline": "https://whatsapp.com/channel/0029VaAbQf01NCrYADMLt00L",
-      "downloadNotification": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
-      "officialWebsite": "https://sssc.uk.gov.in/",
+      "applyOnline": "https://nats.education.gov.in/student_login.php",
+      "downloadNotification": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
+      "officialWebsite": "https://iocl.com/apprenticeships",
       "resultUrl": "https://sarkariresult.com.cm/"
     },
     "status": "active",
     "salary": "As per Government Rules / Pay Matrix",
     "selectionProcess": [
       "Written Examination (CBT / OMR)",
-      "Physical Efficiency & Measurement Test (PET / PST)",
+      "Skill / Trade Test (if applicable)",
       "Document Verification (DV)",
-      "Detailed Medical Examination (DME)"
+      "Medical Examination (As per Rules)"
     ],
     "howToApply": [
       "Check your eligibility, educational qualifications, and age criteria from the official notification.",
@@ -1100,8 +1144,8 @@
       "Pay the prescribed examination fee through Net Banking, Debit/Credit Card, or UPI (if applicable).",
       "Review the filled application form preview, submit, and take a printout of the final confirmation receipt."
     ],
-    "jobLocation": "Uttarakhand",
-    "totalVacanciesCount": "Refer to Notification"
+    "jobLocation": "All India / State-Wise",
+    "totalVacanciesCount": "324 Posts"
   },
   {
     "id": "answer-key-upessc-up-primary-teacher-answer-key",
@@ -2034,6 +2078,60 @@
       "Review the filled application form preview, submit, and take a printout of the final confirmation receipt."
     ],
     "jobLocation": "All India (Central Govt)",
+    "totalVacanciesCount": "Refer to Notification"
+  },
+  {
+    "id": "latest-jobs-uksssc-constable-various-2026",
+    "title": "UKSSSC Constable Various Post Recruitment 2026",
+    "category": "Latest Jobs",
+    "postDate": "2026-12-05",
+    "shortInfo": "UKSSSC Constable Various Post Recruitment 2026. Read notification for detailed information.",
+    "applicationStart": "08 December 2026",
+    "applicationLastDate": "30 December 2026",
+    "feeLastDate": "30 December 2026",
+    "examDate": "Notify Later",
+    "admitCardDate": "Before Exam",
+    "resultDate": "Will Be Updated Here Soon",
+    "fees": {
+      "generalObc": "₹ 300/–",
+      "scStPh": "₹ 150/-",
+      "paymentMode": "Payment Mode (Online): You can make the payment using the following methods:\n\nDebit Card\nCredit Card\nInternet Banking\nIMPS\nCash Card / Mobile Wallet"
+    },
+    "ageLimit": {
+      "min": "18 – 21 Years",
+      "max": "25 – 35 years Post Wise",
+      "relaxationText": "Age relaxation applies as per rules."
+    },
+    "vacancies": [
+      {
+        "postName": "UKSSSC Constable Various Post",
+        "totalPost": "Refer to Notification",
+        "eligibility": "See official guidelines"
+      }
+    ],
+    "importantLinks": {
+      "applyOnline": "https://whatsapp.com/channel/0029VaAbQf01NCrYADMLt00L",
+      "downloadNotification": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
+      "officialWebsite": "https://sssc.uk.gov.in/",
+      "resultUrl": "https://sarkariresult.com.cm/"
+    },
+    "status": "active",
+    "salary": "As per Government Rules / Pay Matrix",
+    "selectionProcess": [
+      "Written Examination (CBT / OMR)",
+      "Physical Efficiency & Measurement Test (PET / PST)",
+      "Document Verification (DV)",
+      "Detailed Medical Examination (DME)"
+    ],
+    "howToApply": [
+      "Check your eligibility, educational qualifications, and age criteria from the official notification.",
+      "Visit the official website and complete One-Time Registration (OTR) if you are a new applicant.",
+      "Carefully fill in your personal details, educational qualifications, and address in the online form.",
+      "Upload required scanned documents, recent passport-size photograph, and signature in specified sizes.",
+      "Pay the prescribed examination fee through Net Banking, Debit/Credit Card, or UPI (if applicable).",
+      "Review the filled application form preview, submit, and take a printout of the final confirmation receipt."
+    ],
+    "jobLocation": "Uttarakhand",
     "totalVacanciesCount": "Refer to Notification"
   },
   {

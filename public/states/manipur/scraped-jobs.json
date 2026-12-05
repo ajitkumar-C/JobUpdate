@@ -1,5 +1,39 @@
 [
   {
+    "id": "manipur-msahc-president",
+    "title": "MSAHC Recruitment 2026 – President Posts",
+    "shortInfo": "MSAHC has announced notification for President posts. Required qualification: PG. Last date to apply: 18-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "4",
+    "lastDate": "18-12-26",
+    "officialWebsite": "https://manipurhealthdirectorate.mn.gov.in/uploads/news/2026/12/04/Notification_inviting_applications_for_President,_Autonomous_Boards,MSAHC_001_compressed.pdf",
+    "notificationLink": "https://manipurhealthdirectorate.mn.gov.in/uploads/news/2026/12/04/Notification_inviting_applications_for_President,_Autonomous_Boards,MSAHC_001_compressed.pdf",
+    "applyOnlineLink": "https://manipurhealthdirectorate.mn.gov.in/uploads/news/2026/12/04/Notification_inviting_applications_for_President,_Autonomous_Boards,MSAHC_001_compressed.pdf",
+    "state": "Manipur",
+    "stateCode": "manipur",
+    "scrapedAt": "2026-12-05"
+  },
+  {
+    "id": "manipur-dhs-secretary",
+    "title": "DHS Recruitment 2026 – Secretary Posts",
+    "shortInfo": "DHS has announced notification for Secretary posts. Required qualification: Graduate, PG. Last date to apply: 15-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "15-12-26",
+    "officialWebsite": "https://manipurhealthdirectorate.mn.gov.in/uploads/news/2026/12/04/Notification_inviting_applications_for_Secretary,_MSAHC_001_compressed.pdf",
+    "notificationLink": "https://manipurhealthdirectorate.mn.gov.in/uploads/news/2026/12/04/Notification_inviting_applications_for_Secretary,_MSAHC_001_compressed.pdf",
+    "applyOnlineLink": "https://manipurhealthdirectorate.mn.gov.in/uploads/news/2026/12/04/Notification_inviting_applications_for_Secretary,_MSAHC_001_compressed.pdf",
+    "state": "Manipur",
+    "stateCode": "manipur",
+    "scrapedAt": "2026-12-05"
+  },
+  {
     "id": "manipur-svnirtar-deo-nurse-special-educator-social-worker-amp-other",
     "title": "SVNIRTAR Recruitment 2026 – DEO, Nurse, Special Educator, Social Worker &amp; Other Posts",
     "shortInfo": "SVNIRTAR has announced notification for DEO, Nurse, Special Educator, Social Worker &amp; Other posts. Required qualification: 10th, Degree, D.Ed/B.Ed, MA, Diploma, BPT, M.Phil. Last date to apply: 30-12-26.",
@@ -14,7 +48,7 @@
     "applyOnlineLink": "https://recruitment.svnirtar.in/",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-04",
+    "scrapedAt": "2026-12-05",
     "fees": [
       {
         "category": "General/OBC/EWS",
@@ -160,7 +194,7 @@
     "applyOnlineLink": "https://www.manipuruniv.ac.in/upload/recruitmentDBTbotany23nov2026.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-04"
+    "scrapedAt": "2026-12-05"
   },
   {
     "id": "manipur-cau-osd-works-",
@@ -177,7 +211,7 @@
     "applyOnlineLink": "https://cau.ac.in/wp-content/uploads/2026/11/osd_works_2.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-04"
+    "scrapedAt": "2026-12-05"
   },
   {
     "id": "manipur-ibsd-scientist-c-scientist-d-and-more",
@@ -194,7 +228,7 @@
     "applyOnlineLink": "https://ibsd.gov.in/notice-tender-vacancy/job-portal",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-04"
+    "scrapedAt": "2026-12-05"
   },
   {
     "id": "manipur-iocl eastern region-technician-apprentice-trade-apprentice-other-posts",
@@ -211,7 +245,7 @@
     "applyOnlineLink": "https://nats.education.gov.in/student_register.php",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-04",
+    "scrapedAt": "2026-12-05",
     "fees": [
       {
         "category": "Fee",

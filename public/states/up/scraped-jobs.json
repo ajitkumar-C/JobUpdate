@@ -1,5 +1,666 @@
 [
   {
+    "id": "up-dpo mahoba-anganwadi-worker",
+    "title": "DPO Mahoba Recruitment 2026 – Anganwadi Worker Posts",
+    "shortInfo": "DPO Mahoba has announced notification for Anganwadi Worker posts. Required qualification: Intermediate/12th passed. Last date to apply: 27-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "150",
+    "lastDate": "27-12-26",
+    "officialWebsite": "https://upanganwadibharti.in",
+    "notificationLink": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf",
+    "applyOnlineLink": "https://upanganwadibharti.in",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Application Start Date",
+        "date": "06/12/2026"
+      },
+      {
+        "event": "Online Application Last Date",
+        "date": "27/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Anganwadi Worker (Anganwadi Karyakatri) - Kabraai (Rural)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Worker (Anganwadi Karyakatri) - Jaitpur (Rural)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Worker (Anganwadi Karyakatri) - Panwari (Rural)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Worker (Anganwadi Karyakatri) - Charkhari (Rural)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official departmental website: http://upanganwadibharti.in",
+      "Fill the online application form carefully and correctly in the prescribed format available on the website.",
+      "Upload self-attested copies of all required documents (clean and legible) as mentioned in the online form.",
+      "No offline application/form/document will be accepted under any circumstances.",
+      "Defective/incomplete applications will be rejected and the applicant will be solely responsible.",
+      "Online applications will be accepted from 06 December 2026 to 27 December 2026 till midnight 12:00 AM.",
+      "Before filling the application, carefully read the Government Order No. 1/1092245/2025/3313/58-1-2025 (1917687) dated 17 September 2025 and other guidelines available on the departmental website."
+    ]
+  },
+  {
+    "id": "up-hurl-non-executive-ftc-executive",
+    "title": "HURL Recruitment 2026 – Non-Executive, FTC, Executive Posts",
+    "shortInfo": "HURL has announced notification for Non-Executive, FTC, Executive posts. Required qualification: MSW, Graduate, B.Tech / B.E, Diploma, LLB, MBA / PGDM, MBBS, MCA. Last date to apply: 18-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "80",
+    "lastDate": "18-12-26",
+    "officialWebsite": "https://hurl.net.in",
+    "notificationLink": "https://hrms.hurl.net.in/files/Advt%20E-06-26%20-%20final7d6ec1.pdf",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/hurl-executive-non-executive-ftc-recruitment-2026/",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date of Submitting Application",
+        "date": "01/12/2026"
+      },
+      {
+        "event": "Last Date of Submitting Application",
+        "date": "18/12/2026"
+      },
+      {
+        "event": "Cut-off Date for Calculating Age & Experience",
+        "date": "30/09/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Engineer (Ammonia)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer (Ammonia)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Engineer (Ammonia)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Engineer (Urea)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer (Urea)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Engineer (Urea)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Manager (Instrumentation)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Manager (Instrumentation)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer (Mechanical)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Engineer (Mechanical)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer (Electrical)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Engineer (Electrical)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Engineer IT (SAP FICO Module)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Manager IT (SAP FICO Module)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Engineer IT (SAP MM Module)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Manager IT (SAP MM Module)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional Chief Manager HR",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer Assistant (I) Grade 1 - Ammonia",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer Assistant (II) Grade 2 - Ammonia",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer Assistant (I) Grade 1 - Urea",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer Assistant (II) Grade 2 - Urea",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer Assistant (I) Grade 1 - Urea Product Handling (UPH) Operations",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer Assistant (II) Grade 2 - Urea Product Handling (UPH) Operations",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer Assistant (I) Grade 1 - Instrumentation",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer Assistant (II) Grade 2 - Instrumentation",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer Assistant (I) Grade 1 - Quality Assurance & Inspection (Mechanical)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer Assistant (II) Grade 2 - Quality Assurance & Inspection (Mechanical)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer Assistant (I) Grade 1 - Mechanical",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer Assistant (II) Grade 2 - Mechanical",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer Assistant (I) Grade 1 - Electrical",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer Assistant (II) Grade 2 - Electrical",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Manager Security (FTC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Manager Security (FTC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Officer Security (FTC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Dy. Manager CSR (FTC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Asst. Manager CSR (FTC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Manager Marketing - Consumer Insights & New Product Development (FTC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Manager Marketing - Consumer Insights & New Product Development (FTC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Manager Marketing - Supply Chain Management (FTC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Manager Marketing - Supply Chain Management (FTC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Manager Medical (FTC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Manager Medical (FTC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Officer Medical (FTC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official HURL website: https://hrms.hurl.net.in/jobs or HURL Career section.",
+      "Register on the portal before applying.",
+      "Fill in the online application form carefully. No modifications are allowed after submission.",
+      "Upload a passport size photograph and signature in jpg/jpeg format (Maximum size limit &#8211; 1 MB).",
+      "Upload scanned copies of all necessary Passing Certificates and Mark Sheets of essential educational qualifications.",
+      "Upload all Post Qualification Experience Certificates mentioning the nature of the job handled, date of joining and relieving (Max Size 500 KB).",
+      "Submit CTC details/salary slips along with the application form.",
+      "Submit only one application for one position. Application once submitted cannot be altered.",
+      "The cut-off date for determining age limit and experience is 30/09/2026."
+    ]
+  },
+  {
+    "id": "up-cao-personal-assistant-pa-steno-d-",
+    "title": "CAO Recruitment 2026 – Personal Assistant (PA) / Steno 'D' Posts",
+    "shortInfo": "CAO has announced notification for Personal Assistant (PA) / Steno 'D' posts. Required qualification: Other. Last date to apply: 21-12-26.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "21-12-26",
+    "officialWebsite": "https://caomod.gov.in/storage/circulars/en/tpRNeDsvdZkkzzdAl78b.pdf",
+    "notificationLink": "https://caomod.gov.in/storage/circulars/en/tpRNeDsvdZkkzzdAl78b.pdf",
+    "applyOnlineLink": "https://caomod.gov.in/storage/circulars/en/tpRNeDsvdZkkzzdAl78b.pdf",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08"
+  },
+  {
+    "id": "up-sgkm-assistant-professor-history-assistant-professor-sa",
+    "title": "SGKM Recruitment 2026 – Assistant Professor (History), Assistant Professor (Sanskrit) Posts",
+    "shortInfo": "SGKM has announced notification for Assistant Professor (History), Assistant Professor (Sanskrit) posts. Required qualification: M.Phil / Ph.D. Last date to apply: 15-12-26.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "2",
+    "lastDate": "15-12-26",
+    "officialWebsite": "https://www.lkouniv.ac.in/site/writereaddata/siteContent/2026120716085684649155_07126.pdf",
+    "notificationLink": "https://www.lkouniv.ac.in/site/writereaddata/siteContent/2026120716085684649155_07126.pdf",
+    "applyOnlineLink": "https://www.lkouniv.ac.in/site/writereaddata/siteContent/2026120716085684649155_07126.pdf",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08"
+  },
+  {
+    "id": "up-uoa-field-investigator",
+    "title": "UoA Recruitment 2026 – Field Investigator Posts",
+    "shortInfo": "UoA has announced notification for Field Investigator posts. Required qualification: Graduate. Last date to apply: 08-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "2",
+    "lastDate": "08-12-26",
+    "officialWebsite": "https://www.allduniv.ac.in/upload/file_collection/Advertisement%20for%20Field%20Investigator%200712.pdf",
+    "notificationLink": "https://www.allduniv.ac.in/upload/file_collection/Advertisement%20for%20Field%20Investigator%200712.pdf",
+    "applyOnlineLink": "https://www.allduniv.ac.in/upload/file_collection/Advertisement%20for%20Field%20Investigator%200712.pdf",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08"
+  },
+  {
+    "id": "up-allahabad university-junior-research-assistant",
+    "title": "Allahabad University Recruitment 2026 – Junior Research Assistant Posts",
+    "shortInfo": "Allahabad University has announced notification for Junior Research Assistant posts. Required qualification: M.Sc, B.Sc. Last date to apply: 20-12-26.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "20-12-26",
+    "officialWebsite": "https://www.allduniv.ac.in/upload/file_collection/Dr%20Rahul%20Zoo%20CST%20to%20ICT_0712.pdf",
+    "notificationLink": "https://www.allduniv.ac.in/upload/file_collection/Dr%20Rahul%20Zoo%20CST%20to%20ICT_0712.pdf",
+    "applyOnlineLink": "https://www.allduniv.ac.in/upload/file_collection/Dr%20Rahul%20Zoo%20CST%20to%20ICT_0712.pdf",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08"
+  },
+  {
+    "id": "up-iit kanpur-senior-project-associate",
+    "title": "IIT Kanpur Recruitment 2026 – Senior Project Associate Posts",
+    "shortInfo": "IIT Kanpur has announced notification for Senior Project Associate posts. Required qualification: B.Tech / B.E. Last date to apply: 18-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "2",
+    "lastDate": "18-12-26",
+    "officialWebsite": "https://www.iitk.ac.in/dord/project/che-spa-07-12-26.html",
+    "notificationLink": "https://www.iitk.ac.in/dord/project/che-spa-07-12-26.html",
+    "applyOnlineLink": "https://www.iitk.ac.in/dord/project/che-spa-07-12-26.html",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08"
+  },
+  {
+    "id": "up-mact kushinagar-assistant-accountant",
+    "title": "MACT Kushinagar Recruitment 2026 – Assistant Accountant Posts",
+    "shortInfo": "MACT Kushinagar has announced notification for Assistant Accountant posts. Required qualification: Retired Staff. Last date to apply: 15-12-26.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "15-12-26",
+    "officialWebsite": "https://www.allahabadhighcourt.in/event/event_27776_07-12-2026.pdf",
+    "notificationLink": "https://www.allahabadhighcourt.in/event/event_27776_07-12-2026.pdf",
+    "applyOnlineLink": "https://www.allahabadhighcourt.in/event/event_27776_07-12-2026.pdf",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08"
+  },
+  {
+    "id": "up-igrua-assistant",
+    "title": "IGRUA Recruitment 2026 – Assistant Posts",
+    "shortInfo": "IGRUA has announced notification for Assistant posts. Required qualification: Graduate. Last date to apply: 25-12-26.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "3",
+    "lastDate": "25-12-26",
+    "officialWebsite": "https://igrua.gov.in/sites/default/files/Advertisement_Asst..pdf",
+    "notificationLink": "https://igrua.gov.in/sites/default/files/Advertisement_Asst..pdf",
+    "applyOnlineLink": "https://igrua.gov.in/sites/default/files/Advertisement_Asst..pdf",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08"
+  },
+  {
+    "id": "up-igrua-instructor",
+    "title": "IGRUA Recruitment 2026 – Instructor Posts",
+    "shortInfo": "IGRUA has announced notification for Instructor posts. Required qualification: Diploma, B.Tech / B.E. Last date to apply: 25-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "25-12-26",
+    "officialWebsite": "https://igrua.gov.in/sites/default/files/Advertisement_Instructor%20Airframe%20%20Power%20Plant.pdf",
+    "notificationLink": "https://igrua.gov.in/sites/default/files/Advertisement_Instructor%20Airframe%20%20Power%20Plant.pdf",
+    "applyOnlineLink": "https://igrua.gov.in/sites/default/files/Advertisement_Instructor%20Airframe%20%20Power%20Plant.pdf",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08"
+  },
+  {
+    "id": "up-uppcl-company-secretary",
+    "title": "UPPCL Recruitment 2026 – Company Secretary Posts",
+    "shortInfo": "UPPCL has announced notification for Company Secretary posts. Required qualification: LLB. Last date to apply: 31-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "31-12-26",
+    "officialWebsite": "https://uppcl.org/site/writereaddata/siteContent/202510081323323885ADVT%20CS.pdf",
+    "notificationLink": "https://uppcl.org/site/writereaddata/siteContent/202510081323323885ADVT%20CS.pdf",
+    "applyOnlineLink": "https://uppcl.org/site/writereaddata/siteContent/202510081323323885ADVT%20CS.pdf",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08"
+  },
+  {
+    "id": "up-regional ayurvedic and unani officer, ballia-yoga-instructor-yoga-instructor-male-female-amp-mo",
+    "title": "Regional Ayurvedic and Unani Officer, Ballia Recruitment 2026 – Yoga Instructor, Yoga Instructor (Male / Female) &amp; More Posts",
+    "shortInfo": "Regional Ayurvedic and Unani Officer, Ballia has announced notification for Yoga Instructor, Yoga Instructor (Male / Female) &amp; More posts. Required qualification: Intermediate, 12th Pass, B.Sc, M.Sc, B.A, M.A, Diploma, PG Diploma. Last date to apply: 31-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "26",
+    "lastDate": "31-12-26",
+    "officialWebsite": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/12/17964743027046.pdf",
+    "notificationLink": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/12/17964743027046.pdf",
+    "applyOnlineLink": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/12/17964743027046.pdf",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08"
+  },
+  {
+    "id": "up-rmlau-field-assistant-research-assistant-amp-more",
+    "title": "RMLAU Recruitment 2026 – Field Assistant, Research Assistant &amp; More Posts",
+    "shortInfo": "RMLAU has announced notification for Field Assistant, Research Assistant &amp; More posts. Required qualification: M.Sc, 12th Pass, B.Sc, B.Tech / B.E, M.E / M.Tech. Last date to apply: 20-12-26.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "12",
+    "lastDate": "20-12-26",
+    "officialWebsite": "https://www.rmlau.ac.in/news/RMLCareer_051226034631.pdf",
+    "notificationLink": "https://www.rmlau.ac.in/news/RMLCareer_051226034631.pdf",
+    "applyOnlineLink": "https://www.rmlau.ac.in/news/RMLCareer_051226034631.pdf",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08"
+  },
+  {
+    "id": "up-iet lucknow-junior-research-assistant",
+    "title": "IET Lucknow Recruitment 2026 – Junior Research Assistant Posts",
+    "shortInfo": "IET Lucknow has announced notification for Junior Research Assistant posts. Required qualification: M.E / M.Tech, B.Tech / B.E. Last date to apply: 14-12-26.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "14-12-26",
+    "officialWebsite": "https://ietlucknow.ac.in/sites/default/files/pdf/2026/12/dc_pro.pdf",
+    "notificationLink": "https://ietlucknow.ac.in/sites/default/files/pdf/2026/12/dc_pro.pdf",
+    "applyOnlineLink": "https://ietlucknow.ac.in/sites/default/files/pdf/2026/12/dc_pro.pdf",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08"
+  },
+  {
+    "id": "up-jnmc amu-senior-resident",
+    "title": "JNMC AMU Recruitment 2026 – Senior Resident Posts",
+    "shortInfo": "JNMC AMU has announced notification for Senior Resident posts. Required qualification: PG. Last date to apply: 12-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "3",
+    "lastDate": "12-12-26",
+    "officialWebsite": "https://api.amu.ac.in/storage/file/8003/jobs/1796447394.pdf",
+    "notificationLink": "https://api.amu.ac.in/storage/file/8003/jobs/1796447394.pdf",
+    "applyOnlineLink": "https://api.amu.ac.in/storage/file/8003/jobs/1796447394.pdf",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08"
+  },
+  {
+    "id": "up-iit kanpur-project-engineer-robotics-me-",
+    "title": "IIT Kanpur Recruitment 2026 – Project Engineer (Robotics / ME) Posts",
+    "shortInfo": "IIT Kanpur has announced notification for Project Engineer (Robotics / ME) posts. Required qualification: M.E / M.Tech, M.Phil / Ph.D. Last date to apply: 30-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "2",
+    "lastDate": "30-12-26",
+    "officialWebsite": "https://www.iitk.ac.in/dord/project/me-pe-r-04-12-26.html",
+    "notificationLink": "https://www.iitk.ac.in/dord/project/me-pe-r-04-12-26.html",
+    "applyOnlineLink": "https://www.iitk.ac.in/dord/project/me-pe-r-04-12-26.html",
+    "state": "Uttar Pradesh",
+    "stateCode": "up",
+    "scrapedAt": "2026-12-08"
+  },
+  {
     "id": "up-up police-sub-inspector-si-platoon-commander-pac-amp-other-p",
     "title": "UP Police Recruitment 2026 – Sub Inspector (SI), Platoon Commander PAC &amp; Other Posts Posts",
     "shortInfo": "UP Police has announced notification for Sub Inspector (SI), Platoon Commander PAC &amp; Other Posts posts. Required qualification: Graduate Degree. Last date to apply: 04-01-27.",
@@ -14,7 +675,7 @@
     "applyOnlineLink": "https://www.upprpb.in/#/auth/landing",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "General / EWS / OBC Candidates",
@@ -88,7 +749,7 @@
     "applyOnlineLink": "https://dfccil.com/upload/VN_47615_031226_0UOR.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-aiims gorakhpur-various-posts",
@@ -105,7 +766,7 @@
     "applyOnlineLink": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/12/ADVERTISMENT-FOR-WEBSITE.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-siddharth university-technical-assistant",
@@ -122,7 +783,7 @@
     "applyOnlineLink": "http://suksn.in/Circular/CIR13911.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iit kanpur-project-manager",
@@ -139,7 +800,7 @@
     "applyOnlineLink": "https://www.iitk.ac.in/dord/project/scdt-pm-04-12-26.html",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iit kanpur-various-posts",
@@ -156,7 +817,7 @@
     "applyOnlineLink": "https://www.iitk.ac.in/dord/project/scdt-pts-04-12-26.html",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-mpmmcc-psychologist",
@@ -173,7 +834,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2745",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-sgpgims-project-technical-support-i",
@@ -190,7 +851,7 @@
     "applyOnlineLink": "https://sgpgims.org.in/Home/recruit/Project/2026/Proj_MolMed_DrAlok_041226.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-gbu-research-assistant",
@@ -207,7 +868,7 @@
     "applyOnlineLink": "https://www.gbu.ac.in/Content/gbudata/jobs/Rolling%20Advertisement%20Details%20and%20Application%20Form%20CELMAR%20Research%20Assistant.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-upstdc-manager-vyavasthapak-",
@@ -224,7 +885,7 @@
     "applyOnlineLink": "https://upstdc.co.in/Content/assets/img/shape/Advertisement.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-nhdc-project-director-project-assistant-amp-more",
@@ -241,7 +902,7 @@
     "applyOnlineLink": "https://storage.nhdc.org.in/nhdc/public/Career/d6317abd-baa6-41e4-8852-318ba5d698b2.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-bhel-rajbhasha-hindi-translator-grade-iii",
@@ -258,7 +919,7 @@
     "applyOnlineLink": "https://careers.bhel.in/static/FTA%20FSIP%20Advertisement_03.12.2026.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-kgmu-various-posts",
@@ -275,7 +936,7 @@
     "applyOnlineLink": "https://www.kgmu.org/upload_file/user_download/7ec473027e2306d0d875277be21bb919.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-nduat-guest-faculty",
@@ -292,7 +953,7 @@
     "applyOnlineLink": "https://www.nduat.org/pdf/New%20Doc%2012-03-2026%2013.42.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-amu jnmc-assistant-professor",
@@ -309,7 +970,7 @@
     "applyOnlineLink": "https://api.amu.ac.in/storage/file/8003/jobs/1796291835.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-amu-assistant-professor",
@@ -326,7 +987,7 @@
     "applyOnlineLink": "https://api.amu.ac.in/storage/file/8010/notice-and-circular/1796283352.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-up anganwadi meerut-anganwadi-worker",
@@ -343,7 +1004,7 @@
     "applyOnlineLink": "http://upanganwadibharti.in",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "Fee",
@@ -475,7 +1136,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3115f89503138416a242f40fb7d7f338e/uploads/2026/12/17962925048433.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iimt university-assistant-professor-associate-professor",
@@ -492,7 +1153,7 @@
     "applyOnlineLink": "https://iimtu.edu.in/career-details/faculty-positions-ayurveda",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-district basic education officer, jhansi-part-time-teacher-accountant-amp-more",
@@ -509,7 +1170,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s38efb100a295c0c690931222ff4467bb8/uploads/2026/12/17962016403094.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-mgug-ultrasound-technician",
@@ -526,7 +1187,7 @@
     "applyOnlineLink": "https://mgug.ac.in/admin/uploads/pdfs/MGUG_6b10f505b827b.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-mgug-bronchoscopy-technician",
@@ -543,7 +1204,7 @@
     "applyOnlineLink": "https://mgug.ac.in/admin/uploads/pdfs/MGUG_6b10f3d186530.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iiita-junior-research-assistant",
@@ -560,7 +1221,7 @@
     "applyOnlineLink": "https://iiita.ac.in/sites/default/files/CSTUP_JRA_Adv_with_App.%20Form.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-district programme officer lalitpur-anganwadi-worker-anganwadi-karyakatri-",
@@ -577,7 +1238,7 @@
     "applyOnlineLink": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796211903_5b8f6ea2.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iit bhu-junior-research-fellow",
@@ -594,7 +1255,7 @@
     "applyOnlineLink": "https://iitbhu.ac.in/contents/institute/2026/project/project_bce_jrf_biology.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iit (bhu)-assistant-professor-grade-ii-assistant-professor-g",
@@ -611,7 +1272,7 @@
     "applyOnlineLink": "https://www.iitbhu.ac.in/contents/institute/dean/dofa/doc/adv_special_drive_022026_02122026.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-jalaun district court-special-judicial-magistrate",
@@ -628,7 +1289,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec057c220a2091c26a7f5e9f1cfb0995/uploads/2026/11/2026110279.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-lucknow university-junior-research-assistant",
@@ -645,7 +1306,7 @@
     "applyOnlineLink": "https://lkouniv.ac.in/site/writereaddata/siteContent/202612011645094177Advertisement-ProjectID-8359-CSTUP_011226.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-saraswati law college-assistant-professor-principal-amp-more",
@@ -662,7 +1323,7 @@
     "applyOnlineLink": "https://ddugu.ac.in/pdf/202612012150249008434-VACANCYFILE-Saraswati-Law-College-Teacher-selection.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iiit lucknow-registrar-deputy-registrar-amp-other-posts",
@@ -679,7 +1340,7 @@
     "applyOnlineLink": "https://iiitlnt.samarth.edu.in/index.php/site/login",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "Group-A posts (Sl. Nos. 1, 2 & 3) - General/OBC/EWS",
@@ -790,7 +1451,7 @@
     "applyOnlineLink": "https://iiitlrec.samarth.edu.in/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "UR, OBC and EWS",
@@ -876,7 +1537,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2703",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-aiims gorakhpur-project-scientist",
@@ -893,7 +1554,7 @@
     "applyOnlineLink": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/12/PREVEENT_FORM.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-hal-diploma-apprentices-degree-apprentices",
@@ -910,7 +1571,7 @@
     "applyOnlineLink": "https://hal-india.co.in/backend//wp-content/uploads/career/DEGREE%20AND%20DIPLOMA%20APPRENTICES%20SELECTION%202026-27_1796095644.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iiit lucknow-junior-engineer-junior-assistant-amp-more",
@@ -927,7 +1588,7 @@
     "applyOnlineLink": "https://iiitl.ac.in/wp-content/uploads/2026/11/Non-Teaching-Advt.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iiit lucknow-associate-professor-professor-amp-more",
@@ -944,288 +1605,7 @@
     "applyOnlineLink": "https://iiitl.ac.in/wp-content/uploads/2026/11/Faculty-dvertisement.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-gsvm medical college-senior-resident-non-pg-jr-walk-in-",
-    "title": "GSVM Medical College Recruitment 2026 – Senior Resident, Non PG JR (Walk-in) Posts",
-    "shortInfo": "GSVM Medical College has announced notification for Senior Resident, Non PG JR (Walk-in) posts. Required qualification: MD/MS/DNB, MBBS/BDS. Last date to apply: 02-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "135",
-    "lastDate": "02-12-26",
-    "officialWebsite": "https://gsvmmedicalcollege.com",
-    "notificationLink": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Sr-hospital-Adm-Interview.pdf",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/gsvm-medical-college-senior-resident-recruitment-2026/",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07",
-    "fees": [],
-    "dates": [
-      {
-        "event": "Notification Date",
-        "date": "30/11/2026"
-      },
-      {
-        "event": "Walk-in Interview Date",
-        "date": "02/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Senior Resident - Emergency Medicine (GSVM)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Anaesthesia (GSVM)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Dermatology (GSVM)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Anaesthesia Trauma (GSVM)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Radiology (GSVM)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Neurology (GSVM)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Neurosurgery (GSVM)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Psychiatric (GSVM)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Obstetrics & Gynaecology (GSVM)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Endocrinology (PMSSY)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Anaesthesia-ICU (PMSSY)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Critical Care-ICU (PMSSY)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Gastroenterology (PMSSY)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Neuro Anaesthesia-ICU (PMSSY)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Neurology (PMSSY)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Neuroradiology (PMSSY)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Neurosurgery (PMSSY)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Nephrology (PMSSY)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Pain Medicine (PMSSY)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Physical Medicine & Rehabilitation (PMSSY)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident - Urology (PMSSY)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Non PG Hospital Admin - GSVM",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Non PG Hospital Admin - J.K. Cancer Institute",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Download the application form from the official website: www.gsvmmedicalcollege.com",
-      "Fill the application form completely.",
-      "Bring all original educational certificates, 2 recent passport-size photographs, and one set of self-attested photocopies.",
-      "Bring permanent registration certificate of U.P. State Medical Council.",
-      "Candidates currently employed elsewhere must bring a No Objection Certificate (NOC) from their current employer.",
-      "Report to the PCR Room, Medical College, Kanpur on 02 December 2026 (Wednesday) at 10:00 AM for document verification and Walk-in Interview.",
-      "No TA/DA will be provided for attending the interview."
-    ]
-  },
-  {
-    "id": "up-prsu-assistant-professor-associate-professor-professor",
-    "title": "PRSU Recruitment 2026 – Assistant Professor, Associate Professor, Professor Posts",
-    "shortInfo": "PRSU has announced notification for Assistant Professor, Associate Professor, Professor posts. Required qualification: Master Degree, Ph.D. Last date to apply: 06-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "187",
-    "lastDate": "06-12-26",
-    "officialWebsite": "https://prsuniv.ac.in",
-    "notificationLink": "https://prsuniv.ac.in/Attachment/General_Intruction%20for%20Teaching%20Positions%202026-new.pdf",
-    "applyOnlineLink": "https://prsuniv.ac.in/NEW_Faculty_recruitment_frontpagenew.aspx",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07",
-    "fees": [
-      {
-        "category": "UR/OBC/EWS",
-        "fee": "Rs. 1500/-"
-      },
-      {
-        "category": "SC/ST",
-        "fee": "Rs. 1000/-"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Notification Date",
-        "date": "23/11/2026"
-      },
-      {
-        "event": "Online Application Start Date",
-        "date": "24/11/2026"
-      },
-      {
-        "event": "Online Application End Date",
-        "date": "06/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Assistant Professor (Various Departments)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Assistant Director (Prof. Rajendra Singh (Rajju Bhaiya) Shodhpeeth)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Associate Professor (Various Departments)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Professor (Various Departments)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official University website: www.prsuniv.ac.in",
-      "Fill the online application form in the prescribed format available on the University’s online portal.",
-      "Pay the prescribed application fee online: Rs. 1500 for UR/OBC/EWS and Rs. 1000 for SC/ST candidates.",
-      "Submit separate applications along with separate application fees for each position applied for.",
-      "Complete and submit the application before 06 December 2026.",
-      "Download and save a copy of the submitted online application for future correspondence.",
-      "Do NOT send hard copies of the application to the University before the interview.",
-      "Bring a printed copy of the application form and original certificates to the interview for verification."
-    ]
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-rrc north central railway-guides-quota-scouts",
@@ -1242,7 +1622,7 @@
     "applyOnlineLink": "https://rrcpryj.org/wp-content/uploads/2026/11/Indicative-Notice-SG_English.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-rmlims-various-posts",
@@ -1259,7 +1639,7 @@
     "applyOnlineLink": "https://www.drrmlims.ac.in/Assets/pages/recruitment/Dr_Ram_Manohar_Lohia_Institute_of_Medical_Sciences_Recruitment_Notice_Project_Technical_Support_ICMR_Project_25112026.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-bhatkhande sanskriti university-office-coordinator",
@@ -1276,24 +1656,7 @@
     "applyOnlineLink": "https://www.bhatkhandeuniversity.ac.in/downloadmedia/UploadNews/pdf/C_202611301640173784.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-dlsa farrukhabad-peon-stenographer-amp-more",
-    "title": "DLSA Farrukhabad Recruitment 2026 – Peon, Stenographer &amp; More Posts",
-    "shortInfo": "DLSA Farrukhabad has announced notification for Peon, Stenographer &amp; More posts. Required qualification: As per notification. Last date to apply: 05-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "3",
-    "lastDate": "05-12-26",
-    "officialWebsite": "https://cdnbbsr.s3waas.gov.in/s3ec04e0126439e08ddfbdf4faa952dc91/uploads/2026/11/2026113024.pdf",
-    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec04e0126439e08ddfbdf4faa952dc91/uploads/2026/11/2026113024.pdf",
-    "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec04e0126439e08ddfbdf4faa952dc91/uploads/2026/11/2026113024.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-srsv-associate-head-of-department-head-of-department-am",
@@ -1310,7 +1673,7 @@
     "applyOnlineLink": "https://www.ssvv.ac.in/download/advt/advt-2026/roopkala_advt.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-district programme officer, sambhal-anganwadi-worker",
@@ -1327,7 +1690,7 @@
     "applyOnlineLink": "https://upanganwadibharti.in",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "Fee",
@@ -1447,24 +1810,7 @@
     "applyOnlineLink": "https://www.mmmut.ac.in/News_content/41103advertisment_11282026.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-hbcb &amp; mpmmmcc-multi-tasking-staff-mts-housekeeping-services",
-    "title": "HBCB &amp; MPMMMCC Recruitment 2026 – Multi-Tasking Staff (MTS) – Housekeeping Services Posts",
-    "shortInfo": "HBCB &amp; MPMMMCC has announced notification for Multi-Tasking Staff (MTS) – Housekeeping Services posts. Required qualification: 10th Pass. Last date to apply: 04-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "04-12-26",
-    "officialWebsite": "https://tmc.gov.in/postmaster/ViewFile?FileId=ayhOySUAPZ4ZlM6ontyxiA==",
-    "notificationLink": "https://tmc.gov.in/postmaster/ViewFile?FileId=ayhOySUAPZ4ZlM6ontyxiA==",
-    "applyOnlineLink": "https://tmc.gov.in/postmaster/ViewFile?FileId=ayhOySUAPZ4ZlM6ontyxiA==",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iih-various-posts",
@@ -1481,7 +1827,7 @@
     "applyOnlineLink": "https://nmi.gov.in/downloads/Academic_affairs.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-cihts-pharmacist-junior-office-assistant-amp-more",
@@ -1498,7 +1844,7 @@
     "applyOnlineLink": "https://cihts.ac.in/wp-content/uploads/2026/11/Advertisement-02_2026.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-upmrc-project-director",
@@ -1515,7 +1861,7 @@
     "applyOnlineLink": "https://upmrcl-media.s3.amazonaws.com/media/documents/Notification-Project_Director_rotated_YZ0HoAu.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-jncu-part-time-programme-coordinator",
@@ -1532,7 +1878,7 @@
     "applyOnlineLink": "http://jncu.in/Circular/CIR2912.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-ju anoopshahr-professor-laboratory-technician-amp-more",
@@ -1549,7 +1895,7 @@
     "applyOnlineLink": "https://jaypeeu.ac.in/Dainik%20Jagran_27.11.2026.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iit kanpur-senior-project-executive-officer",
@@ -1566,7 +1912,7 @@
     "applyOnlineLink": "https://www.iitk.ac.in/dord/project/dir-speo-27-11-26.html",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-kbcaos-junior-research-fellow-jrf-research-associate-ii",
@@ -1583,24 +1929,7 @@
     "applyOnlineLink": "https://allduniv.ac.in/upload/file_collection/advertisement%20for%20various%20posts%20under%20the%20DST%20CoE%20on%20Climate%20Change%2026112026.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-csir-nbri-senior-pat-project-assistant-amp-more",
-    "title": "CSIR-NBRI Recruitment 2026 – Senior-PAT, Project Assistant &amp; More Posts",
-    "shortInfo": "CSIR-NBRI has announced notification for Senior-PAT, Project Assistant &amp; More posts. Required qualification: M.Sc, B.Sc, Diploma, M.Phil / Ph.D. Last date to apply: 04-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "3",
-    "lastDate": "04-12-26",
-    "officialWebsite": "https://nbri.res.in/uploads/RecruitmentFile/1795696423.pdf",
-    "notificationLink": "https://nbri.res.in/uploads/RecruitmentFile/1795696423.pdf",
-    "applyOnlineLink": "https://nbri.res.in/uploads/RecruitmentFile/1795696423.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-icds mirzapur-anganwadi-helper",
@@ -1617,7 +1946,7 @@
     "applyOnlineLink": "https://upanganwadibharti.in",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "Fee",
@@ -1741,23 +2070,6 @@
     ]
   },
   {
-    "id": "up-iit kanpur-project-technical-officer",
-    "title": "IIT Kanpur Recruitment 2026 – Project Technical Officer Posts",
-    "shortInfo": "IIT Kanpur has announced notification for Project Technical Officer posts. Required qualification: Diploma, B.Sc. Last date to apply: 04-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "04-12-26",
-    "officialWebsite": "https://www.iitk.ac.in/dord/project/scdt-pto-26-11-26.html",
-    "notificationLink": "https://www.iitk.ac.in/dord/project/scdt-pto-26-11-26.html",
-    "applyOnlineLink": "https://www.iitk.ac.in/dord/project/scdt-pto-26-11-26.html",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
     "id": "up-kgbv maharajganj-pgt-principal-amp-more",
     "title": "KGBV Maharajganj Recruitment 2026 – PGT, Principal &amp; More Posts",
     "shortInfo": "KGBV Maharajganj has announced notification for PGT, Principal &amp; More posts. Required qualification: Intermediate, B.Tech / B.E, M.E / M.Tech, B.Sc, M.Sc, B.A, MCA, B.Ed, 12th Pass, Diploma, PG Diploma. Last date to apply: 10-12-26.",
@@ -1772,7 +2084,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kgbv-maharajganj-teaching-non-teaching-recruitment-2026/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "Fee",
@@ -1917,24 +2229,7 @@
     "applyOnlineLink": "https://www.mmmut.ac.in/News_content/55115advertisment_11262026.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-allahabad high court-various-posts",
-    "title": "Allahabad High Court Recruitment 2026 – Various Posts Posts",
-    "shortInfo": "Allahabad High Court has announced notification for Various Posts posts. Required qualification: Member (Technical), Member (Judicial). Last date to apply: 05-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "2",
-    "lastDate": "05-12-26",
-    "officialWebsite": "https://cdnbbsr.s3waas.gov.in/s3ec017c78335a8924215ea5c22fda1aac/uploads/2026/11/2026112628.pdf",
-    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec017c78335a8924215ea5c22fda1aac/uploads/2026/11/2026112628.pdf",
-    "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec017c78335a8924215ea5c22fda1aac/uploads/2026/11/2026112628.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-esi labour medical sevices up-physician-specialist-amp-more",
@@ -1951,7 +2246,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/esi-up-specialist-recruitment-2026/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [],
     "dates": [
       {
@@ -2034,23 +2329,6 @@
     ]
   },
   {
-    "id": "up-tmc hbch varanasi-senior-resident",
-    "title": "TMC HBCH Varanasi Recruitment 2026 – Senior Resident Posts",
-    "shortInfo": "TMC HBCH Varanasi has announced notification for Senior Resident posts. Required qualification: MS / MD. Last date to apply: 05-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "05-12-26",
-    "officialWebsite": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=xGhXpNlER2nczBMNbqc5WA==",
-    "notificationLink": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=xGhXpNlER2nczBMNbqc5WA==",
-    "applyOnlineLink": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=xGhXpNlER2nczBMNbqc5WA==",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
     "id": "up-aweil-manager-it-web",
     "title": "AWEIL Recruitment 2026 – Manager- IT Web Posts",
     "shortInfo": "AWEIL has announced notification for Manager- IT Web posts. Required qualification: M.Sc, MCA, B.Tech / B.E. Last date to apply: 12-12-26.",
@@ -2065,7 +2343,7 @@
     "applyOnlineLink": "https://ddpdoo.gov.in/storage/document/6b06d705c2a91.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iit (bhu)-junior-research-fellow",
@@ -2082,7 +2360,7 @@
     "applyOnlineLink": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_civ_geodetic.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-aiims gorakhpur-project-research-scientist-lab-assistant-data-entr",
@@ -2099,7 +2377,7 @@
     "applyOnlineLink": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/11/ADVERTISEMENT-New.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-university of allahabad-junior-research-assistant",
@@ -2116,7 +2394,7 @@
     "applyOnlineLink": "https://www.allduniv.ac.in/upload/file_collection/JRA%20ADVT%20%20UOA%20project%20ID%207711%20UPCST.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-aiims gorakhpur-associate-professor-professor-amp-more",
@@ -2133,7 +2411,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/aiims-gorakhpur-faculty-jobs-2026/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "General/OBC/EWS",
@@ -2209,40 +2487,6 @@
     ]
   },
   {
-    "id": "up-mgug-various-posts",
-    "title": "MGUG Recruitment 2026 – Various Posts Posts",
-    "shortInfo": "MGUG has announced notification for Various Posts posts. Required qualification: Carpenter. Last date to apply: 05-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "05-12-26",
-    "officialWebsite": "https://mgug.ac.in/admin/uploads/pdfs/MGUG_6b05dd0a37dba.pdf",
-    "notificationLink": "https://mgug.ac.in/admin/uploads/pdfs/MGUG_6b05dd0a37dba.pdf",
-    "applyOnlineLink": "https://mgug.ac.in/admin/uploads/pdfs/MGUG_6b05dd0a37dba.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-mgug-assistant-security-officer",
-    "title": "MGUG Recruitment 2026 – Assistant Security Officer Posts",
-    "shortInfo": "MGUG has announced notification for Assistant Security Officer posts. Required qualification: Graduate. Last date to apply: 05-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "2",
-    "lastDate": "05-12-26",
-    "officialWebsite": "https://mgug.ac.in/admin/uploads/pdfs/MGUG_6b05dcc097e00.pdf",
-    "notificationLink": "https://mgug.ac.in/admin/uploads/pdfs/MGUG_6b05dcc097e00.pdf",
-    "applyOnlineLink": "https://mgug.ac.in/admin/uploads/pdfs/MGUG_6b05dcc097e00.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
     "id": "up-bel-field-operation-engineer-project-engineer",
     "title": "BEL Recruitment 2026 – Field Operation Engineer, Project Engineer Posts",
     "shortInfo": "BEL has announced notification for Field Operation Engineer, Project Engineer posts. Required qualification: BE/B.Tech, B.Sc. Last date to apply: 09-12-26.",
@@ -2257,7 +2501,7 @@
     "applyOnlineLink": "https://jobapply.in/BEL2026BNGHLSSCB",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "Senior Field Operation Engineer (Sr FOE)",
@@ -2366,81 +2610,6 @@
     ]
   },
   {
-    "id": "up-bbau-ra-sra",
-    "title": "BBAU Recruitment 2026 – RA / SRA Posts",
-    "shortInfo": "BBAU has announced notification for RA / SRA posts. Required qualification: MCA, B.Tech / B.E, M.E / M.Tech, M.Sc. Last date to apply: 03-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "03-12-26",
-    "officialWebsite": "https://www.bbau.ac.in/Office%20Notice/off%20note/nov26/Walk%20In%20Interview%20Notification.pdf",
-    "notificationLink": "https://www.bbau.ac.in/Office%20Notice/off%20note/nov26/Walk%20In%20Interview%20Notification.pdf",
-    "applyOnlineLink": "https://www.bbau.ac.in/Office%20Notice/off%20note/nov26/Walk%20In%20Interview%20Notification.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-bhadohi district court-senior-assistant-principal-assistant",
-    "title": "Bhadohi District Court Recruitment 2026 – Senior Assistant, Principal Assistant Posts",
-    "shortInfo": "Bhadohi District Court has announced notification for Senior Assistant, Principal Assistant posts. Required qualification: Retired Staff. Last date to apply: 05-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "40",
-    "lastDate": "05-12-26",
-    "officialWebsite": "https://bhadohi.dcourts.gov.in/",
-    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec05b5b0db7f3a77ca4fcf9eca57aa71/uploads/2026/11/2026112491.pdf",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/bhadohi-district-court-senior-assistant-recruitment-2026/",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07",
-    "fees": [
-      {
-        "category": "Fee",
-        "fee": "Not Mentioned"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Notification Date",
-        "date": "24/11/2026"
-      },
-      {
-        "event": "Last Date to Apply",
-        "date": "05/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Principal Assistant (Pradhan Sahayak)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Assistant (Varishtha Sahayak)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Eligible retired employees of District Courts who have not completed 65 years of age may apply.",
-      "Applicants must submit their application along with age certificate and health certificate.",
-      "Applications must be submitted to the Administrative Office, District Judge, Bhadohi by 5:00 PM on 05.12.2026.",
-      "Applications must be submitted in the prescribed format.",
-      "Attach self-attested copies of last pay certificate and last pension certificate.",
-      "Employees from districts other than Bhadohi must attach self-attested photocopies of ACRs of the last five years.",
-      "Applications received after the stipulated time will not be considered."
-    ]
-  },
-  {
     "id": "up-upstdc-junior-engineer-assistant-engineer",
     "title": "UPSTDC Recruitment 2026 – Junior Engineer, Assistant Engineer Posts",
     "shortInfo": "UPSTDC has announced notification for Junior Engineer, Assistant Engineer posts. Required qualification: B.Tech / B.E. Last date to apply: 31-12-26.",
@@ -2455,24 +2624,7 @@
     "applyOnlineLink": "https://upstdc.co.in/Content/assets/img/shape/DocScanner%2023%20Nov%202026%203-11%E2%80%AFpm.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-niper-r-junior-research-assistant",
-    "title": "NIPER-R Recruitment 2026 – Junior Research Assistant Posts",
-    "shortInfo": "NIPER-R has announced notification for Junior Research Assistant posts. Required qualification: MVSC, M.E / M.Tech, M.Pharma, M.Phil / Ph.D, M.Sc. Last date to apply: 04-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "04-12-26",
-    "officialWebsite": "https://niperraebareli.edu.in/Jobs/2026/Walk-in_Interview_Advertisement_CSTUP_1672.pdf",
-    "notificationLink": "https://niperraebareli.edu.in/Jobs/2026/Walk-in_Interview_Advertisement_CSTUP_1672.pdf",
-    "applyOnlineLink": "https://niperraebareli.edu.in/Jobs/2026/Walk-in_Interview_Advertisement_CSTUP_1672.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-upsic-state-information-commissioner-state-chief-informa",
@@ -2489,7 +2641,7 @@
     "applyOnlineLink": "https://adminreform.upsdc.gov.in/uploadpdf/adv-10-2026.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-asmc bahraich-associate-professor-and-assistant-professor-profes",
@@ -2506,7 +2658,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/asmc-bahraich-faculty-recruitment-2026-2/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "All Candidates",
@@ -2868,7 +3020,7 @@
       "Download the prescribed application format from the official website: www.asmcbrh.edu.in",
       "Fill in the application form completely with all required details.",
       "Attach all relevant documents along with the application.",
-      "Attach a Demand Draft of Rs. 2,000/- payable in favour of &#8220;Principal, ASMC and Associated Teaching Hospitals Bahraich&#8221; as application fee.",
+      "Attach a Demand Draft of Rs. 2,000/- payable in favour of “Principal, ASMC and Associated Teaching Hospitals Bahraich” as application fee.",
       "Candidates working in any institute must submit a No Objection Certificate (NOC) from the concerned institute.",
       "Send the completed application by registered/speed post only to: Office of the Principal, MSD Autonomous State Medical College &amp; Maharishi Balark Hospitals, KDC Road, Bahraich-271801, Uttar Pradesh.",
       "Applications must reach by 25.11.2026 till 05:00 p.m. Applications received after the due date or incomplete in any form will not be considered."
@@ -2889,7 +3041,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3b2eb7349035754953b57a32e2841bda5/uploads/2026/11/17954352673036.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iiita-junior-research-fellow-jrf-research-associate-i-ra",
@@ -2906,7 +3058,7 @@
     "applyOnlineLink": "https://iiita.ac.in/sites/default/files/Nov2026_advertisement_dll.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-ignca-project-assistant-accounts-",
@@ -2923,7 +3075,7 @@
     "applyOnlineLink": "https://ignca.gov.in/vaccancy/23112026-Adv-Varanasi.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-mnnit allahabad-jra",
@@ -2940,7 +3092,7 @@
     "applyOnlineLink": "https://mnnit.ac.in/images/newstories/2026/JobMnnit/Advertisement_of_Dr%20_Binayak_Nahak.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-icds ballia-anganwadi-helper",
@@ -2957,7 +3109,7 @@
     "applyOnlineLink": "https://upanganwadibharti.in",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "Fee",
@@ -3126,7 +3278,7 @@
     "applyOnlineLink": "https://ibpsreg.ibps.in/nabardoct26/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "SC/ST/PWBD",
@@ -3331,7 +3483,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/uppsc-civil-judge-pcs-recruitment-2026/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "Unreserved / Economically Weaker Sections / Other Backward Classes",
@@ -3444,23 +3596,6 @@
     ]
   },
   {
-    "id": "up-principle security and allied services-multi-tasking-staff-mts-housekeeping-services",
-    "title": "Principle Security and Allied Services Recruitment 2026 – Multi-Tasking Staff (MTS) - Housekeeping Services Posts",
-    "shortInfo": "Principle Security and Allied Services has announced notification for Multi-Tasking Staff (MTS) - Housekeeping Services posts. Required qualification: 10th. Last date to apply: 04-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "04-12-26",
-    "officialWebsite": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2633",
-    "notificationLink": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2633",
-    "applyOnlineLink": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2633",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
     "id": "up-ecc-junior-research-assistant",
     "title": "ECC Recruitment 2026 – Junior Research Assistant Posts",
     "shortInfo": "ECC has announced notification for Junior Research Assistant posts. Required qualification: M.Sc. Last date to apply: 10-12-26.",
@@ -3475,41 +3610,7 @@
     "applyOnlineLink": "https://www.eccprayagraj.org/uploads/notices/Post%20of%20Junior%20Research%20Assistant%20under%20CSTUP%20sponsored%20Research%20Project-IsIttE.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-mdsu-guest-faculty-sports-psychology-",
-    "title": "MDSU Recruitment 2026 – Guest Faculty (Sports Psychology) Posts",
-    "shortInfo": "MDSU has announced notification for Guest Faculty (Sports Psychology) posts. Required qualification: PG, M.Phil / Ph.D. Last date to apply: 05-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "05-12-26",
-    "officialWebsite": "https://sportsuniup.com/wp-content/uploads/2026/11/Notification-for-guest-faculty-of-Sports-Psychology.pdf",
-    "notificationLink": "https://sportsuniup.com/wp-content/uploads/2026/11/Notification-for-guest-faculty-of-Sports-Psychology.pdf",
-    "applyOnlineLink": "https://sportsuniup.com/wp-content/uploads/2026/11/Notification-for-guest-faculty-of-Sports-Psychology.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-becil-engineer-and-more-project-manager",
-    "title": "BECIL Recruitment 2026 – Engineer and More, Project Manager Posts",
-    "shortInfo": "BECIL has announced notification for Engineer and More, Project Manager posts. Required qualification: Diploma, B.Tech / B.E, PGDM, BCA, MBA / PGDM, MCA. Last date to apply: 05-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "5",
-    "lastDate": "05-12-26",
-    "officialWebsite": "https://www.becil.com/sites/default/files/2026-11/advertisment-no.568.pdf",
-    "notificationLink": "https://www.becil.com/sites/default/files/2026-11/advertisment-no.568.pdf",
-    "applyOnlineLink": "https://www.becil.com/sites/default/files/2026-11/advertisment-no.568.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iit (bhu)-junior-research-assistant",
@@ -3526,24 +3627,7 @@
     "applyOnlineLink": "https://iitbhu.ac.in/contents/institute/2026/project/project_jra_phe_machine.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-csir-cdri-and-more-project-assistant-project-associate",
-    "title": "CSIR-CDRI Recruitment 2026 – and More, Project Assistant, Project Associate Posts",
-    "shortInfo": "CSIR-CDRI has announced notification for and More, Project Assistant, Project Associate posts. Required qualification: DMLT, Diploma, M.Pharma, M.Sc, M.Phil / Ph.D, 10TH, B.Sc, MLT. Last date to apply: 02-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "16",
-    "lastDate": "02-12-26",
-    "officialWebsite": "https://cdri.res.in/pdf/recruitment/Advt_11-2026.pdf",
-    "notificationLink": "https://cdri.res.in/pdf/recruitment/Advt_11-2026.pdf",
-    "applyOnlineLink": "https://cdri.res.in/pdf/recruitment/Advt_11-2026.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-hri-consultant-udc-accounts-",
@@ -3560,7 +3644,7 @@
     "applyOnlineLink": "https://hri.res.in/advertisements/UDC_Advertisement_HRI_Prayagraj.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iiit allahabad-technical-superintendent-assistant-engineer",
@@ -3577,7 +3661,7 @@
     "applyOnlineLink": "https://iiita.ac.in/sites/default/files/Advertisement%20for%20TS%20etc%20Final.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iiit allahabad-technical-officer-ss-deputy-registrar",
@@ -3594,7 +3678,7 @@
     "applyOnlineLink": "https://iiita.ac.in/sites/default/files/Advertisement%20for%20DR%20TO%20Final.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-invest up-asst-general-manager-general-manager",
@@ -3611,24 +3695,7 @@
     "applyOnlineLink": "https://agmgmec2026.investup-career.co.in/Content/PDF/AD_for_GM_and_AGM_Chemical_and_Electronic_Manufacturing_19.11.2026.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-aweil-company-secretary",
-    "title": "AWEIL Recruitment 2026 – Company Secretary Posts",
-    "shortInfo": "AWEIL has announced notification for Company Secretary posts. Required qualification: PG, CS, ICSI. Last date to apply: 04-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "04-12-26",
-    "officialWebsite": "https://ddpdoo.gov.in/storage/document/6afed6715b6a6.pdf",
-    "notificationLink": "https://ddpdoo.gov.in/storage/document/6afed6715b6a6.pdf",
-    "applyOnlineLink": "https://ddpdoo.gov.in/storage/document/6afed6715b6a6.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iwai-upper-division-clerk",
@@ -3645,7 +3712,7 @@
     "applyOnlineLink": "https://iwai.gov.in/sites/default/files/2026-07/advertisement_wrt_udc_2026_0.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-icds ghazipur-anganwadi-worker",
@@ -3662,7 +3729,7 @@
     "applyOnlineLink": "http://upanganwadibharti.in",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "Fee",
@@ -3812,23 +3879,6 @@
     ]
   },
   {
-    "id": "up-iffco-trainee-diploma-chemical-",
-    "title": "IFFCO Recruitment 2026 – Trainee- Diploma (Chemical) Posts",
-    "shortInfo": "IFFCO has announced notification for Trainee- Diploma (Chemical) posts. Required qualification: Diploma. Last date to apply: 02-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "02-12-26",
-    "officialWebsite": "https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2026-11/Advertisement-Diploma-Chemical.pdf?VersionId=UBwrQR8W8uL9BKiF95sOw.rDdmyYsFqc",
-    "notificationLink": "https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2026-11/Advertisement-Diploma-Chemical.pdf?VersionId=UBwrQR8W8uL9BKiF95sOw.rDdmyYsFqc",
-    "applyOnlineLink": "https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2026-11/Advertisement-Diploma-Chemical.pdf?VersionId=UBwrQR8W8uL9BKiF95sOw.rDdmyYsFqc",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
     "id": "up-dlsa mirzapur-stenographer-hindi-grade-2",
     "title": "DLSA Mirzapur Recruitment 2026 – Stenographer (Hindi) Grade-2 Posts",
     "shortInfo": "DLSA Mirzapur has announced notification for Stenographer (Hindi) Grade-2 posts. Required qualification: Retired Staff. Last date to apply: 15-12-26.",
@@ -3843,7 +3893,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec050dbb3fb9a5cd1d5f8a9075b5bb80/uploads/2026/11/2026111885.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-bhu-nursing-officer-medical-officer-other-posts",
@@ -3860,7 +3910,7 @@
     "applyOnlineLink": "https://bhunt.samarth.edu.in/index.php/site/login",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "UR, EWS and OBC (Group A posts)",
@@ -4196,7 +4246,7 @@
     "applyOnlineLink": "https://recruitment.cmpcollege.ac.in/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "General / OBC / EWS",
@@ -4384,7 +4434,7 @@
     "applyOnlineLink": "https://dfccil.com/upload/Static-one_merged-(20)_KNOM.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-upmrc-chief-engineer",
@@ -4401,7 +4451,7 @@
     "applyOnlineLink": "https://upmrcl-media.s3.amazonaws.com/media/documents/CE_CIVIL_Notification_c2LorgB.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-rlbcau-associate-professor-and-more-professor",
@@ -4418,7 +4468,7 @@
     "applyOnlineLink": "https://rlbcaurec.samarth.edu.in/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "General and Other Candidates",
@@ -4513,7 +4563,7 @@
     "applyOnlineLink": "https://web.nlcindia.in/rec112026/index.php",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "UR / EWS / OBC (NCL) Candidates",
@@ -4746,7 +4796,7 @@
     "applyOnlineLink": "https://rect.crpf.gov.in/Upload/Recruitment/Walk-in-interview_for_19_Specialist_Medical_Officers_337112026-567.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-upmrc-general-manager-hr-",
@@ -4763,7 +4813,7 @@
     "applyOnlineLink": "https://upmrcl-media.s3.amazonaws.com/media/documents/GM_HR_Notification_E0wfGtk.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-nsi-young-professional-of-organic-chemistry",
@@ -4780,7 +4830,7 @@
     "applyOnlineLink": "https://nsi.gov.in/storage/files/1/Vacancies/Engagement_Young_Professional_Organic_Chemistry-17112026.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-hal-graduate-apprentice-diploma-apprentice",
@@ -4797,7 +4847,7 @@
     "applyOnlineLink": "https://hal-india.co.in/backend//wp-content/uploads/career/Degree%20and%20Diploma%20Apprenticeship%20Notification%202026-27_1794905502.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-jiit-junior-research-assistant",
@@ -4814,7 +4864,7 @@
     "applyOnlineLink": "https://www.jiit.ac.in/uploads/Advt_JRA_CSE_1b2cf79faa.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-ccsu-project-associate-i",
@@ -4831,7 +4881,7 @@
     "applyOnlineLink": "https://cdn.ccsuniversity.ac.in/public/pdf/2026/11/New%20Doc%2011-16-2026%2012.13.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-aiims raebareli-senior-research-fellow-srf-senior-research-assista",
@@ -4848,7 +4898,7 @@
     "applyOnlineLink": "https://aiimsrbl.edu.in/recruitments%5Cdownload%5C131",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iim lucknow-jr-programme-assistant-junior-manager",
@@ -4865,7 +4915,7 @@
     "applyOnlineLink": "https://www.iiml.ac.in/sites/default/files/upload/jobs/145345576011C%202026%20Various%20Contractual%20Positions.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-iim lucknow-yoga-instructor",
@@ -4882,326 +4932,7 @@
     "applyOnlineLink": "https://www.iiml.ac.in/sites/default/files/upload/jobs/1118104321Advertisement%20for%20the%20post%20of%20Yoga%20Instructor.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-icds lucknow-anganwadi-worker-anganwadi-helper",
-    "title": "ICDS Lucknow Recruitment 2026 – Anganwadi Worker, Anganwadi Helper Posts",
-    "shortInfo": "ICDS Lucknow has announced notification for Anganwadi Worker, Anganwadi Helper posts. Required qualification: Minimum Intermediate, As per norms. Last date to apply: 03-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "428",
-    "lastDate": "03-12-26",
-    "officialWebsite": "http://upanganwadibharti.in",
-    "notificationLink": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1794462868.pdf",
-    "applyOnlineLink": "https://upanganwadibharti.in/",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07",
-    "fees": [
-      {
-        "category": "Fee",
-        "fee": "Not Mentioned"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Notification Date",
-        "date": "12/11/2026"
-      },
-      {
-        "event": "Last Date to Apply Online",
-        "date": "03/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Anganwadi Worker (Karyakartri) - Alamanagar",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Worker (Karyakartri) - Aliganj",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Worker (Karyakartri) - BKT",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Worker (Karyakartri) - Chinhat",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Worker (Karyakartri) - Gosainganj",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Worker (Karyakartri) - Kakori",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Worker (Karyakartri) - Malihabad",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Worker (Karyakartri) - Mal",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Worker (Karyakartri) - Mohanlalganj",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Worker (Karyakartri) - Sarojininagar",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Helper (Sahayika) - Alamanagar",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Helper (Sahayika) - Aliganj",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Helper (Sahayika) - BKT",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Helper (Sahayika) - Chinhat",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Helper (Sahayika) - Gosainganj",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Helper (Sahayika) - Kakori",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Helper (Sahayika) - Malihabad",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Helper (Sahayika) - Mal",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Helper (Sahayika) - Mohanlalganj",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Helper (Sahayika) - Sarojininagar",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official website: http://upanganwadibharti.in",
-      "Fill the online application form carefully and accurately in the prescribed format available on the website.",
-      "Upload self-attested copies of all required documents (clear and legible).",
-      "Submit the online application before the last date i.e., 03 December 2026.",
-      "Offline/postal applications will NOT be accepted.",
-      "Applicants must read Government Order No. 2025/3313/58-1-2025 (1917687) dated 17 September 2025 thoroughly before applying."
-    ]
-  },
-  {
-    "id": "up-icds pilibhit-anganwadi-worker-anganwadi-helper-amp-other-posts",
-    "title": "ICDS Pilibhit Recruitment 2026 – Anganwadi Worker, Anganwadi Helper &amp; Other Posts Posts",
-    "shortInfo": "ICDS Pilibhit has announced notification for Anganwadi Worker, Anganwadi Helper &amp; Other Posts posts. Required qualification: 12th. Last date to apply: 03-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "283",
-    "lastDate": "03-12-26",
-    "officialWebsite": "https://upanganwadibharti.in",
-    "notificationLink": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1794483396.pdf",
-    "applyOnlineLink": "https://upanganwadibharti.in",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07",
-    "fees": [],
-    "dates": [
-      {
-        "event": "Notification Date",
-        "date": "17/11/2025"
-      },
-      {
-        "event": "Last Date to Apply Online",
-        "date": "03/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Anganwadi Worker",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Helper",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official website http://upanganwadibharti.in",
-      "Find and click on the relevant recruitment notification link.",
-      "Register and fill in the online application form with required details.",
-      "Upload necessary documents as required.",
-      "Submit the application before the last date 03.12.2026 till 12:00 PM."
-    ]
-  },
-  {
-    "id": "up-bsi-project-associate-i",
-    "title": "BSI Recruitment 2026 – Project Associate-I Posts",
-    "shortInfo": "BSI has announced notification for Project Associate-I posts. Required qualification: PG, Graduate. Last date to apply: 04-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "04-12-26",
-    "officialWebsite": "https://bsi.gov.in/uploads/documents/whatsnew/english/Final_Advertisement_with_full_details_along_with_application_updated-1.pdf",
-    "notificationLink": "https://bsi.gov.in/uploads/documents/whatsnew/english/Final_Advertisement_with_full_details_along_with_application_updated-1.pdf",
-    "applyOnlineLink": "https://bsi.gov.in/uploads/documents/whatsnew/english/Final_Advertisement_with_full_details_along_with_application_updated-1.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-nduat-associate-professor",
-    "title": "NDUAT Recruitment 2026 – Associate Professor Posts",
-    "shortInfo": "NDUAT has announced notification for Associate Professor posts. Required qualification: PG, M.Phil / Ph.D. Last date to apply: 05-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "7",
-    "lastDate": "05-12-26",
-    "officialWebsite": "https://nduat.org/pdf/Adv.no.16%2026.pdf",
-    "notificationLink": "https://nduat.org/pdf/Adv.no.16%2026.pdf",
-    "applyOnlineLink": "https://nduat.org/pdf/Adv.no.16%2026.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-upmscl-manager",
-    "title": "UPMSCL Recruitment 2026 – Manager Posts",
-    "shortInfo": "UPMSCL has announced notification for Manager posts. Required qualification: LLB. Last date to apply: 03-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "03-12-26",
-    "officialWebsite": "https://www.upmsc.in/recruitment//6462e4aa-fe4d-475c-aabf-a200fb01cc99_MANAGER%20LEGAL%20VACANCY%20NOTIFICATION_0001.pdf",
-    "notificationLink": "https://www.upmsc.in/recruitment//6462e4aa-fe4d-475c-aabf-a200fb01cc99_MANAGER%20LEGAL%20VACANCY%20NOTIFICATION_0001.pdf",
-    "applyOnlineLink": "https://www.upmsc.in/recruitment//6462e4aa-fe4d-475c-aabf-a200fb01cc99_MANAGER%20LEGAL%20VACANCY%20NOTIFICATION_0001.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-gsvm medical college-research-scientist-ii-research-scientist-i",
-    "title": "GSVM Medical College Recruitment 2026 – Research Scientist-II, Research Scientist-I Posts",
-    "shortInfo": "GSVM Medical College has announced notification for Research Scientist-II, Research Scientist-I posts. Required qualification: PG Diploma, MS / MD, B.Tech / B.E, BDS, Diploma, DNB, M.Phil / Ph.D, MBBS, PG, M.Sc. Last date to apply: 03-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "2",
-    "lastDate": "03-12-26",
-    "officialWebsite": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/New-Doc-11-13-2026-10.24.pdf",
-    "notificationLink": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/New-Doc-11-13-2026-10.24.pdf",
-    "applyOnlineLink": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/New-Doc-11-13-2026-10.24.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-mnnit allahabad-junior-research-fellow-jrf-project-associate-i",
-    "title": "MNNIT Allahabad Recruitment 2026 – Junior Research Fellow (JRF) / Project Associate-I Posts",
-    "shortInfo": "MNNIT Allahabad has announced notification for Junior Research Fellow (JRF) / Project Associate-I posts. Required qualification: B.Tech / B.E, M.E / M.Tech, MCA. Last date to apply: 04-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "04-12-26",
-    "officialWebsite": "https://mnnit.ac.in/images/newstories/2026/Project_Project/advertisement1.pdf",
-    "notificationLink": "https://mnnit.ac.in/images/newstories/2026/Project_Project/advertisement1.pdf",
-    "applyOnlineLink": "https://mnnit.ac.in/images/newstories/2026/Project_Project/advertisement1.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-upsdma-internship-program",
@@ -5218,7 +4949,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/upsdma-internship-program-recruitment-2026/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "Fee",
@@ -5262,7 +4993,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s30e01938fc48a2cfb5f2217fbfb00722d/uploads/2026/11/17944807611847.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-bhu-programmer",
@@ -5279,154 +5010,7 @@
     "applyOnlineLink": "https://bhu.ac.in/Images/files/Advt_%20Contractual%2005-2026-27%20(Programmer-Namaste%20BHU).pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-cmo baghpat-female-medical-officer-medical-officer",
-    "title": "CMO Baghpat Recruitment 2026 – Female Medical Officer, Medical Officer Posts",
-    "shortInfo": "CMO Baghpat has announced notification for Female Medical Officer, Medical Officer posts. Required qualification: MBBS. Last date to apply: 03-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "23",
-    "lastDate": "03-12-26",
-    "officialWebsite": "https://cdn.s3waas.gov.in/s3f7e6c85504ce6e82442c770f7c8606f0/uploads/2026/11/17944737563680.pdf",
-    "notificationLink": "https://cdn.s3waas.gov.in/s3f7e6c85504ce6e82442c770f7c8606f0/uploads/2026/11/17944737563680.pdf",
-    "applyOnlineLink": "https://cdn.s3waas.gov.in/s3f7e6c85504ce6e82442c770f7c8606f0/uploads/2026/11/17944737563680.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-icds sant kabir nagar-anganwadi-sahayika",
-    "title": "ICDS Sant Kabir Nagar Recruitment 2026 – Anganwadi Sahayika Posts",
-    "shortInfo": "ICDS Sant Kabir Nagar has announced notification for Anganwadi Sahayika posts. Required qualification: Intermediate, Post Graduate. Last date to apply: 06-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "112",
-    "lastDate": "06-12-26",
-    "officialWebsite": "https://upanganwadibharti.in",
-    "notificationLink": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793956980.pdf",
-    "applyOnlineLink": "https://upanganwadibharti.in",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07",
-    "fees": [
-      {
-        "category": "Fee",
-        "fee": "Not Mentioned"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Notification Date",
-        "date": "06/11/2026"
-      },
-      {
-        "event": "Last Date to Apply Online",
-        "date": "06/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Anganwadi Sahayika - Semariawan (Rural)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Sahayika - Santha (Rural/Urban)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Sahayika - Pauli (Rural)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Sahayika - Nathnagar (Rural)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Sahayika - Mehdawal (Rural/Urban)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Sahayika - Khalilabad (Rural/Urban)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Sahayika - Hainsar Bazar (Rural/Urban)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Sahayika - Belharkalaan (Rural)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Sahayika - Baghauli (Rural/Urban)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anganwadi Sahayika - Shahar (Urban)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official departmental website: http://upanganwadibharti.in",
-      "Fill in the online application form within the stipulated time period.",
-      "Only female candidates are eligible to apply.",
-      "Ensure all details including name and educational records are correctly filled; discrepancies will lead to cancellation of candidature.",
-      "Offline/postal applications will not be accepted under any circumstances.",
-      "Last date for online application: 06.12.2026 by midnight 12:00 AM."
-    ]
-  },
-  {
-    "id": "up-iit (bhu)-project-technical-support-iii-",
-    "title": "IIT (BHU) Recruitment 2026 – Project Technical Support (III) Posts",
-    "shortInfo": "IIT (BHU) has announced notification for Project Technical Support (III) posts. Required qualification: M.E / M.Tech, M.Pharma, MS. Last date to apply: 02-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "02-12-26",
-    "officialWebsite": "https://iitbhu.ac.in/contents/institute/2026/project/project_pts_phe_microhomology.pdf",
-    "notificationLink": "https://iitbhu.ac.in/contents/institute/2026/project/project_pts_phe_microhomology.pdf",
-    "applyOnlineLink": "https://iitbhu.ac.in/contents/institute/2026/project/project_pts_phe_microhomology.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-nsez-preventive-officer-assistant",
@@ -5443,7 +5027,7 @@
     "applyOnlineLink": "https://www.nsez.gov.in/Resources/Vacancy/Vacancy%20Circular_101126.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-hri-reader-f-fellow-e",
@@ -5460,7 +5044,7 @@
     "applyOnlineLink": "https://www.hri.res.in/advertisements/FacultyPosition-Advt.-Phy-2026.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-upessc-assistant-teacher-primary-urban-assistant-teacher-",
@@ -5477,7 +5061,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/up-prt-bharti-2026/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "General/Unreserved/OBC/EWS and Others",
@@ -5527,7 +5111,7 @@
       "Visit the official website www.upessc.up.gov.in.",
       "Complete One Time Registration (OTR) – mandatory for all applicants.",
       "Fill in the online application form in English language.",
-      "Upload passport-size photograph (30KB–300KB, 300–600 pixel resolution) and signature (10KB–200KB, 140×110 pixel, JPG/JPEG format).",
+      "Upload passport-size photograph (30KB–300KB, 300–600 pixel resolution) and signature (10KB–200KB, 140&#215;110 pixel, JPG/JPEG format).",
       "Upload all required certificates/documents in PDF format (50KB–500KB each).",
       "Pay the examination fee online via Credit/Debit Card or Net Banking.",
       "Submit the application form before the last date (15-10-2026).",
@@ -5550,7 +5134,7 @@
     "applyOnlineLink": "https://d1l7no631hft7n.cloudfront.net/frontend/static/pdf/74/notice-details.pdf?rel=2",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-rrc northern railway-act-apprentice",
@@ -5567,7 +5151,7 @@
     "applyOnlineLink": "https://app.rrcnr.org/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "General/OBC/EWS (Male)",
@@ -5611,23 +5195,6 @@
     ]
   },
   {
-    "id": "up-ihm lucknow-senior-lecturer-office-superintendent",
-    "title": "IHM Lucknow Recruitment 2026 – Senior Lecturer, Office Superintendent Posts",
-    "shortInfo": "IHM Lucknow has announced notification for Senior Lecturer, Office Superintendent posts. Required qualification: MBA/PGDM, Diploma. Last date to apply: 02-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "2",
-    "lastDate": "02-12-26",
-    "officialWebsite": "https://ihmlucknow.com/wp-content/uploads/2026/11/Advertisement-IHMLKO03-2026.pdf",
-    "notificationLink": "https://ihmlucknow.com/wp-content/uploads/2026/11/Advertisement-IHMLKO03-2026.pdf",
-    "applyOnlineLink": "https://ihmlucknow.com/wp-content/uploads/2026/11/Advertisement-IHMLKO03-2026.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
     "id": "up-iocl-trade-apprentice-and-more-technician-apprentice-la",
     "title": "IOCL Recruitment 2026 – Trade Apprentice and More, Technician Apprentice (Last Date Extended) Posts",
     "shortInfo": "IOCL has announced notification for Trade Apprentice and More, Technician Apprentice (Last Date Extended) posts. Required qualification: Graduate, ITI, 12TH, Diploma. Last date to apply: 12-12-26.",
@@ -5642,7 +5209,7 @@
     "applyOnlineLink": "https://plapps.indianoilpipelines.in/PLApprentice/user/main?adv_no=MTQ=&Digest=qOLTAc7VxS7RbGmNVXuktQ",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "Fee",
@@ -5721,109 +5288,6 @@
     ]
   },
   {
-    "id": "up-uppsc-sports-officer-and-more-assistant-architect-planne",
-    "title": "UPPSC Recruitment 2026 – Sports Officer and More, Assistant Architect Planner Posts",
-    "shortInfo": "UPPSC has announced notification for Sports Officer and More, Assistant Architect Planner posts. Required qualification: Post Graduate, B.Arch, B.Tech / B.E, PG Diploma. Last date to apply: 04-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "25",
-    "lastDate": "04-12-26",
-    "officialWebsite": "https://uppsc.up.nic.in",
-    "notificationLink": "https://govtjobguru.in/jobs/uppsc-sports-officer-2026/",
-    "applyOnlineLink": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07",
-    "fees": [
-      {
-        "category": "Unreserved / EWS / OBC",
-        "fee": "Rs. 225/- (Exam fee Rs. 200/- + Online processing fee Rs. 25/-)"
-      },
-      {
-        "category": "Scheduled Castes / Scheduled Tribes",
-        "fee": "Rs. 105/- (Exam fee Rs. 80/- + Online processing fee Rs. 25/-)"
-      },
-      {
-        "category": "Persons with Disabilities (PWDs)",
-        "fee": "Rs. 25/- (Exam fee NIL + Online processing fee Rs. 25/-)"
-      },
-      {
-        "category": "Ex-Servicemen",
-        "fee": "Rs. 105/- (Exam fee Rs. 80/- + Online processing fee Rs. 25/-)"
-      },
-      {
-        "category": "Dependents of Freedom Fighters / Women / Skilled Player",
-        "fee": "As per original category"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Date of Commencement of Online Application",
-        "date": "04/11/2026"
-      },
-      {
-        "event": "Last Date for Payment of Examination Fee & Submission of Online Application",
-        "date": "04/12/2026"
-      },
-      {
-        "event": "Last Date for Correction/Modification in submitted Online Application & Fee Reconciliation",
-        "date": "11/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Assistant Architect Planner (U.P. Housing and Development Board)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Sports Officer (Directorate of Sports, Uttar Pradesh)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Programmer Grade-2 (UPSSSC)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Complete One Time Registration (O.T.R.) on https://otr.pariksha.nic.in at least 72 hours before applying.",
-      "Visit the official website https://uppsc.up.nic.in and click on ‘ALL NOTIFICATIONS/ADVERTISEMENTS’.",
-      "Click on ‘Apply’ for the desired post and authenticate using your O.T.R. number via OTP or O.T.R. password.",
-      "Fill in the required qualification details in the application form (Part-1).",
-      "Complete Part-2 of the application by submitting permanent/correspondence address and preferential qualification details from the Applicant Dashboard.",
-      "Proceed to fee payment via SBI MOPS using Net Banking, Card Payments, or Other Payment Modes and take a print of the Payment Transaction Slip.",
-      "After fee payment, the final application form will be displayed on screen — take a printout and keep it safe.",
-      "Corrections/modifications can be made only once till the last date for correction (11.12.2026)."
-    ]
-  },
-  {
-    "id": "up-dfccil-dy-cpm-pm-mechanical-",
-    "title": "DFCCIL Recruitment 2026 – Dy. CPM / PM (Mechanical) Posts",
-    "shortInfo": "DFCCIL has announced notification for Dy. CPM / PM (Mechanical) posts. Required qualification: . Last date to apply: 05-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "05-12-26",
-    "officialWebsite": "https://dfccil.com/upload/VN_45_2026_051126_LM5Z.pdf",
-    "notificationLink": "https://dfccil.com/upload/VN_45_2026_051126_LM5Z.pdf",
-    "applyOnlineLink": "https://dfccil.com/upload/VN_45_2026_051126_LM5Z.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
     "id": "up-nlc-graduate-executive-trainee",
     "title": "NLC Recruitment 2026 – Graduate Executive Trainee Posts",
     "shortInfo": "NLC has announced notification for Graduate Executive Trainee posts. Required qualification: B.E / B.Tech in Mechanical / Electrical / Civil / Mining. Last date to apply: 14-12-26.",
@@ -5838,7 +5302,7 @@
     "applyOnlineLink": "https://web.nlcindia.in/rec102026/index.php",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "UR / EWS / OBC (NCL) Candidates",
@@ -5911,57 +5375,6 @@
     ]
   },
   {
-    "id": "up-anduat-professor",
-    "title": "ANDUAT Recruitment 2026 – Professor Posts",
-    "shortInfo": "ANDUAT has announced notification for Professor posts. Required qualification: M.Phil / Ph.D, M.E / M.Tech, Post Graduate. Last date to apply: 05-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "9",
-    "lastDate": "05-12-26",
-    "officialWebsite": "https://nduat.org/pdf/Adv.no.13%2026.pdf",
-    "notificationLink": "https://nduat.org/pdf/Adv.no.13%2026.pdf",
-    "applyOnlineLink": "https://nduat.org/pdf/Adv.no.13%2026.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-anduat-associate-professor",
-    "title": "ANDUAT Recruitment 2026 – Associate Professor Posts",
-    "shortInfo": "ANDUAT has announced notification for Associate Professor posts. Required qualification: Graduate, M.E / M.Tech, M.Phil / Ph.D, Post Graduate. Last date to apply: 05-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "11",
-    "lastDate": "05-12-26",
-    "officialWebsite": "https://nduat.org/pdf/Adv.no.14%2026.pdf",
-    "notificationLink": "https://nduat.org/pdf/Adv.no.14%2026.pdf",
-    "applyOnlineLink": "https://nduat.org/pdf/Adv.no.14%2026.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-anduat-assistant-professor",
-    "title": "ANDUAT Recruitment 2026 – Assistant Professor Posts",
-    "shortInfo": "ANDUAT has announced notification for Assistant Professor posts. Required qualification: M.Phil / Ph.D, M.E / M.Tech, Post Graduate, MFSc, B.Sc, M.Sc, B.Tech / B.E. Last date to apply: 05-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "15",
-    "lastDate": "05-12-26",
-    "officialWebsite": "https://nduat.org/pdf/Adv.no.15%2026.pdf",
-    "notificationLink": "https://nduat.org/pdf/Adv.no.15%2026.pdf",
-    "applyOnlineLink": "https://nduat.org/pdf/Adv.no.15%2026.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
     "id": "up-hbtu-faculty-and-administrative-positions",
     "title": "HBTU Recruitment 2026 – Faculty and Administrative Positions Posts",
     "shortInfo": "HBTU has announced notification for Faculty and Administrative Positions posts. Required qualification: M.Phil / Ph.D. Last date to apply: 08-12-26.",
@@ -5976,41 +5389,7 @@
     "applyOnlineLink": "https://hbtu.ac.in/Rec2026-27/updated-Regular%20Recruitment%202026.pdf",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-rgnau-professional-trainee",
-    "title": "RGNAU Recruitment 2026 – Professional Trainee Posts",
-    "shortInfo": "RGNAU has announced notification for Professional Trainee posts. Required qualification: B.Pharma, MBA / PGDM, B.Tech / B.E, Any Post Graduate, D.Pharm. Last date to apply: 06-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "10",
-    "lastDate": "06-12-26",
-    "officialWebsite": "https://rgnau.ac.in/sites/default/files/inline-files/Final%20-%20Advt%20for%20Professional%20Trainee%20(Management,%20EE,%20CE%20&#038;%20Pharmacy).pdf",
-    "notificationLink": "https://rgnau.ac.in/sites/default/files/inline-files/Final%20-%20Advt%20for%20Professional%20Trainee%20(Management,%20EE,%20CE%20&#038;%20Pharmacy).pdf",
-    "applyOnlineLink": "https://rgnau.ac.in/sites/default/files/inline-files/Final%20-%20Advt%20for%20Professional%20Trainee%20(Management,%20EE,%20CE%20&#038;%20Pharmacy).pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
-  },
-  {
-    "id": "up-rgnau-designer-cum-content-developer",
-    "title": "RGNAU Recruitment 2026 – Designer - cum - Content Developer Posts",
-    "shortInfo": "RGNAU has announced notification for Designer - cum - Content Developer posts. Required qualification: Any Bachelor's Degree. Last date to apply: 06-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "06-12-26",
-    "officialWebsite": "https://rgnau.ac.in/sites/default/files/inline-files/Final%20-Engagement%20of%20Designer-cum-Content%20Developer%20(on%20contract)-23.10.2026.pdf",
-    "notificationLink": "https://rgnau.ac.in/sites/default/files/inline-files/Final%20-Engagement%20of%20Designer-cum-Content%20Developer%20(on%20contract)-23.10.2026.pdf",
-    "applyOnlineLink": "https://rgnau.ac.in/sites/default/files/inline-files/Final%20-Engagement%20of%20Designer-cum-Content%20Developer%20(on%20contract)-23.10.2026.pdf",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07"
+    "scrapedAt": "2026-12-08"
   },
   {
     "id": "up-drat-udc-stenographer",
@@ -6027,7 +5406,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/drat-recruitment-2026/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [],
     "dates": [
       {
@@ -6105,7 +5484,7 @@
     "applyOnlineLink": "https://rgnaurec.samarth.edu.in/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "Unreserved/OBC-NCL/EWS",
@@ -6187,98 +5566,6 @@
     ]
   },
   {
-    "id": "up-esic medical college &amp; hospital varanasi-teaching-faculty-senior-resident-walk-in-",
-    "title": "ESIC Medical College &amp; Hospital Varanasi Recruitment 2026 – Teaching Faculty, Senior Resident (Walk-in) Posts",
-    "shortInfo": "ESIC Medical College &amp; Hospital Varanasi has announced notification for Teaching Faculty, Senior Resident (Walk-in) posts. Required qualification: DM, MS / MD, DNB. Last date to apply: 04-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "79",
-    "lastDate": "04-12-26",
-    "officialWebsite": "https://www.esic.gov.in",
-    "notificationLink": "https://govtjobguru.in/jobs/esic-varanasi-recruitment-for-79-professor-associate-professor-other-posts/",
-    "applyOnlineLink": "https://gmail.com",
-    "state": "Uttar Pradesh",
-    "stateCode": "up",
-    "scrapedAt": "2026-12-07",
-    "fees": [
-      {
-        "category": "SC/ST/ESIC Regular Employee/Female Candidate/Defence Ex-servicemen & PH Candidate",
-        "fee": "Nil"
-      },
-      {
-        "category": "All Other Categories",
-        "fee": "Rs. 500/-"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Advertisement Date",
-        "date": "21/10/2026"
-      },
-      {
-        "event": "Walk-in Interview Date 1 (Anatomy, Physiology, Biochemistry, Microbiology, Community Medicine, General Medicine, OBGY, Orthopedics, Dermatology, Pediatrics, ENT, Ophthalmology)",
-        "date": "03/12/2026"
-      },
-      {
-        "event": "Walk-in Interview Date 2 (Anesthesiology, Forensic Medicine, Psychiatry, Pharmacology, Radiology, General Surgery, Chest and Tutor)",
-        "date": "04/12/2026"
-      },
-      {
-        "event": "Date for Eligibility of Qualifying Degree/Experience (Assistant Professor posts)",
-        "date": "30/11/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Professor",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Associate Professor",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Assistant Professor",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Tutor",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Candidates must send scanned copy of Application Form with supporting documents to email: deanvaranasi@gmail.com before appearing in the interview.",
-      "Carry Original Application Form with supporting documents and original Demand Draft (as Interview Fee, if applicable) on the day of interview for verification of original documents.",
-      "Report at the Venue: Office of Dean, 2nd Floor, ESIC Medical College &amp; Hospital, Pandeypur, Varanasi, U.P.-221002 on the scheduled date.",
-      "Reporting Time: 09:00 AM to 11:00 AM.",
-      "Walk-in Interview Date 1 (03.12.2026): Faculties &amp; SR in Anatomy, Physiology, Biochemistry, Microbiology, Community Medicine, General Medicine, OBGY, Orthopedics, Dermatology, Pediatrics, ENT, Ophthalmology.",
-      "Walk-in Interview Date 2 (04.12.2026): Faculties &amp; SR in Anesthesiology, Forensic Medicine, Psychiatry, Pharmacology, Radiology, General Surgery, Chest and Tutor.",
-      "Application should be submitted for each post separately and in the prescribed format only.",
-      "No TA/DA will be paid to candidates for appearing in the Interview."
-    ]
-  },
-  {
     "id": "up-up district program officer-anganwadi-helper-worker",
     "title": "UP District Program Officer Recruitment 2026 – Anganwadi Helper / Worker Posts",
     "shortInfo": "UP District Program Officer has announced notification for Anganwadi Helper / Worker posts. Required qualification: 10+2. Last date to apply: As.",
@@ -6293,7 +5580,7 @@
     "applyOnlineLink": "https://upanganwadibharti.in/workernew/users/registration.php",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-07",
+    "scrapedAt": "2026-12-08",
     "fees": [
       {
         "category": "Fee",

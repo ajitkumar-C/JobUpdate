@@ -1,5 +1,22 @@
 [
   {
+    "id": "nagaland-npsc-controller-of-examinations",
+    "title": "NPSC Recruitment 2026 – Controller of Examinations Posts",
+    "shortInfo": "NPSC has announced notification for Controller of Examinations posts. Required qualification: Graduate. Last date to apply: 22-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "22-12-26",
+    "officialWebsite": "https://ipr.nagaland.gov.in/sites/default/files/2026-11/DOC-20261113-WA0032.pdf",
+    "notificationLink": "https://ipr.nagaland.gov.in/sites/default/files/2026-11/DOC-20261113-WA0032.pdf",
+    "applyOnlineLink": "https://ipr.nagaland.gov.in/sites/default/files/2026-11/DOC-20261113-WA0032.pdf",
+    "state": "Nagaland",
+    "stateCode": "nagaland",
+    "scrapedAt": "2026-12-10"
+  },
+  {
     "id": "nagaland-nit nagaland-junior-research-fellow",
     "title": "NIT Nagaland Recruitment 2026 – Junior Research Fellow Posts",
     "shortInfo": "NIT Nagaland has announced notification for Junior Research Fellow posts. Required qualification: M.Sc, MS / MD, B.Tech / B.E. Last date to apply: 16-12-26.",
@@ -14,7 +31,7 @@
     "applyOnlineLink": "https://www.nitnagaland.ac.in/templates/g5_helium/PDF/RECRUITMENT/CSIR_JRF_Advertisement_2026.pdf",
     "state": "Nagaland",
     "stateCode": "nagaland",
-    "scrapedAt": "2026-12-09"
+    "scrapedAt": "2026-12-10"
   },
   {
     "id": "nagaland-iocl eastern region-technician-apprentice-trade-apprentice-other-posts",
@@ -31,7 +48,7 @@
     "applyOnlineLink": "https://nats.education.gov.in/student_register.php",
     "state": "Nagaland",
     "stateCode": "nagaland",
-    "scrapedAt": "2026-12-09",
+    "scrapedAt": "2026-12-10",
     "fees": [
       {
         "category": "Fee",

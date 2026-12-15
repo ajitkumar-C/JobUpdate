@@ -14,7 +14,7 @@
     "applyOnlineLink": "https://www.sainikschooltilaiya.org/wp-content/uploads/2026/12/Advertisement-2.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-bbmku-dean-in-charge",
@@ -31,7 +31,7 @@
     "applyOnlineLink": "https://bbmku.ac.in/storage/app/public/pdfs/r9cScg2oJKs02cX4Uhc6t0Az9XuVJGkH5lNVX07R.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-dgms-young-professional-legal-",
@@ -48,7 +48,7 @@
     "applyOnlineLink": "https://dgms.gov.in/writereaddata/UploadFile/YOUNGPROFESSIONALS_LEGAL_11122026.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-csir-nml-fitter-driver-cum-mechanic-amp-more",
@@ -60,12 +60,133 @@
     "district": "State Level",
     "vacancies": "28",
     "lastDate": "08-01-27",
-    "officialWebsite": "https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual_0.pdf",
+    "officialWebsite": "https://nml.res.in",
     "notificationLink": "https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual_0.pdf",
-    "applyOnlineLink": "https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual_0.pdf",
+    "applyOnlineLink": "https://tiru.ngri.res.in/nml_tech/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15",
+    "fees": [
+      {
+        "category": "General/OBC (NCL)/EWS (Male)",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "SC/ST/PwBD/Women/CSIR Employees/Eligible Ex-Servicemen",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "27/11/2026"
+      },
+      {
+        "event": "Commencement of Online Application",
+        "date": "15/12/2026"
+      },
+      {
+        "event": "Last Date of Submission of Online Application",
+        "date": "08/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Fitter (T-01)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Turner (T-02)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Electrician (T-03)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Laboratory Assistant (Chemical Plant) (T-04)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Foundryman (T-05)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Welder (T-06)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Draughtsman (Civil) (T-07)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Computer Operator and Programming Assistant - COPA (T-08)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Computer Hardware & Networking Maintenance - CHNM (T-09)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Driver cum Mechanic (Light Motor Vehicle) (T-10)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Hospital House Keeping (T-11)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Plumber (T-12)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the CSIR-NML official website: https://nml.res.in",
+      "Click on the Online Application link available from 15.12.2026 (10:00 AM) to 08.01.2027 (05:00 PM).",
+      "Register once and then apply separately for each post code if applying for multiple posts.",
+      "Fill in the Online Application Form with accurate details including personal information, educational qualifications, and experience.",
+      "Upload a recent passport size colour photograph (not older than 3 months, max 50 KB) and full signature (black ink on plain white paper, max 30 KB).",
+      "Pay the application fee of Rs. 500/- (if applicable) through SBI Collect online payment. SC/ST/PwBD/Women/CSIR Employees/eligible ESM candidates are exempted from fee.",
+      "Scan and upload all required documents as PDF files (not more than 3 MB each): SSC/10th certificate &amp; marks sheet, ITI/apprentice/experience certificate, fee payment receipt, other educational certificates, caste/category certificate (if applicable), PwBD certificate (if applicable), NOC (if employed), and any other relevant certificates.",
+      "Submit the Online Application Form and preserve the computer-generated application for future reference.",
+      "No hard copy of the online application or enclosures is required to be sent/submitted."
+    ]
   },
   {
     "id": "jharkhand-dgms-young-professional-it-",
@@ -82,7 +203,7 @@
     "applyOnlineLink": "https://dgms.gov.in/writereaddata/UploadFile/YOUNGPROFESSIONALS_IT_11122026.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-civil court, ramgarh-sweeper-peon-orderly-anusevak-adeshpal-",
@@ -99,7 +220,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec02d9896106ca98d3d05b8cbdf4fd8b/uploads/2026/12/2026121142.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-district employment office garhwa-apprentice",
@@ -116,7 +237,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s310a7cdd970fe135cf4f7bb55c0e3b59f/uploads/2026/12/17969831829185.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-bbmku-director",
@@ -133,7 +254,7 @@
     "applyOnlineLink": "https://bbmku.ac.in/storage/app/public/pdfs/Zc27Oi7LOBUKRBBWkjbaaP4QW3LnHRqMpBXxQqDM.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-mgm medical college hospital-super-specialist-doctor",
@@ -150,7 +271,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s33dc4876f3f08201c7c76cb71fa1da439/uploads/2026/12/17968867021747.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-deputy commissioner office, east singhbhum-accountant-cum-computer-operator",
@@ -167,7 +288,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s33dc4876f3f08201c7c76cb71fa1da439/uploads/2026/12/17968848136426.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-conservator of forest, plantation, research &amp; evaluation, jharkhand-senior-research-fellow-senior-project-associate-",
@@ -184,7 +305,7 @@
     "applyOnlineLink": "https://forest.jharkhand.gov.in/admin/deptorders/departmental-orders_290.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-nit jamshedpur-project-intern",
@@ -201,7 +322,7 @@
     "applyOnlineLink": "https://nitjsr.ac.in/backend/uploads/recruitments/aa321901-12b9-4d8d-9602-25719353952e-Advertisement_for_Project_Intern_in_Dept__of_ECE_funded_by_JCSTI.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-bau ranchi-senior-research-fellow",
@@ -218,7 +339,7 @@
     "applyOnlineLink": "https://bauranchi.org/walk-in-interview-for-senior-research-fellow-contractual-under-fmd-network-unit-birsa-agricultural-university-ranchi-advertised-vide-advertisement-no-1-2026-dated-07-12-2026/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-hurl-non-executive-ftc-executive",
@@ -235,7 +356,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/hurl-executive-non-executive-ftc-recruitment-2026/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "Fee",
@@ -586,7 +707,7 @@
     "applyOnlineLink": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/868/Project%20Assistant_2026-12-06_12-26-24.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-district agriculture office, chatra-fasal-rakshak-crop-protector-",
@@ -603,7 +724,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3ff4d5fbbafdf976cfdc032e3bde78de5/uploads/2026/12/17964533678544.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-office of the deputy commissioner, gumla-house-father-grihpati-",
@@ -620,7 +741,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3389bc7bb1e1c2a5e7e147703232a88f6/uploads/2026/12/17963648062938.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-jcert-deputy-director-academic-expert-",
@@ -637,7 +758,7 @@
     "applyOnlineLink": "http://jcert.jharkhand.gov.in/public/assets/Guideline/20261130125001_6b0d23a14a29f.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-seraikela-kharsawan civil court-assistant",
@@ -654,7 +775,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec0577ec6f21c85b637cc42bb997841e/uploads/2026/12/2026120353.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-ccl-apprentice",
@@ -671,7 +792,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/ccl-apprentice-recruitment-2026/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "Fee",
@@ -901,7 +1022,7 @@
     "applyOnlineLink": "https://iocl.com/admin/img/UploadedFiles/LatestJobOpening/Files/9bf482c168a84bc68c300d9adb239aad.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-atma latehar-assistant-technical-manager-atm-block-technical-ma",
@@ -918,7 +1039,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3ba2fd310dcaa8781a9a652a31baf3c68/uploads/2026/12/17961241246127.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-jut-need-based-assistant-professor",
@@ -935,7 +1056,7 @@
     "applyOnlineLink": "https://jutranchi.ac.in/wp-content/uploads/2026/12/NBAP-Recruitment-2026-compressed.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-svnirtar-deo-nurse-special-educator-social-worker-amp-other",
@@ -952,7 +1073,7 @@
     "applyOnlineLink": "https://recruitment.svnirtar.in/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "General/OBC/EWS",
@@ -1098,7 +1219,7 @@
     "applyOnlineLink": "https://sameti.org/EOI/2026-27/req/Advertisement.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-iiit ranchi-placement-senior-consultant-training-amp-more",
@@ -1115,24 +1236,100 @@
     "applyOnlineLink": "https://iiitranchi.ac.in/docs/updates/Advt_TAP_Cell_271126.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
-    "id": "jharkhand-csir-nml-technician-apprentice-graduate-apprentice",
-    "title": "CSIR-NML Recruitment 2026 – Technician Apprentice, Graduate Apprentice Posts",
-    "shortInfo": "CSIR-NML has announced notification for Technician Apprentice, Graduate Apprentice posts. Required qualification: Diploma, B.Tech / B.E. Last date to apply: 16-12-26.",
+    "id": "jharkhand-csir-nml-technician-apprentice-graduate-apprentice-walk-in-",
+    "title": "CSIR-NML Recruitment 2026 – Technician Apprentice, Graduate Apprentice (Walk-in) Posts",
+    "shortInfo": "CSIR-NML has announced notification for Technician Apprentice, Graduate Apprentice (Walk-in) posts. Required qualification: Diploma, B.Tech / B.E. Last date to apply: 16-12-26.",
     "category": "Others",
     "categoryIcon": "🏢",
     "categoryMarathi": "Others",
     "district": "State Level",
     "vacancies": "18",
     "lastDate": "16-12-26",
-    "officialWebsite": "https://nml.res.in/sites/default/files/Advt%20of%20Apprentice%20052026_0.pdf",
+    "officialWebsite": "https://nml.res.in/",
     "notificationLink": "https://nml.res.in/sites/default/files/Advt%20of%20Apprentice%20052026_0.pdf",
-    "applyOnlineLink": "https://nml.res.in/sites/default/files/Advt%20of%20Apprentice%20052026_0.pdf",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/csir-nml-apprentice-recruitment-2026/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "27/11/2026"
+      },
+      {
+        "event": "Walk-in-Interview Date",
+        "date": "16/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Graduate Apprentice Trainee – Chemical Engineering (B.E/B.Tech)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentice Trainee – Metallurgy/Metallurgical Engineering (B.E/B.Tech)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentice Trainee – Mechanical Engineering (B.E/B.Tech)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentice Trainee – Computer Science & Engineering/Information Technology (B.E/B.Tech)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician Apprentice Trainee – Chemical Engineering (Diploma)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician Apprentice Trainee – Mechanical Engineering (Diploma)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician Apprentice Trainee – Metallurgy/Metallurgical Engineering (Diploma)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates must register on the NATS 2.0 Portal at https://nats.education.gov.in or www.bopter.gov.in before appearing for the interview.",
+      "Go to https://nats.education.gov.in/, click on Student – Student Register, complete the application form, and obtain a Unique Student Enrolment ID (NATS ID).",
+      "Fill in the Application Form (Annexure-I) with all required details including NAPS/NATS Registration No/Enrollment ID.",
+      "Appear for the Walk-in-Interview on 16.12.2026 at CSIR-NML, Burmamines, Jamshedpur (Jharkhand) – 831007 from 09:30 AM onwards (entry closes at 11:00 AM).",
+      "Bring original documents along with one set of self-attested photocopies: 10th/Matriculation certificate/marks sheet, BE/B.Tech or Diploma certificate and marks sheet, Original College Leaving Certificate (CLC), Caste Certificate (if applicable), PwBD certificate (if applicable), two recent passport-size colour photographs, and Aadhaar Card/PAN Card or any other Government-issued photo ID proof.",
+      "Candidates claiming reservation under SC/ST/OBC/PwBD must produce the relevant certificate issued by the appropriate authority in the format prescribed by the Government of India.",
+      "One candidate can apply against any one discipline only."
+    ]
   },
   {
     "id": "jharkhand-jharkhand finance department-additional-program-director-program-director",
@@ -1149,7 +1346,7 @@
     "applyOnlineLink": "https://finance.jharkhand.gov.in/download%5Coth_updates%5C27112026_529.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-atma khunti-block-technical-manager-accountant-cum-clerk-amp-m",
@@ -1166,7 +1363,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s301f78be6f7cad02658508fe4616098a9/uploads/2026/11/17957678039489.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-crpf-anesthesia-specialist-doctor-amp-more-walk-in-",
@@ -1183,7 +1380,7 @@
     "applyOnlineLink": "https://crpf.mha.gov.in/Upload/Document/WALK-IN-INTERVIEW_IN_CRPF_FREE_OF%20COST_3391120261-443.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-bhel-supervisor-trainee",
@@ -1200,7 +1397,7 @@
     "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "UR/EWS/OBC",
@@ -1296,7 +1493,7 @@
     "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "UR/EWS/OBC",
@@ -1399,7 +1596,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3df877f3865752637daa540ea9cbc474f/uploads/2026/11/17954122349173.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-vbu-associate-professor-assistant-professor",
@@ -1416,7 +1613,7 @@
     "applyOnlineLink": "https://www.vbu.ac.in/ftpwebapps/vbu/resources/vbu_web/vacancies/vacancies3017.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-aiims deoghar-udc-executive-engineer",
@@ -1433,7 +1630,7 @@
     "applyOnlineLink": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/deputation_phase_15_final_advt_18112026031653423.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-aiims deoghar-security-officer-biomedical-engineer",
@@ -1450,7 +1647,7 @@
     "applyOnlineLink": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/contractual_advertisement_nov_2026_final_copypdf_18112026040543172.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-nlc-executive-engineer-mechanical-executive-engineer-e",
@@ -1467,7 +1664,7 @@
     "applyOnlineLink": "https://web.nlcindia.in/rec112026/index.php",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "UR / EWS / OBC (NCL) Candidates",
@@ -1700,7 +1897,7 @@
     "applyOnlineLink": "https://rvnl.org/RVNL_cms/uploads/careers/65_civil_rnc.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-nlc-graduate-executive-trainee",
@@ -1717,7 +1914,7 @@
     "applyOnlineLink": "https://web.nlcindia.in/rec102026/index.php",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "UR / EWS / OBC (NCL) Candidates",
@@ -1804,7 +2001,7 @@
     "applyOnlineLink": "https://jserc.org/director2026-final.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-jhalsa-permanent-lok-adalat-chairman",
@@ -1821,7 +2018,7 @@
     "applyOnlineLink": "https://jhalsa.org/pdfs/notice_15-10-2026.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jharkhand-jhalsa-permanent-lok-adalat-chairman",
@@ -1838,6 +2035,6 @@
     "applyOnlineLink": "https://jhalsa.org/pdfs/notice_15-10-2026.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   }
 ]

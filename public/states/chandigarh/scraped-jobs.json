@@ -1,5 +1,154 @@
 [
   {
+    "id": "chandigarh-pgimer-c-posts-group-b",
+    "title": "PGIMER Recruitment 2026 – C Posts, Group B Posts",
+    "shortInfo": "PGIMER has announced notification for C Posts, Group B posts. Required qualification: PG, 10th Pass, 12th Pass, ITI, Diploma, Graduate. Last date to apply: 30-01-27.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "47",
+    "lastDate": "30-01-27",
+    "officialWebsite": "https://pgimer.edu.in",
+    "notificationLink": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/4801646761.pdf",
+    "applyOnlineLink": "https://pgimer.edu.in/PGIMER_PORTAL/AbstractFilePath?FileType=H&FileName=114Dec2026160008.html&PathKey=VACANCY_PATH",
+    "state": "Chandigarh",
+    "stateCode": "chandigarh",
+    "scrapedAt": "2026-12-15",
+    "fees": [
+      {
+        "category": "Persons with Benchmark Disabilities (PwBD)",
+        "fee": "Exempted"
+      },
+      {
+        "category": "SC/ST Category",
+        "fee": "Rs. 800/- plus Transaction Charges"
+      },
+      {
+        "category": "General / OBC / EWS and All Others",
+        "fee": "Rs. 1500/- plus Transaction Charges"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening Date for Online Registration & Application",
+        "date": "14/12/2026"
+      },
+      {
+        "event": "Closing Date for Online Registration & Submission of Online Applications",
+        "date": "30/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Hindi Translator",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Auditory Verbal Therapist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Technician (Telemedicine)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pharmacist Grade-II",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Projectionist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Data Entry Operator Grade 'A'",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Staff Car Driver Ordinary Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Photographic Assistant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Dental Operating Room Assistant Grade-III",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Masalchi/Bearer Grade-II",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Security Guard Grade-II",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit PGIMER’s official website at www.pgimer.edu.in and click on the Recruitment link on the Home Page.",
+      "Register yourself by filling in mandatory details: Advertisement No., Advertisement Date, Name (as per matriculation certificate), Date of Birth (as per matriculation certificate), Mobile No. and Email ID.",
+      "After successful registration, an acknowledgement will be sent to your registered Email ID with User ID and Password.",
+      "Login using your credentials and click on ‘Go to Application Form’.",
+      "Fill in the application form section-wise: personal information, qualifications, experience, and upload required documents/certificates.",
+      "Upload scanned passport-size photograph (JPEG, 50–80 KB, taken on or after 01.10.2026 with name and date written on it) and signature.",
+      "Upload self-attested/attested copies of all required certificates (Matric onwards, category certificate, experience certificate, NOC if employed, etc.).",
+      "Pay the application fee online via Debit Card / Credit Card / Net Banking (avoid UPI).",
+      "After payment, the application is considered complete. Take a printout of the submitted application form for future reference.",
+      "Candidates in employment must also send a copy through proper channel to the Asstt. Administrative Officer, Recruitment Cell, PGIMER within 10 days after the last date of online submission."
+    ]
+  },
+  {
+    "id": "chandigarh-crrid-research-analyst",
+    "title": "CRRID Recruitment 2026 – Research Analyst Posts",
+    "shortInfo": "CRRID has announced notification for Research Analyst posts. Required qualification: PG. Last date to apply: 05-01-27.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "05-01-27",
+    "officialWebsite": "http://crrid.res.in/pdf/advertisement-for-research-analyst-at-prc-crrid.pdf",
+    "notificationLink": "http://crrid.res.in/pdf/advertisement-for-research-analyst-at-prc-crrid.pdf",
+    "applyOnlineLink": "http://crrid.res.in/pdf/advertisement-for-research-analyst-at-prc-crrid.pdf",
+    "state": "Chandigarh",
+    "stateCode": "chandigarh",
+    "scrapedAt": "2026-12-15"
+  },
+  {
     "id": "chandigarh-pu chandigarh-junior-research-fellow",
     "title": "PU Chandigarh Recruitment 2026 – Junior Research Fellow Posts",
     "shortInfo": "PU Chandigarh has announced notification for Junior Research Fellow posts. Required qualification: PG. Last date to apply: 25-12-26.",
@@ -14,7 +163,7 @@
     "applyOnlineLink": "https://jobs.puchd.ac.in/includes/jobs/2026/20261211115353-Advertisement%20for%20JRF%20in%20CSIR%20Project.pdf",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "chandigarh-sbi-various-posts",
@@ -31,7 +180,7 @@
     "applyOnlineLink": "https://sbi.bank.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "chandigarh-csir-imtech-senior-project-associate-project-associate-ii",
@@ -48,7 +197,7 @@
     "applyOnlineLink": "https://www.imtech.res.in/storage/app/uploads/admin/job-opening/Rolling%20Advt.%20No.%202026-12-03_6b19467024c9c.pdf",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "chandigarh-pu-gym-trainer",
@@ -65,7 +214,7 @@
     "applyOnlineLink": "https://jobs.puchd.ac.in/includes/jobs/2026/20261210090433-20261209164420-scan20261209164109.pdf",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "chandigarh-government of haryana-chief-commissioner",
@@ -82,7 +231,7 @@
     "applyOnlineLink": "https://csharyana.gov.in/wp-content/uploads/2026/12/Appointment-of-Chief-Commissioner.pdf",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "chandigarh-general administration department, haryana-commissioner",
@@ -99,7 +248,7 @@
     "applyOnlineLink": "https://csharyana.gov.in/wp-content/uploads/2026/12/For-Commissioner.pdf",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "chandigarh-pserc-deputy-registrar-dy-director-legal-",
@@ -116,7 +265,7 @@
     "applyOnlineLink": "https://pserc.punjab.gov.in/pages/VC-81-2026-12.pdf",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "chandigarh-panjab university-student-work-assignment-earn-while-one-learns-sche",
@@ -133,7 +282,7 @@
     "applyOnlineLink": "https://centralplacement.puchd.ac.in/includes/noticeboard/2026/20261202121418-earnwhilelearn2026-1.pdf?2026=",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "chandigarh-aft chandigarh-stenographer-mts-deo-junior-accountant-assistant-c",
@@ -150,7 +299,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/aft-chandigarh-recruitment-2026-27/",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "Fee",
@@ -269,7 +418,7 @@
     "applyOnlineLink": "https://jobs.puchd.ac.in/includes/noticeboard/2026/20261125103031-conductoftestforappointmenttothepostsofclerksfromin-servicesclasscemployees.pdf?2026=",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "chandigarh-chandigarh engineering department-executive-engineer",
@@ -286,7 +435,7 @@
     "applyOnlineLink": "https://chandigarh.gov.in/cadmin//uploads/1794822008_487c340f9747f58636ff.pdf",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "chandigarh-pserc-director-finance-staff-consultant-finance",
@@ -303,7 +452,7 @@
     "applyOnlineLink": "https://pserc.punjab.gov.in/pages/dirfin-scfin.pdf",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "chandigarh-cpdo-superintendent",
@@ -320,7 +469,7 @@
     "applyOnlineLink": "https://www.dahd.gov.in/static/uploads/2026/11/277134ec26a475e59c5e43fbeb2fcf29.pdf",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "chandigarh-cpdo-upper-division-clerk",
@@ -337,7 +486,7 @@
     "applyOnlineLink": "https://www.dahd.gov.in/static/uploads/2026/11/c5e8c288b0f7bc38911474ffd68cd0df.pdf",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "chandigarh-gmch chandigarh-child-psychologist",
@@ -354,6 +503,6 @@
     "applyOnlineLink": "https://gmch.gov.in/sites/default/files/jobs/Appointment%20notice%20for%20the%20post%20of%20Child%20Psychologist%20on%20deputation%20Department%20of%20Neonatology.pdf",
     "state": "Chandigarh",
     "stateCode": "chandigarh",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   }
 ]

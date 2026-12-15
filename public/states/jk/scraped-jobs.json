@@ -1,5 +1,286 @@
 [
   {
+    "id": "jk-csir-iiim-project-assistant-project-associate-amp-more",
+    "title": "CSIR-IIIM Recruitment 2026 – Project Assistant, Project Associate &amp; More Posts",
+    "shortInfo": "CSIR-IIIM has announced notification for Project Assistant, Project Associate &amp; More posts. Required qualification: M.Phil / Ph.D, M.Sc, B.Sc. Last date to apply: 17-12-26.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "7",
+    "lastDate": "17-12-26",
+    "officialWebsite": "https://iiim.res.in/wp-content/uploads/2026/12/advt-45-2026.pdf",
+    "notificationLink": "https://iiim.res.in/wp-content/uploads/2026/12/advt-45-2026.pdf",
+    "applyOnlineLink": "https://iiim.res.in/wp-content/uploads/2026/12/advt-45-2026.pdf",
+    "state": "Jammu & Kashmir",
+    "stateCode": "jk",
+    "scrapedAt": "2026-12-15"
+  },
+  {
+    "id": "jk-jammu university-associate-professor-assistant-professor-amp-more",
+    "title": "Jammu University Recruitment 2026 – Associate Professor, Assistant Professor &amp; More Posts",
+    "shortInfo": "Jammu University has announced notification for Associate Professor, Assistant Professor &amp; More posts. Required qualification: M.E / M.Tech, B.Tech / B.E, M.Phil / Ph.D. Last date to apply: 17-01-27.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "22",
+    "lastDate": "17-01-27",
+    "officialWebsite": "https://www.jammuuniversity.ac.in/sites/default/files/inline-files/Advertisement%20%20UIET.pdf",
+    "notificationLink": "https://www.jammuuniversity.ac.in/sites/default/files/inline-files/Advertisement%20%20UIET.pdf",
+    "applyOnlineLink": "https://www.jammuuniversity.ac.in/sites/default/files/inline-files/Advertisement%20%20UIET.pdf",
+    "state": "Jammu & Kashmir",
+    "stateCode": "jk",
+    "scrapedAt": "2026-12-15"
+  },
+  {
+    "id": "jk-aiims awantipora-senior-resident-senior-demonstrator",
+    "title": "AIIMS Awantipora Recruitment 2026 – Senior Resident / Senior Demonstrator Posts",
+    "shortInfo": "AIIMS Awantipora has announced notification for Senior Resident / Senior Demonstrator posts. Required qualification: MS / MD, DM, DNB, M.Ch, M.Phil / Ph.D, M.Sc. Last date to apply: 25-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "31",
+    "lastDate": "25-12-26",
+    "officialWebsite": "https://www.aiimsjammu.edu.in/",
+    "notificationLink": "https://www.aiimsjammu.edu.in/wp-content/uploads/2026/12/SR-Advertisement.pdf",
+    "applyOnlineLink": "https://recruitment.aiimsjammu.edu.in/login",
+    "state": "Jammu & Kashmir",
+    "stateCode": "jk",
+    "scrapedAt": "2026-12-15",
+    "fees": [
+      {
+        "category": "General/OBC",
+        "fee": "Rs. 1500/- (Non-refundable)"
+      },
+      {
+        "category": "SC/ST/EWS",
+        "fee": "Rs. 1000/- (Non-refundable)"
+      },
+      {
+        "category": "PwBD",
+        "fee": "No Fee"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening of Online Application Form",
+        "date": "12/12/2026"
+      },
+      {
+        "event": "Closing of Online Application Form",
+        "date": "25/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Anaesthesia (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Biochemistry (Senior Resident/Senior Demonstrator)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Cardiology (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Dermatology (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "ENT (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Endocrinology (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "General Medicine (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "General Surgery (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Hospital Administration (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Microbiology (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Nephrology (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Neurology (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Obstetrics & Gynaecology (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Ophthalmology (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pathology (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Paediatrics (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pharmacology (Senior Resident/Senior Demonstrator)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physical Medicine & Rehabilitation (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physiology (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Psychiatry (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Radiology (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Radiotherapy (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Transfusion Medicine & Blood Bank (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Trauma & Emergency Medicine (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Urology (Senior Resident)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Arrange the following documents legibly scanned: Proof of date of birth, MBBS/BDS/M.Sc/PhD degree (as applicable), MD/MS/MDS/DM/M.Ch/qualifying degree (as applicable), Category certificate, Medical Degree registration certificate, Passport size photograph, Signature &amp; Thumb impression, Valid Identity proof.",
+      "Visit the official website https://www.aiimsjammu.edu.in/ and click the application link provided next to the advertisement.",
+      "Fill the online application form carefully. Note: No amendment/rectification/change/editing is allowed in Name, Date of Birth, Subject applied, or Category after submission.",
+      "Only one application form per post/specialty. For more than one post/specialty, fill separate application forms with separate fees.",
+      "Upload passport size photograph (colour, white background, face clearly visible, jpg/jpeg/gif/png format).",
+      "Upload signature (clear, no overwriting, white background, jpg/jpeg/gif/png format). Signatures with initials only, in CAPITAL LETTERS, or with overwriting are NOT acceptable.",
+      "Upload thumb impression (clearly visible lines, white background, jpg/jpeg/gif/png format).",
+      "Pay the applicable application fee online.",
+      "Submit the application form. Download and take a printout of the filled application form, self-attest every page including attachments.",
+      "Bring the printed self-attested application form along with original certificates and two sets of self-attested photocopies to the Scrutiny Committee on the day of Interview."
+    ]
+  },
+  {
+    "id": "jk-aiims jammu-project-technical-support-i",
+    "title": "AIIMS Jammu Recruitment 2026 – Project Technical Support - I Posts",
+    "shortInfo": "AIIMS Jammu has announced notification for Project Technical Support - I posts. Required qualification: MLT, B.Sc. Last date to apply: 29-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "29-12-26",
+    "officialWebsite": "https://www.aiimsjammu.edu.in/wp-content/uploads/2026/12/Recruitment.pdf",
+    "notificationLink": "https://www.aiimsjammu.edu.in/wp-content/uploads/2026/12/Recruitment.pdf",
+    "applyOnlineLink": "https://www.aiimsjammu.edu.in/wp-content/uploads/2026/12/Recruitment.pdf",
+    "state": "Jammu & Kashmir",
+    "stateCode": "jk",
+    "scrapedAt": "2026-12-15"
+  },
+  {
     "id": "jk-cdpo basohli-anganwadi-helper-sahayika-anganwadi-worker-sangini",
     "title": "CDPO Basohli Recruitment 2026 – Anganwadi Helper (Sahayika), Anganwadi Worker (Sangini) Posts",
     "shortInfo": "CDPO Basohli has announced notification for Anganwadi Helper (Sahayika), Anganwadi Worker (Sangini) posts. Required qualification: Graduate, 10th Pass, 12th Pass, 8TH. Last date to apply: 28-12-26.",
@@ -14,7 +295,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17970725381683.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-iti budgam-guest-faculty-welder-trade-",
@@ -31,24 +312,199 @@
     "applyOnlineLink": "https://jkdsd.jk.gov.in/assets/uploads/notifications/1797066127_ExtentionWelder.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
-    "id": "jk-iust-assistant-professor",
-    "title": "IUST Recruitment 2026 – Assistant Professor Posts",
-    "shortInfo": "IUST has announced notification for Assistant Professor posts. Required qualification: PGDM, PG, B.Tech / B.E, ICWA, MBA / PGDM, M.Com, M.E / M.Tech, M.Phil / Ph.D, MS / MD, Other. Last date to apply: 25-12-26.",
+    "id": "jk-iust-assistant-professor-last-date-extended-",
+    "title": "IUST Recruitment 2026 – Assistant Professor (Last Date Extended) Posts",
+    "shortInfo": "IUST has announced notification for Assistant Professor (Last Date Extended) posts. Required qualification: PGDM, PG, B.Tech / B.E, ICWA, MBA / PGDM, M.Com, M.E / M.Tech, M.Phil / Ph.D, MS / MD, Other. Last date to apply: 25-12-26.",
     "category": "Latest Jobs",
     "categoryIcon": "📚",
     "categoryMarathi": "Latest Jobs",
     "district": "State Level",
     "vacancies": "48",
     "lastDate": "25-12-26",
-    "officialWebsite": "https://www.iust.ac.in/Notifications/Jobs/261029155914.pdf",
+    "officialWebsite": "https://www.iust.ac.in",
     "notificationLink": "https://www.iust.ac.in/Notifications/Jobs/261029155914.pdf",
-    "applyOnlineLink": "https://www.iust.ac.in/Notifications/Jobs/261029155914.pdf",
+    "applyOnlineLink": "https://recruitment.iust.ac.in/",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15",
+    "fees": [
+      {
+        "category": "General/All Candidates",
+        "fee": "Rs. 1,000/-"
+      },
+      {
+        "category": "PwD Candidates",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Date of Availability of Online Application Forms",
+        "date": "02/11/2026"
+      },
+      {
+        "event": "Last Date for Submission of Online Application Forms (Extended Upto)",
+        "date": "25/12/2026"
+      },
+      {
+        "event": "Last Date for Submission of Hard Copies of Application Forms (Extended Upto)",
+        "date": "01/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Professor - Department of English Language & Literature",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Centre for Promotion of Urdu Language & Literature",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Journalism & Mass Communication",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Education",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Mathematical Sciences",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Zoology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Physics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Chemistry",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Food Technology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Civil Engineering",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Electronics & Communication Engineering",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Computer Science & Engineering",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Mechanical Engineering",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Management Studies",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Computer Science",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Centre for AYUSH Sciences",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Planning",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Department of Geomatics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Watson-Crick Centre for Molecular Medicines",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Kalam Academy of Skill Development & Training (KAST)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit www.iust.ac.in and access the recruitment/application portal.",
+      "Read the detailed instructions before registration and submission.",
+      "Register using a valid Email ID and Mobile Number and retain the Username and Password for future reference.",
+      "Enter personal details, educational qualifications, experience and other particulars, preview the form and submit it after ensuring correctness. No editing/updating shall be permitted after submission.",
+      "Deposit the non-refundable application fee of Rs. 1,000/- through online mode (PwD candidates are exempted).",
+      "Take a print-out of the submitted online Application Form along with enclosures, duly supported by self-attested copies of all relevant documents, certificates and testimonials.",
+      "Submit the hard copy in the office of the Registrar by or before 07-12-2026 (4:00 PM). Failure to submit the hard copy within the stipulated time shall render the online application liable to rejection."
+    ]
   },
   {
     "id": "jk-child development project officer, mission poshan rafiabad-sahayikas-anganwadi-helpers-sanginis-anganwadi-wor",
@@ -65,7 +521,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/12/17969790246004.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-cdpo-sahayikas-anganwadi-helpers-sanginis-anganwadi-wor",
@@ -82,7 +538,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s31141938ba2c2b13f5505d7c424ebae5f/uploads/2026/12/17969777664228.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-cdpo zaingeer-anganwadi-helper-anganwadi-worker",
@@ -99,7 +555,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/12/17969695683827.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-cdpo poshan uri-sahayika-anganwadi-helper-",
@@ -116,7 +572,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/12/17969705016934.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-cdpo-sangini-anganwadi-worker-",
@@ -133,7 +589,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/12/17969703775681.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-jknlu-first-vice-chancellor",
@@ -150,7 +606,7 @@
     "applyOnlineLink": "https://jkhighcourt.nic.in/upload/notices/Adv%20NLU%20soft.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-poshan project narbal-anganwadi-helper-sahayika-anganwadi-worker-sangini",
@@ -167,7 +623,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s31141938ba2c2b13f5505d7c424ebae5f/uploads/2026/12/17969017008198.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-cdpo budgam-sahayikas-anganwadi-helpers-sanginis-anganwadi-wor",
@@ -184,7 +640,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s31141938ba2c2b13f5505d7c424ebae5f/uploads/2026/12/17969021377170.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-cdpo nagam-anganwadi-helper-sahayika-anganwadi-worker-sangini",
@@ -201,7 +657,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s31141938ba2c2b13f5505d7c424ebae5f/uploads/2026/12/17968060566976.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-cdpo b.k. pora-anganwadi-helper-sahayika-anganwadi-worker-sangini",
@@ -218,7 +674,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s31141938ba2c2b13f5505d7c424ebae5f/uploads/2026/12/17968057195462.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-cdpo bani-sahayika-anganwadi-helper-sangini-anganwadi-worker",
@@ -235,7 +691,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17967254992344.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-skims-paid-clinical-experience-scheme-b-sc-nursing-m-sc-",
@@ -252,7 +708,7 @@
     "applyOnlineLink": "http://skims.ac.in/images/Notices/2026/SKIMS_EOI_rotated.pdf.pagespeed.ce.vvAGqCWV_2.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-csir iiim-lab-technician",
@@ -269,7 +725,7 @@
     "applyOnlineLink": "https://iiim.res.in/wp-content/uploads/2026/12/advt-46-2026.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-iit jammu-various-posts",
@@ -286,7 +742,7 @@
     "applyOnlineLink": "https://apply.iitjammu.ac.in/#/home",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-csir-iiim-project-associate-ii",
@@ -303,7 +759,7 @@
     "applyOnlineLink": "https://iiim.res.in/wp-content/uploads/2026/12/advt-47-2026.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-gmc doda-associate-professor-professor",
@@ -320,7 +776,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/gmc-doda-faculty-recruitment-2026/",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "Fee",
@@ -589,7 +1045,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17967070245910.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-cluj-section-officer-head-assistant-assistant-registrar",
@@ -606,7 +1062,7 @@
     "applyOnlineLink": "https://clujammu.ac.in/v1/notificationupload/1784216295_Advertisement%20for%20the%20post%20of%20Retired%20Employees%20(Assistant%20Registrar,%20Section%20Officer-Head%20Assistant).pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-cdpo pulwama-sahayika-s-anganwadi-helpers-",
@@ -623,7 +1079,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3c75b6f114c23a4d7ea11331e7c00e73c/uploads/2026/12/17966375465716.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-cdpo pulwama-sangini-anganwadi-worker-",
@@ -640,7 +1096,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3c75b6f114c23a4d7ea11331e7c00e73c/uploads/2026/12/17966374114327.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-cdpo kakapora-sahayika-anganwadi-helper-sangini-anganwadi-worker",
@@ -657,7 +1113,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3c75b6f114c23a4d7ea11331e7c00e73c/uploads/2026/12/17966385199425.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-child development project officer poshan project boniyar-sahayikas-anganwadi-helpers-",
@@ -674,7 +1130,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/12/17966287703495.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-j&amp;k high court-reader",
@@ -691,7 +1147,7 @@
     "applyOnlineLink": "https://jkhighcourt.nic.in/upload/notices/Advertisement%20for%20tthe%20posts%20of%20Readers_07122026.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-jk bank-apprentice",
@@ -708,7 +1164,7 @@
     "applyOnlineLink": "https://www.apprenticeshipindia.gov.in/candidate-login",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "Fee",
@@ -886,11 +1342,11 @@
       }
     ],
     "howToApply": [
-      "Step A &#8211; Registration on NAPS Portal (07-12-2026 to 21-12-2026):  Register as a candidate on https://www.apprenticeshipindia.gov.in/candidate-login",
+      "Step A – Registration on NAPS Portal (07-12-2026 to 21-12-2026):  Register as a candidate on https://www.apprenticeshipindia.gov.in/candidate-login",
       "Login as a candidate and complete the profile by filling all the details.",
       "Click on Apprenticeship Opportunities.",
-      "In Search by &#8220;Establishment Name&#8221; Box search for &#8220;JAMMU AND KASHMIR BANK LIMITED&#8221;.",
-      "Apply for the opportunity &#8220;Customer Service Associate &#8211; Financial Services v2.0&#8221; created by Jammu &amp; Kashmir Bank Ltd.",
+      "In Search by “Establishment Name” Box search for “JAMMU AND KASHMIR BANK LIMITED”.",
+      "Apply for the opportunity “Customer Service Associate – Financial Services v2.0” created by Jammu &amp; Kashmir Bank Ltd.",
       "Upload Domicile certificate and Category certificate (if applicable) as a single PDF file under the Supporting Document Tab on the NAPS portal."
     ]
   },
@@ -909,7 +1365,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/jkssb-recruitment-2027/",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "General/OBC/RBA/ALC-IB/ST-1/ST-2",
@@ -1320,7 +1776,7 @@
     "applyOnlineLink": "https://apply.iitjammu.ac.in/#/home",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-clu jammu-associate-professor-professor-amp-more",
@@ -1337,7 +1793,7 @@
     "applyOnlineLink": "https://clujammu.ac.in/v1/notificationupload/119337423_Re-Advertisement%20Notice%20for%20the%20posts%20of%20Professors,%20Associate%20Professors%20and%20Assistant%20Professors.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-child development project officer, mission poshan sopore-anganwadi-helper-sahayika-",
@@ -1354,7 +1810,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/11/17960347062264.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-aiims jammu-assistant-controller-of-examination-superintending",
@@ -1371,7 +1827,7 @@
     "applyOnlineLink": "https://www.aiimsjammu.edu.in/wp-content/uploads/2026/11/Advt-for-SE-ACE.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-jerc-jkl-various-posts",
@@ -1388,7 +1844,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/11/202611231758560871.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-prc-senior-research-analyst-research-investigator",
@@ -1405,7 +1861,7 @@
     "applyOnlineLink": "https://www.kashmiruniversity.net/jobs/3132.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-prc-assistant-professor-associate-professor",
@@ -1422,7 +1878,7 @@
     "applyOnlineLink": "https://kashmiruniversity.net/Recruitment/Files/Notification/694516ff-5cd8-4e7d-8f55-134d8111e009.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-rnu ddk jammu-videographer-copyeditor-dogri-",
@@ -1439,7 +1895,7 @@
     "applyOnlineLink": "https://prasarbharati.gov.in/wp-content/uploads/2026/11/Advertisement-Copy-for-Empanelment-of-Casual-Assignees-in-two-categories-RNU-Jammu.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-kashmir university-associate-professor",
@@ -1456,7 +1912,7 @@
     "applyOnlineLink": "https://www.kashmiruniversity.net/jobs/3126.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-aiims jammu-medical-officer-ayush-blood-transfusion-officer",
@@ -1473,7 +1929,7 @@
     "applyOnlineLink": "https://www.aiimsjammu.edu.in/wp-content/uploads/2026/11/Advt-for-NF-GA-DR-Recruitment-2026.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "jk-jkssb-junior-engineer-civil-",
@@ -1490,7 +1946,7 @@
     "applyOnlineLink": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "General (OM/OBC/RBA/ALC-IB/ESM)",
@@ -1534,7 +1990,7 @@
     "howToApply": [
       "Visit the official website of JKSSB at www.jkssb.nic.in.",
       "Read the Advertisement Notification No. 11 of 2026 carefully before applying.",
-      "Fill the Online Application Form with all required details including Name, Date of Birth, Father’s Name, Mother’s Name (as per Matriculation Certificate), Email-ID, and Mobile Number.",
+      "Fill the Online Application Form with all required details including Name, Date of Birth, Father&#8217;s Name, Mother&#8217;s Name (as per Matriculation Certificate), Email-ID, and Mobile Number.",
       "Upload live photograph, signature (Size: 10 KB to 20 KB), Category Certificate (Max size: 200 KB in PDF format), and Qualification/Experience Certificates (self-attested, Max size: 200 KB in PDF format) as required.",
       "Pay the application fee online through Net Banking, Credit Card, or Debit Card (Rs. 600/- for General; Rs. 500/- for SC, ST-1, ST-2, EWS, and PwBD candidates).",
       "Submit the Online Application Form before the last date i.e. 29.12.2026.",
@@ -1558,7 +2014,7 @@
     "applyOnlineLink": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "General (OM/OBC/RBA/ALC-IB/ESM)",
@@ -1603,7 +2059,7 @@
     "howToApply": [
       "Visit the official website of JKSSB at www.jkssb.nic.in.",
       "Read the Advertisement Notification No. 10 of 2026 carefully before applying.",
-      "Fill the Online Application Form with all required details including Name, Date of Birth, Father’s Name, Mother’s Name (as per Matriculation Certificate), Email ID, and Mobile Number.",
+      "Fill the Online Application Form with all required details including Name, Date of Birth, Father&#8217;s Name, Mother&#8217;s Name (as per Matriculation Certificate), Email ID, and Mobile Number.",
       "Upload a live photograph, signature (Size: 10 KB to 20 KB), Category Certificate (Max size: 200 KB in PDF format), and Qualification/Experience Certificates (self-attested, Max size: 200 KB in PDF format) as required.",
       "Pay the application fee online through Net Banking, Credit Card, or Debit Card (Rs. 600/- for General; Rs. 500/- for SC, ST-1, ST-2, EWS, and PwBD candidates).",
       "Submit the Online Application Form before the last date i.e. 15.12.2026.",
@@ -1627,10 +2083,6 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/jkssb-warder-recruitment-2026/",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-14",
-    "fees": [],
-    "dates": [],
-    "vacancyList": [],
-    "howToApply": []
+    "scrapedAt": "2026-12-15"
   }
 ]

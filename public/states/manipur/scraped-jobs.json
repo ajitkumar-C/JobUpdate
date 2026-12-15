@@ -1,5 +1,22 @@
 [
   {
+    "id": "manipur-rims imphal-lab-technician-research-scientist-amp-more",
+    "title": "RIMS Imphal Recruitment 2026 – Lab Technician, Research Scientist &amp; More Posts",
+    "shortInfo": "RIMS Imphal has announced notification for Lab Technician, Research Scientist &amp; More posts. Required qualification: MS / MD, B.Tech / B.E, BDS, BVSC, DMLT, DNB, M.Phil / Ph.D, M.Sc, MBBS. Last date to apply: 17-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "3",
+    "lastDate": "17-12-26",
+    "officialWebsite": "https://rims.edu.in/rimsman/wp-content/uploads/Advt-MRU-10-12-2026.pdf",
+    "notificationLink": "https://rims.edu.in/rimsman/wp-content/uploads/Advt-MRU-10-12-2026.pdf",
+    "applyOnlineLink": "https://rims.edu.in/rimsman/wp-content/uploads/Advt-MRU-10-12-2026.pdf",
+    "state": "Manipur",
+    "stateCode": "manipur",
+    "scrapedAt": "2026-12-15"
+  },
+  {
     "id": "manipur-rims-senior-resident-tutor-senior-resident",
     "title": "RIMS Recruitment 2026 – Senior Resident / Tutor, Senior Resident Posts",
     "shortInfo": "RIMS has announced notification for Senior Resident / Tutor, Senior Resident posts. Required qualification: DNB, MS / MD. Last date to apply: 24-12-26.",
@@ -14,7 +31,7 @@
     "applyOnlineLink": "https://rims.edu.in/rimsman/wp-content/uploads/Advt-SR-11-12-2026.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "manipur-iim shillong-sector-expert",
@@ -31,24 +48,81 @@
     "applyOnlineLink": "https://www.iimshillong.ac.in/wp-content/uploads/2026/12/Re-advertisement-Sector-Experts-MIFT-Manipur-11-12-2026.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
-    "id": "manipur-manipur ssc-special-primary-teacher",
-    "title": "Manipur SSC Recruitment 2026 – Special Primary Teacher Posts",
-    "shortInfo": "Manipur SSC has announced notification for Special Primary Teacher posts. Required qualification: D.El.Ed. Last date to apply: 31-12-26.",
+    "id": "manipur-manipur ssc-special-primary-teacher-last-date-extended-",
+    "title": "Manipur SSC Recruitment 2026 – Special Primary Teacher (Last Date Extended) Posts",
+    "shortInfo": "Manipur SSC has announced notification for Special Primary Teacher (Last Date Extended) posts. Required qualification: D.El.Ed. Last date to apply: 31-12-26.",
     "category": "Others",
     "categoryIcon": "🏢",
     "categoryMarathi": "Others",
     "district": "State Level",
     "vacancies": "80",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://manipurssc.mn.gov.in/PDF/SPT1.PDF",
+    "officialWebsite": "https://manipurssc.mn.gov.in",
     "notificationLink": "https://manipurssc.mn.gov.in/PDF/SPT1.PDF",
-    "applyOnlineLink": "https://manipurssc.mn.gov.in/PDF/SPT1.PDF",
+    "applyOnlineLink": "https://sptmssc26.panjikaran.in/",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15",
+    "fees": [
+      {
+        "category": "General & OBC",
+        "fee": "Rs. 400/-"
+      },
+      {
+        "category": "SC & ST",
+        "fee": "Rs. 200/-"
+      },
+      {
+        "category": "PwD (Persons with Disabilities)",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Advertisement Date",
+        "date": "22/07/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "31/07/2026"
+      },
+      {
+        "event": "Online Application Last Date",
+        "date": "20/08/2026"
+      },
+      {
+        "event": "Re Open Online Dates",
+        "date": ""
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "11/12/2026"
+      },
+      {
+        "event": "Online Application Last Date",
+        "date": "31/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Special Primary Teacher",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Register on the portal (https://manipurssc.mn.gov.in) using parameters matching your Employment Exchange sponsorship credentials, then log in using your User ID and password.",
+      "Fill Application Details: Enter your Profile parameters accurately (Name, DOB, Category, Language, RCI CRR status, and Government Service NOC if applicable).",
+      "Upload Media (photo, scanned documents, signature) and accept the mandatory qualification validation declaration checkbox.",
+      "Pay the application fee via UPI/Net Banking/Cards: General &amp; OBC: Rs. 400/-; SC &amp; ST: Rs. 200/-; PwD: Exempted.",
+      "Confirm details, complete form submission, and generate acknowledgement receipt.",
+      "Note: Only candidates sponsored by the concerned employment exchange shall be allowed to submit applications online."
+    ]
   },
   {
     "id": "manipur-dmu-assistant-professor-professor",
@@ -60,12 +134,82 @@
     "district": "State Level",
     "vacancies": "29",
     "lastDate": "09-01-27",
-    "officialWebsite": "https://dmu.ac.in/storage/pdfs/mnoZHTRiG3u8wWQrRCP5SaymHeICvM9X5To35ls4.pdf",
+    "officialWebsite": "https://dmu.ac.in/",
     "notificationLink": "https://dmu.ac.in/storage/pdfs/mnoZHTRiG3u8wWQrRCP5SaymHeICvM9X5To35ls4.pdf",
-    "applyOnlineLink": "https://dmu.ac.in/storage/pdfs/mnoZHTRiG3u8wWQrRCP5SaymHeICvM9X5To35ls4.pdf",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/dmu-professor-assistant-professor-recruitment-2026/",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15",
+    "fees": [
+      {
+        "category": "UR",
+        "fee": "Rs. 2000/-"
+      },
+      {
+        "category": "OBC",
+        "fee": "Rs. 1600/-"
+      },
+      {
+        "category": "SC/ST/PWD",
+        "fee": "Rs. 1000/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "10/12/2026"
+      },
+      {
+        "event": "Last Date to Submit Application",
+        "date": "09/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Professor - Management (MBA)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Botany",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Geology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Physics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Zoology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Download the application form from the university website www.dmu.ac.in.",
+      "Pay the application fee online through the link provided on the university website (Rs. 2000/- for UR, Rs. 1600/- for OBC, Rs. 1000/- for SC/ST/PWD).",
+      "Fill in the application form completely in all respects and attach all relevant documents along with the fee receipt.",
+      "Superscribe the name of the post applied for clearly on the sealed envelope.",
+      "In-service candidates must submit their application through proper channel; an advance copy may be sent, and a No Objection Certificate must be produced if the application is not forwarded in time.",
+      "Candidates applying for more than one post must submit separate application forms with separate fees.",
+      "Send the completed application by hand/registered post/speed post/courier to: The Registrar, Dhanamanjuri University, Thangmeiband, Imphal (West)-795001, Manipur, on or before 9th January, 2027 (4:30 pm)."
+    ]
   },
   {
     "id": "manipur-directorate of agriculture, manipur-senior-scientist-cum-head",
@@ -82,7 +226,7 @@
     "applyOnlineLink": "https://agrimanipur.mn.gov.in/wp-content/uploads/2026/12/KVK-Notification-7.12.2026.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "manipur-rims-junior-residents",
@@ -99,7 +243,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/rims-imphal-junior-resident-recruitment-2026/",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "Fee",
@@ -144,7 +288,7 @@
     "applyOnlineLink": "https://manipurhealthdirectorate.mn.gov.in/uploads/news/2026/12/04/Notification_inviting_applications_for_President,_Autonomous_Boards,MSAHC_001_compressed.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "manipur-dhs-secretary",
@@ -161,7 +305,7 @@
     "applyOnlineLink": "https://manipurhealthdirectorate.mn.gov.in/uploads/news/2026/12/04/Notification_inviting_applications_for_Secretary,_MSAHC_001_compressed.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   },
   {
     "id": "manipur-svnirtar-deo-nurse-special-educator-social-worker-amp-other",
@@ -178,7 +322,7 @@
     "applyOnlineLink": "https://recruitment.svnirtar.in/",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-14",
+    "scrapedAt": "2026-12-15",
     "fees": [
       {
         "category": "General/OBC/EWS",
@@ -324,6 +468,6 @@
     "applyOnlineLink": "https://ibsd.gov.in/notice-tender-vacancy/job-portal",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-14"
+    "scrapedAt": "2026-12-15"
   }
 ]

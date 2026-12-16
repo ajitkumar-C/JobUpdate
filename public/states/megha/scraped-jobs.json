@@ -1,5 +1,70 @@
 [
   {
+    "id": "megha-nesac-junior-research-fellow-project-associate-amp-more",
+    "title": "NESAC Recruitment 2026 – Junior Research Fellow, Project Associate &amp; More Posts",
+    "shortInfo": "NESAC has announced notification for Junior Research Fellow, Project Associate &amp; More posts. Required qualification: M.Sc, B.Tech / B.E, M.E / M.Tech, B.Sc. Last date to apply: 08-01-27.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "12",
+    "lastDate": "08-01-27",
+    "officialWebsite": "https://nesac.gov.in/assets/resources/2026/12/Recruitment-Advertisement-Bilingual-151226_Final.pdf",
+    "notificationLink": "https://nesac.gov.in/assets/resources/2026/12/Recruitment-Advertisement-Bilingual-151226_Final.pdf",
+    "applyOnlineLink": "https://nesac.gov.in/assets/resources/2026/12/Recruitment-Advertisement-Bilingual-151226_Final.pdf",
+    "state": "Meghalaya",
+    "stateCode": "megha",
+    "scrapedAt": "2026-12-16"
+  },
+  {
+    "id": "megha-nehu-guest-faculty",
+    "title": "NEHU Recruitment 2026 – Guest Faculty Posts",
+    "shortInfo": "NEHU has announced notification for Guest Faculty posts. Required qualification: M.E / M.Tech, B.Arch, PG. Last date to apply: 19-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "103",
+    "lastDate": "19-12-26",
+    "officialWebsite": "https://nehu.ac.in",
+    "notificationLink": "https://nehu.ac.in/public/assets/files/advertisements/20261214055356_New-Doc-2026-12-10-163617.pdf",
+    "applyOnlineLink": "https://nehut.samarth.edu.in/",
+    "state": "Meghalaya",
+    "stateCode": "megha",
+    "scrapedAt": "2026-12-16",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "10/12/2026"
+      },
+      {
+        "event": "Last Date for Apply",
+        "date": "19/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Guest Faculty",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website: https://nehu.ac.in",
+      "Download the official notification PDF for complete details.",
+      "Fill in the application form as per the instructions provided in the notification.",
+      "Submit the application along with required documents before the last date."
+    ]
+  },
+  {
     "id": "megha-brdc-analyst-molecular-biologist-amp-more",
     "title": "BRDC Recruitment 2026 – Analyst, Molecular Biologist &amp; More Posts",
     "shortInfo": "BRDC has announced notification for Analyst, Molecular Biologist &amp; More posts. Required qualification: M.Phil / Ph.D, B.Tech / B.E, M.E / M.Tech, B.Sc, M.Sc. Last date to apply: 21-12-26.",
@@ -14,7 +79,7 @@
     "applyOnlineLink": "https://megbrdc.nic.in/notice/recruitment/Advertisement%20for%20Recruitment%20to%20Various%20Posts%20under%20QCAL,%20BRDC,%20Upper%20Shillong.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   },
   {
     "id": "megha-meghalaya psc-assistant-engineer-aro-amp-other-last-date-extende",
@@ -31,7 +96,7 @@
     "applyOnlineLink": "https://rpa.meghalaya.gov.in/rpaonline/login",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15",
+    "scrapedAt": "2026-12-16",
     "fees": [
       {
         "category": "General/OBC",
@@ -112,7 +177,7 @@
     "applyOnlineLink": "https://megeducation.gov.in/edu_dept/notices_and_circulars/2026/KHASI%20&#038;%20GARO%20MERB%20Advertisement.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   },
   {
     "id": "megha-nec-deputy-adviser",
@@ -129,7 +194,7 @@
     "applyOnlineLink": "https://irrigation.kerala.gov.in/sites/default/files/2026-12/Deputation_Flood_Control_NE.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   },
   {
     "id": "megha-dm&amp;ho-microbiologist",
@@ -146,7 +211,7 @@
     "applyOnlineLink": "https://meghalaya.gov.in/sites/default/files/announcement/DMHO_WJH_NS_Contractual_2_26_20764.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   },
   {
     "id": "megha-dm&amp;ho-anm-staff-nurse-amp-more",
@@ -163,7 +228,7 @@
     "applyOnlineLink": "https://meghalaya.gov.in/sites/default/files/announcement/DMHO_WJH_NS_Contractual_2_26_20765.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   },
   {
     "id": "megha-district medical &amp; health officer, west jaintia hills-staff-nurse-zonal-skill-lab",
@@ -180,7 +245,7 @@
     "applyOnlineLink": "https://meghalaya.gov.in/sites/default/files/announcement/DMHO_WJH_NHM_CON_APP_2018_19_F2_20573.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   },
   {
     "id": "megha-dsc-lady-supervisor-female-",
@@ -197,7 +262,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3a67f096809415ca1c9f112d96d27689b/uploads/2026/12/17963692669075.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   },
   {
     "id": "megha-nehu-jrf",
@@ -214,7 +279,7 @@
     "applyOnlineLink": "https://nehu.ac.in/public/assets/files/advertisements/20261201094051_jrf-icmr-advertisement-nehu.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   },
   {
     "id": "megha-nehu-junior-research-fellow",
@@ -231,7 +296,7 @@
     "applyOnlineLink": "https://nehu.ac.in/public/assets/files/advertisements/20261202112452_Advertisement-Project-SRJoshi.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   },
   {
     "id": "megha-khadc-law-officer",
@@ -248,7 +313,7 @@
     "applyOnlineLink": "https://khadc.nic.in/acts_rules_regulations_bills/Notification_update/Law_Officer.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   },
   {
     "id": "megha-mpsc-stenographer-grade-iii",
@@ -265,7 +330,7 @@
     "applyOnlineLink": "http://www.mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   },
   {
     "id": "megha-mati-sweeper-peon-amp-more",
@@ -282,7 +347,7 @@
     "applyOnlineLink": "https://meghalaya.gov.in/sites/default/files/announcement/MATI_7_2015_Vol_II_241_A.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   },
   {
     "id": "megha-nec-superintending-engineer-civil-",
@@ -299,7 +364,7 @@
     "applyOnlineLink": "https://necouncil.gov.in/sites/default/files/document-688.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   },
   {
     "id": "megha-khadc-land-recording-officer",
@@ -316,7 +381,7 @@
     "applyOnlineLink": "https://khadc.nic.in/acts_rules_regulations_bills/Notification_update/land_recording_officer.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   },
   {
     "id": "megha-nit meghalaya-junior-assistant-technician-and-more",
@@ -333,6 +398,6 @@
     "applyOnlineLink": "https://www.nitm.ac.in/news_details.php?p=1833",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-15"
+    "scrapedAt": "2026-12-16"
   }
 ]

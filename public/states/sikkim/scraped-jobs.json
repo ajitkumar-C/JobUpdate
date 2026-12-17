@@ -1,5 +1,22 @@
 [
   {
+    "id": "sikkim-coh bermiok-medical-officer",
+    "title": "COH Bermiok Recruitment 2026 – Medical Officer Posts",
+    "shortInfo": "COH Bermiok has announced notification for Medical Officer posts. Required qualification: MBBS. Last date to apply: 06-01-27.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "06-01-27",
+    "officialWebsite": "https://cau.ac.in/wp-content/uploads/2026/12/cohb_mo.pdf",
+    "notificationLink": "https://cau.ac.in/wp-content/uploads/2026/12/cohb_mo.pdf",
+    "applyOnlineLink": "https://cau.ac.in/wp-content/uploads/2026/12/cohb_mo.pdf",
+    "state": "Sikkim",
+    "stateCode": "sikkim",
+    "scrapedAt": "2026-12-17"
+  },
+  {
     "id": "sikkim-sikkim university-project-associate-i",
     "title": "Sikkim University Recruitment 2026 – Project Associate - I Posts",
     "shortInfo": "Sikkim University has announced notification for Project Associate - I posts. Required qualification: M.Sc. Last date to apply: 31-12-26.",
@@ -14,7 +31,7 @@
     "applyOnlineLink": "https://cus.ac.in/images/content/dynamic/noti/2026/Dec/Advt_Dec%2026.pdf",
     "state": "Sikkim",
     "stateCode": "sikkim",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "sikkim-sikkim psc-assistant-engineer",
@@ -31,7 +48,7 @@
     "applyOnlineLink": "https://spsc.sikkim.gov.in/Advertisements/Assistant_Engineer_Agriculture_Add_05_12_2026.pdf",
     "state": "Sikkim",
     "stateCode": "sikkim",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "sikkim-wcsc&amp;dwd-child-welfare-committee-chairperson-amp-more",
@@ -48,23 +65,6 @@
     "applyOnlineLink": "https://sikkim.gov.in/uploads/EmploymentNotice/Employment_Notice_WCSC&#038;DW_Department_20261205.pdf",
     "state": "Sikkim",
     "stateCode": "sikkim",
-    "scrapedAt": "2026-12-16"
-  },
-  {
-    "id": "sikkim-caepht-senior-research-fellow",
-    "title": "CAEPHT Recruitment 2026 – Senior Research Fellow Posts",
-    "shortInfo": "CAEPHT has announced notification for Senior Research Fellow posts. Required qualification: PG, 9th. Last date to apply: 14-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "14-12-26",
-    "officialWebsite": "https://cau.ac.in/wp-content/uploads/2026/11/WalkinInterview_0001.pdf",
-    "notificationLink": "https://cau.ac.in/wp-content/uploads/2026/11/WalkinInterview_0001.pdf",
-    "applyOnlineLink": "https://cau.ac.in/wp-content/uploads/2026/11/WalkinInterview_0001.pdf",
-    "state": "Sikkim",
-    "stateCode": "sikkim",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   }
 ]

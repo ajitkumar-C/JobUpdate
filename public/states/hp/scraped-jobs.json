@@ -1,5 +1,188 @@
 [
   {
+    "id": "hp-hprca-sports-coach",
+    "title": "HPRCA Recruitment 2026 – Sports Coach Posts",
+    "shortInfo": "HPRCA has announced notification for Sports Coach posts. Required qualification: PG Diploma, Graduate, 10th Pass, 12th Pass, Diploma. Last date to apply: 15-01-27.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "5",
+    "lastDate": "15-01-27",
+    "officialWebsite": "https://hprca.hp.gov.in/advertisements",
+    "notificationLink": "https://hprca.hp.gov.in/advertisements",
+    "applyOnlineLink": "https://hprca.hp.gov.in/advertisements",
+    "state": "Himachal Pradesh",
+    "stateCode": "hp",
+    "scrapedAt": "2026-12-17"
+  },
+  {
+    "id": "hp-hprca-fireman-job-trainee-sub-fire-officer-job-trainee-",
+    "title": "HPRCA Recruitment 2026 – Fireman (Job Trainee), Sub Fire Officer (Job Trainee) Posts",
+    "shortInfo": "HPRCA has announced notification for Fireman (Job Trainee), Sub Fire Officer (Job Trainee) posts. Required qualification: B.Tech / B.E, 12th Pass. Last date to apply: 15-01-27.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "232",
+    "lastDate": "15-01-27",
+    "officialWebsite": "https://hprca.hp.gov.in",
+    "notificationLink": "blob:https://hprca.hp.gov.in/87da1560-354b-4bef-bb76-9504ba9bd765",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/hprca-fireman-recruitment-2026-27/",
+    "state": "Himachal Pradesh",
+    "stateCode": "hp",
+    "scrapedAt": "2026-12-17",
+    "fees": [
+      {
+        "category": "All Categories (Examination Fee + Processing Fee)",
+        "fee": "₹800/- (₹100 Examination Fee + ₹700 Processing Fee)"
+      },
+      {
+        "category": "Correction Fee",
+        "fee": "₹100/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Advertisement Date",
+        "date": "16/12/2026"
+      },
+      {
+        "event": "Opening Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Closing Date for Online Application",
+        "date": "15/01/2027"
+      },
+      {
+        "event": "Correction Window Opens (approx.)",
+        "date": "19/01/2027"
+      },
+      {
+        "event": "Correction Window Closes (approx.)",
+        "date": "22/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Sub Fire Officer (Job Trainee) - Post Code 26063",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Fireman (Job Trainee) - Post Code 26064",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Register on the HPRCA portal by clicking the &#8216;Sign Up&#8217; option to create a username and password.",
+      "Complete the One-Time Registration (OTR) by providing personal information, educational qualifications, work experience (if any), and uploading a recent photograph, signature, and relevant supporting documents.",
+      "Complete/Update your profile. Only users who have completed their profile can apply for posts.",
+      "Log in and click on the &#8216;Apply&#8217; button corresponding to the desired post on the HPRCA portal (https://hprca.hp.gov.in).",
+      "Select your preferred district(s) for the examination from the dropdown menu.",
+      "Review the auto-filled application form details before proceeding.",
+      "Pay the application fee through the available online payment gateway (Credit Card/Debit Card/Net Banking).",
+      "After successful payment, your application will be considered complete. Download and keep a copy of the submitted application form."
+    ]
+  },
+  {
+    "id": "hp-hprca-clerk-ldr",
+    "title": "HPRCA Recruitment 2026 – Clerk LDR Posts",
+    "shortInfo": "HPRCA has announced notification for Clerk LDR posts. Required qualification: Graduate. Last date to apply: 15-01-27.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "17",
+    "lastDate": "15-01-27",
+    "officialWebsite": "https://hprca.hp.gov.in",
+    "notificationLink": "https://govtjobguru.in/wp-content/uploads/2026/12/HPRCA-Clerk-Recruitment-2026-27.pdf",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/hprca-clerk-recruitment-2026-27/",
+    "state": "Himachal Pradesh",
+    "stateCode": "hp",
+    "scrapedAt": "2026-12-17",
+    "fees": [
+      {
+        "category": "All Categories (Examination Fee + Processing Fee)",
+        "fee": "₹800/- (₹100/- Examination Fee + ₹700/- Processing Fee)"
+      },
+      {
+        "category": "Correction Fee",
+        "fee": "₹100/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Advertisement Date",
+        "date": "16/12/2026"
+      },
+      {
+        "event": "Opening Date for ORA Submission",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Closing Date for ORA Submission",
+        "date": "15/01/2027"
+      },
+      {
+        "event": "Correction Window Opens (approx.)",
+        "date": "19/01/2027"
+      },
+      {
+        "event": "Correction Window Closes (approx.)",
+        "date": "22/01/2027"
+      },
+      {
+        "event": "Last Date for Fresh Requisitions",
+        "date": "31/03/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Clerk LDR (Limited Direct Recruitment) - Secretariat Administration Department (Post Code: 26062)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates must register on the One Time Registration (OTR) portal before filling the Online Recruitment Application (ORA).",
+      "Visit the official website of HPRCA at https://hprca.hp.gov.in.",
+      "Read all instructions carefully before filling up the ORA form.",
+      "Fill in all mandatory fields including Name, Father&#8217;s Name, Mother&#8217;s Name, and Date of Birth as per Matric Certificate.",
+      "Upload scanned passport size photograph (not older than 1 month) in JPG/JPEG/PNG format (Max 1 MB).",
+      "Upload scanned signature in JPG/JPEG/PNG format (Max 1 MB).",
+      "Pay the examination fee of ₹100/- and processing fee of ₹700/- (Total ₹800/-) through Online Payment Gateway using Credit Card/Debit Card/Net Banking.",
+      "Submit the ORA form before the closing date of 15.01.2027 till 11:59 PM.",
+      "A correction window shall be opened for 4 days after the closing date (correction fee: ₹100/-).",
+      "Download and print the application form and keep it for future reference along with original certificates and self-attested photocopies for document verification."
+    ]
+  },
+  {
+    "id": "hp-iit mandi-associate-professor-professor",
+    "title": "IIT Mandi Recruitment 2026 – Associate Professor, Professor Posts",
+    "shortInfo": "IIT Mandi has announced notification for Associate Professor, Professor posts. Required qualification: M.Phil / Ph.D. Last date to apply: 14-01-27.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "2",
+    "lastDate": "14-01-27",
+    "officialWebsite": "http://iitmandi.ac.in/recruitment/Advertisement_2026_Associate_Professor_and_Professor.pdf",
+    "notificationLink": "http://iitmandi.ac.in/recruitment/Advertisement_2026_Associate_Professor_and_Professor.pdf",
+    "applyOnlineLink": "http://iitmandi.ac.in/recruitment/Advertisement_2026_Associate_Professor_and_Professor.pdf",
+    "state": "Himachal Pradesh",
+    "stateCode": "hp",
+    "scrapedAt": "2026-12-17"
+  },
+  {
     "id": "hp-cskhpkv-vice-chancellor",
     "title": "CSKHPKV Recruitment 2026 – Vice-Chancellor Posts",
     "shortInfo": "CSKHPKV has announced notification for Vice-Chancellor posts. Required qualification: -. Last date to apply: 04-01-27.",
@@ -14,7 +197,7 @@
     "applyOnlineLink": "https://www.hillagric.ac.in/aboutus/registrar/pdf/2026/Rectt/2026-12-15-VC%20ADV-41379-41478-15.12.2026.pdf",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-uhf-project-manager-project-assistant-office-assistant",
@@ -31,7 +214,7 @@
     "applyOnlineLink": "https://uhf.ac.in/storage/uploads/docs/1797150948.pdf",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-hpnlu-field-investigator",
@@ -48,7 +231,7 @@
     "applyOnlineLink": "https://www.hpnlu.ac.in/PDF/75d6ce73-eb5c-4164-b61b-1618e8e3a60f.pdf",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-iit mandi-assistant-professor-grade-i-grade-ii-",
@@ -65,7 +248,7 @@
     "applyOnlineLink": "http://iitmandi.ac.in/recruitment/Advertisement_2026_Assistant%20Professor_SCEE.pdf",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-iit mandi-senior-research-fellow",
@@ -82,7 +265,7 @@
     "applyOnlineLink": "http://iitmandi.ac.in/recruitment/IITM_MeitY_SKS_470_2026_4.pdf",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-hp jsv-steno-typist",
@@ -99,7 +282,7 @@
     "applyOnlineLink": "https://jsv.hp.gov.in/CommonControls/ViewCMSFile?qs=KI3gZ53zz1yTV49xNU6QBk0f+D9rWV0VhZ+dahwEOncXXlmc34oR/PcisPcfSvHhoDoX/CxwsAsmTL9C/VnROtl9Dyyjh+1JRVuX+nOuAVPxMH/ELUmg4r21wYC1BODvcm+G/SF98Mg=",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-hppsc-deputy-superintendent-of-police-wireless-",
@@ -116,7 +299,7 @@
     "applyOnlineLink": "https://hppsc.hp.gov.in/CommonControls/ViewCMSFile?qs=KI3gZ53zz1wSGo29lXLTBfw1DHezN8KfEg%2BrikZhi%2FLLqiZME0%2BQRfdkGlH8WWhtalQtfp3DXZ4MU84n%2FWm9oe7C%2Fuj0CnUuo259DfS5ax8%3D",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-csir-ihbt-senior-pat-project-associate-pat-amp-more",
@@ -133,7 +316,7 @@
     "applyOnlineLink": "https://www.ihbt.res.in/components/com_chronoforms5/chronoforms/uploads/Recruitment/20261209170114_Final_Advt_no._20_by_2026_with_Application_Proforma.pdf",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-cskhpkv-young-professional-ii",
@@ -150,7 +333,7 @@
     "applyOnlineLink": "https://www.hillagric.ac.in/info/jobs_advt/2026/2026-12-04-Felloship%20Notice-kvkkullu.pdf",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-hpsebl-apprentice",
@@ -167,7 +350,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/hpsebl-apprentice-2026/",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16",
+    "scrapedAt": "2026-12-17",
     "fees": [
       {
         "category": "Fee",
@@ -274,7 +457,7 @@
     "applyOnlineLink": "https://www.hillagric.ac.in/info/jobs_advt/2026/2026-12-04-Felloship%20Notice%20Entomology.pdf",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-uhf-young-professional-i",
@@ -291,7 +474,7 @@
     "applyOnlineLink": "https://uhf.ac.in/storage/uploads/docs/1796461300.pdf",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-echs-driver-clerk-amp-more",
@@ -308,24 +491,7 @@
     "applyOnlineLink": "https://www.echs.gov.in/assets/advertisement/Screenshot_3-12-2026_113941_.pdf",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
-  },
-  {
-    "id": "hp-cci-finance-consultant-assistant-officer",
-    "title": "CCI Recruitment 2026 – Finance), Consultant (Assistant Officer Posts",
-    "shortInfo": "CCI has announced notification for Finance), Consultant (Assistant Officer posts. Required qualification: B.Com. Last date to apply: 13-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "13-12-26",
-    "officialWebsite": "https://www.cciltd.in/UserFiles/files/Adv_-04%20updated%20(1)(1).pdf",
-    "notificationLink": "https://www.cciltd.in/UserFiles/files/Adv_-04%20updated%20(1)(1).pdf",
-    "applyOnlineLink": "https://www.cciltd.in/UserFiles/files/Adv_-04%20updated%20(1)(1).pdf",
-    "state": "Himachal Pradesh",
-    "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-hpslsa-driver-group-c-",
@@ -342,7 +508,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3de85c801b8a305d1be311c4e47503d36/uploads/2026/12/202612021644275527.pdf",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-echs-clerk-nursing-assistant",
@@ -359,24 +525,7 @@
     "applyOnlineLink": "https://www.echs.gov.in/assets/advertisement/ADV%20OF%20YOL%20CANTT.pdf",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
-  },
-  {
-    "id": "hp-iit mandi campus school-tgt-pgt",
-    "title": "IIT Mandi Campus School Recruitment 2026 – TGT, PGT Posts",
-    "shortInfo": "IIT Mandi Campus School has announced notification for TGT, PGT posts. Required qualification: MFA, B.Ed, BFA, Diploma. Last date to apply: 15-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "4",
-    "lastDate": "15-12-26",
-    "officialWebsite": "https://iitmandi.ac.in/recruitment/IIT_Mandi_Campus_School_Teacher_Recruitment.pdf",
-    "notificationLink": "https://iitmandi.ac.in/recruitment/IIT_Mandi_Campus_School_Teacher_Recruitment.pdf",
-    "applyOnlineLink": "https://iitmandi.ac.in/recruitment/IIT_Mandi_Campus_School_Teacher_Recruitment.pdf",
-    "state": "Himachal Pradesh",
-    "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-aiims bilaspur-associate-professor-professor-amp-more",
@@ -393,7 +542,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/aiims-bilaspur-faculty-recruitment-2026/",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16",
+    "scrapedAt": "2026-12-17",
     "fees": [
       {
         "category": "SC/ST/Persons with Benchmark Disabilities (PwBD)",
@@ -482,24 +631,24 @@
     "applyOnlineLink": "https://www.cuhimachal.ac.in/admin/assets/uploads/job/20261119114744168d1bdb4c.pdf",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "hp-sjvn-graduate-apprentices-technician-diploma-apprentice",
-    "title": "SJVN Recruitment 2026 – Graduate Apprentices, Technician (Diploma) Apprentices, Other Posts Posts",
-    "shortInfo": "SJVN has announced notification for Graduate Apprentices, Technician (Diploma) Apprentices, Other Posts posts. Required qualification: Bachelor's degree in Engineering, Polytechnical diploma, ITI Certificate. Last date to apply: 17-12-26.",
+    "title": "SJVN Recruitment 2026 – Graduate Apprentices, Technician (Diploma) Apprentices (Last Date Extended) Posts",
+    "shortInfo": "SJVN has announced notification for Graduate Apprentices, Technician (Diploma) Apprentices (Last Date Extended) posts. Required qualification: Bachelor's degree in Engineering, Polytechnical diploma, ITI Certificate. Last date to apply: 28-12-26.",
     "category": "Others",
     "categoryIcon": "🏢",
     "categoryMarathi": "Others",
     "district": "State Level",
     "vacancies": "100",
-    "lastDate": "17-12-26",
+    "lastDate": "28-12-26",
     "officialWebsite": "https://sjvn.nic.in",
     "notificationLink": "https://sjvn.nic.in/sites/default/files/2026-11/Detailed%20english%20advertisement-Apprenticeship.pdf",
     "applyOnlineLink": "https://recruitment.sjvn.co.in/ErecruitLogin/Login.jsp",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-16",
+    "scrapedAt": "2026-12-17",
     "fees": [
       {
         "category": "General",
@@ -618,39 +767,5 @@
       "Make a payment of Rs. 100/- if applicable.",
       "Submit the application before the closing date."
     ]
-  },
-  {
-    "id": "hp-hpscb-general-manager",
-    "title": "HPSCB Recruitment 2026 – General Manager Posts",
-    "shortInfo": "HPSCB has announced notification for General Manager posts. Required qualification: Graduate. Last date to apply: 15-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "15-12-26",
-    "officialWebsite": "https://hpscb.bank.in/upload/notification/doc/DIPcCs2umVv9CeEJieQWzWng0EBsy8eDv5fwGeIn.pdf",
-    "notificationLink": "https://hpscb.bank.in/upload/notification/doc/DIPcCs2umVv9CeEJieQWzWng0EBsy8eDv5fwGeIn.pdf",
-    "applyOnlineLink": "https://hpscb.bank.in/upload/notification/doc/DIPcCs2umVv9CeEJieQWzWng0EBsy8eDv5fwGeIn.pdf",
-    "state": "Himachal Pradesh",
-    "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
-  },
-  {
-    "id": "hp-hppwd-junior-engineer-and-more-junior-office-assistant",
-    "title": "HPPWD Recruitment 2026 – Junior Engineer and More, Junior Office Assistant Posts",
-    "shortInfo": "HPPWD has announced notification for Junior Engineer and More, Junior Office Assistant posts. Required qualification: B.Tech / B.E, 10th, 12th, ITI, Diploma. Last date to apply: 15-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "22",
-    "lastDate": "15-12-26",
-    "officialWebsite": "https://hppwd.hp.gov.in/sites/default/files/2026-11/Advertisement%20PwBDs%202026.pdf",
-    "notificationLink": "https://hppwd.hp.gov.in/sites/default/files/2026-11/Advertisement%20PwBDs%202026.pdf",
-    "applyOnlineLink": "https://hppwd.hp.gov.in/sites/default/files/2026-11/Advertisement%20PwBDs%202026.pdf",
-    "state": "Himachal Pradesh",
-    "stateCode": "hp",
-    "scrapedAt": "2026-12-16"
   }
 ]

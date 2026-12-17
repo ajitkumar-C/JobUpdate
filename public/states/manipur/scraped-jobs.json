@@ -14,7 +14,7 @@
     "applyOnlineLink": "https://dmu.ac.in/storage/pdfs/cpTDdUoPbgwaxB3TagcUv3ThTUrD0jhCPaOpZIMd.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "manipur-dmu-deputy-registrar",
@@ -31,7 +31,7 @@
     "applyOnlineLink": "https://dmu.ac.in/storage/pdfs/fHWhnCo6VE4JlLoWqqyEqPfV8FyZgdUr2iRVPiVF.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "manipur-rims imphal-lab-technician-research-scientist-amp-more",
@@ -48,7 +48,7 @@
     "applyOnlineLink": "https://rims.edu.in/rimsman/wp-content/uploads/Advt-MRU-10-12-2026.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "manipur-rims-senior-resident-tutor-senior-resident",
@@ -65,7 +65,7 @@
     "applyOnlineLink": "https://rims.edu.in/rimsman/wp-content/uploads/Advt-SR-11-12-2026.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "manipur-iim shillong-sector-expert",
@@ -82,7 +82,7 @@
     "applyOnlineLink": "https://www.iimshillong.ac.in/wp-content/uploads/2026/12/Re-advertisement-Sector-Experts-MIFT-Manipur-11-12-2026.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "manipur-manipur ssc-special-primary-teacher-last-date-extended-",
@@ -99,7 +99,7 @@
     "applyOnlineLink": "https://sptmssc26.panjikaran.in/",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-16",
+    "scrapedAt": "2026-12-17",
     "fees": [
       {
         "category": "General & OBC",
@@ -173,7 +173,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/dmu-professor-assistant-professor-recruitment-2026/",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-16",
+    "scrapedAt": "2026-12-17",
     "fees": [
       {
         "category": "UR",
@@ -260,52 +260,7 @@
     "applyOnlineLink": "https://agrimanipur.mn.gov.in/wp-content/uploads/2026/12/KVK-Notification-7.12.2026.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-16"
-  },
-  {
-    "id": "manipur-rims-junior-residents",
-    "title": "RIMS Recruitment 2026 – Junior Residents Posts",
-    "shortInfo": "RIMS has announced notification for Junior Residents posts. Required qualification: MBBS. Last date to apply: 15-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "48",
-    "lastDate": "15-12-26",
-    "officialWebsite": "https://rims.edu.in",
-    "notificationLink": "https://rims.edu.in/rimsman/wp-content/uploads/Notice-JR-07-12-2026.pdf",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/rims-imphal-junior-resident-recruitment-2026/",
-    "state": "Manipur",
-    "stateCode": "manipur",
-    "scrapedAt": "2026-12-16",
-    "fees": [
-      {
-        "category": "Fee",
-        "fee": "Not Mentioned"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Last Date to Submit Application",
-        "date": "15/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Junior Residents (Non-Academic)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Interested candidates fulfilling the qualification must submit their application in the prescribed format available at the official website www.rims.edu.in.",
-      "Submit the application to the Medical Superintendent office, RIMS Hospital, Imphal, on or before 4:30 PM of 15/12/2026.",
-      "The application should be accompanied by attested copies of: Attempt Certificate, Internship Certificate, Mark sheet (First to Final MBBS), Provisional Pass Certificate and Manipur Medical Council Registration or any proof of applying for Registration to MMC, and National Board of Examination of Medical Sciences (Screening Test Pass Certificate) for Foreign Medical Graduate Candidates.",
-      "A list of shortlisted candidates along with the date and venue for Interview/Personal Interaction will be notified on the Institute website www.rims.edu.in.",
-      "Candidates must produce their original certificates/testimonials before the Selection Board at the time of Interview."
-    ]
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "manipur-msahc-president",
@@ -322,24 +277,7 @@
     "applyOnlineLink": "https://manipurhealthdirectorate.mn.gov.in/uploads/news/2026/12/04/Notification_inviting_applications_for_President,_Autonomous_Boards,MSAHC_001_compressed.pdf",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-16"
-  },
-  {
-    "id": "manipur-dhs-secretary",
-    "title": "DHS Recruitment 2026 – Secretary Posts",
-    "shortInfo": "DHS has announced notification for Secretary posts. Required qualification: Graduate, PG. Last date to apply: 15-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "15-12-26",
-    "officialWebsite": "https://manipurhealthdirectorate.mn.gov.in/uploads/news/2026/12/04/Notification_inviting_applications_for_Secretary,_MSAHC_001_compressed.pdf",
-    "notificationLink": "https://manipurhealthdirectorate.mn.gov.in/uploads/news/2026/12/04/Notification_inviting_applications_for_Secretary,_MSAHC_001_compressed.pdf",
-    "applyOnlineLink": "https://manipurhealthdirectorate.mn.gov.in/uploads/news/2026/12/04/Notification_inviting_applications_for_Secretary,_MSAHC_001_compressed.pdf",
-    "state": "Manipur",
-    "stateCode": "manipur",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   },
   {
     "id": "manipur-svnirtar-deo-nurse-special-educator-social-worker-amp-other",
@@ -356,7 +294,7 @@
     "applyOnlineLink": "https://recruitment.svnirtar.in/",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-16",
+    "scrapedAt": "2026-12-17",
     "fees": [
       {
         "category": "General/OBC/EWS",
@@ -483,7 +421,7 @@
       "Upload all required documents.",
       "Submit the online application before 30.12.2026.",
       "Take a printout of the online generated application and send the hard copy along with self-attested copies of relevant documents to: The Director, SVNIRTAR, Olatpur, Post: Bairoi, Dist.: Cuttack, Odisha, PIN: 754010 on or before 14.01.2027.",
-      "The envelope should be superscribed with “Application for the post of ………………………”.",
+      "The envelope should be superscribed with &#8220;Application for the post of ………………………&#8221;.",
       "Candidates applying for multiple posts must submit separate applications with separate fees for each post."
     ]
   },
@@ -502,6 +440,6 @@
     "applyOnlineLink": "https://ibsd.gov.in/notice-tender-vacancy/job-portal",
     "state": "Manipur",
     "stateCode": "manipur",
-    "scrapedAt": "2026-12-16"
+    "scrapedAt": "2026-12-17"
   }
 ]

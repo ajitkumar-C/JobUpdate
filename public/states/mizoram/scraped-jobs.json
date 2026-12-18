@@ -14,24 +14,82 @@
     "applyOnlineLink": "https://mizoramruralbank.in/public/assets/docs_dl/mrbRseti.pdf",
     "state": "Mizoram",
     "stateCode": "mizoram",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
-    "id": "mizoram-mpsc-high-school-teacher",
-    "title": "MPSC Recruitment 2026 – High School Teacher Posts",
-    "shortInfo": "MPSC has announced notification for High School Teacher posts. Required qualification: B.Ed, B.Sc. Last date to apply: 04-02-27.",
+    "id": "mizoram-mizoram psc-high-school-teacher",
+    "title": "Mizoram PSC Recruitment 2026 – High School Teacher Posts",
+    "shortInfo": "Mizoram PSC has announced notification for High School Teacher posts. Required qualification: B.Ed, B.Sc. Last date to apply: 04-02-27.",
     "category": "Others",
     "categoryIcon": "🏢",
     "categoryMarathi": "Others",
     "district": "State Level",
     "vacancies": "57",
     "lastDate": "04-02-27",
-    "officialWebsite": "https://mpsc.mizoram.gov.in/uploads/attachments/2026/12/49c910efbe1121ac6a47eae0668de543/advertisement-no-27-of-2026-27-high-school-teacher-under-school-education.pdf",
+    "officialWebsite": "https://mpsc.mizoram.gov.in",
     "notificationLink": "https://mpsc.mizoram.gov.in/uploads/attachments/2026/12/49c910efbe1121ac6a47eae0668de543/advertisement-no-27-of-2026-27-high-school-teacher-under-school-education.pdf",
-    "applyOnlineLink": "https://mpsc.mizoram.gov.in/uploads/attachments/2026/12/49c910efbe1121ac6a47eae0668de543/advertisement-no-27-of-2026-27-high-school-teacher-under-school-education.pdf",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/mizoram-psc-high-school-teacher-recruitment-2027/",
     "state": "Mizoram",
     "stateCode": "mizoram",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18",
+    "fees": [
+      {
+        "category": "General Category",
+        "fee": "Rs. 400"
+      },
+      {
+        "category": "SC/ST/OBC",
+        "fee": "Rs. 200"
+      },
+      {
+        "category": "PwBD (Persons with Disabilities)",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "16/12/2026"
+      },
+      {
+        "event": "Last Date to Apply",
+        "date": "04/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "High School Teacher (General)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "High School Teacher (Mathematics)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "High School Teacher (Science)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Mizoram Public Service Commission’s official online portal at https://mpsconline.mizoram.gov.in.",
+      "If not already registered, complete the one-time registration (OTR) on the portal well in advance before the last date.",
+      "Log in and fill in the online application form with accurate details.",
+      "Upload all mandatory documents as specified in the advertisement (educational qualifications, computer proficiency certificate, age proof, Mizo language proficiency, and category certificates if applicable).",
+      "Pay the application fee online (Rs. 400 for General category; Rs. 200 for SC/ST/OBC; PwBD candidates are exempted). If paying via UPI, use only the mobile number used for one-time registration.",
+      "Verify that the application is actually submitted after payment is made.",
+      "Government servants must apply through proper channel and submit ‘Certificate by Head of Department / Cadre Authority’ in the prescribed format.",
+      "Applicants eligible for more than one category (General/Mathematics/Science) must apply separately for each category.",
+      "Submit the application before 04.02.2027 up to 4:00 PM."
+    ]
   },
   {
     "id": "mizoram-fcs&amp;ca-president",
@@ -48,7 +106,7 @@
     "applyOnlineLink": "https://fcsca.mizoram.gov.in/uploads/attachments/2026/12/aa472f2c0253242dfdd54013d96bb114/posts-932-public-notice-for-president-state-commission-mizoram.pdf",
     "state": "Mizoram",
     "stateCode": "mizoram",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "mizoram-directorate of prisons &amp; correctional services, mizoram-despatch-rider",
@@ -65,7 +123,7 @@
     "applyOnlineLink": "https://prisons.mizoram.gov.in/uploads/attachments/2026/12/612a7627e86a533d12e5d4ca56e3b9f2/advertisement-1-2026-27-despatch-rider.pdf",
     "state": "Mizoram",
     "stateCode": "mizoram",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "mizoram-i&amp;wrd-gauge-reader",
@@ -82,7 +140,7 @@
     "applyOnlineLink": "https://irrigation.mizoram.gov.in/uploads/attachments/2026/12/28a4c23300dd18e8003a0bfa8a00e475/gr-advertisment.pdf",
     "state": "Mizoram",
     "stateCode": "mizoram",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "mizoram-vigilance department mizoram-director",
@@ -99,7 +157,7 @@
     "applyOnlineLink": "https://vigilance.mizoram.gov.in/uploads/qms/790bc5dec6177e17d76b318444033327/advertisement-for-the-post-of-director-acb.pdf",
     "state": "Mizoram",
     "stateCode": "mizoram",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "mizoram-gad-driver-provisional-employee-",
@@ -116,6 +174,6 @@
     "applyOnlineLink": "https://sad.mizoram.gov.in/uploads/attachments/2026/11/1505e50c30fa091df07858a0e61d0625/driver-pe-advertisement-and-syllabus.pdf",
     "state": "Mizoram",
     "stateCode": "mizoram",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   }
 ]

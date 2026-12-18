@@ -1,5 +1,22 @@
 [
   {
+    "id": "punjab-punjabi university-junior-fellow",
+    "title": "Punjabi University Recruitment 2026 – Junior Fellow Posts",
+    "shortInfo": "Punjabi University has announced notification for Junior Fellow posts. Required qualification: M.A, M.Phil / Ph.D. Last date to apply: 27-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "27-12-26",
+    "officialWebsite": "https://www.punjabiuniversity.ac.in/Pages/SF/TQR/PCE51606C.pdf",
+    "notificationLink": "https://www.punjabiuniversity.ac.in/Pages/SF/TQR/PCE51606C.pdf",
+    "applyOnlineLink": "https://www.punjabiuniversity.ac.in/Pages/SF/TQR/PCE51606C.pdf",
+    "state": "Punjab",
+    "stateCode": "punjab",
+    "scrapedAt": "2026-12-18"
+  },
+  {
     "id": "punjab-dlsa barnala-para-legal-volunteers-adhikar-mitras-",
     "title": "DLSA Barnala Recruitment 2026 – Para-Legal Volunteers (Adhikar Mitras) Posts",
     "shortInfo": "DLSA Barnala has announced notification for Para-Legal Volunteers (Adhikar Mitras) posts. Required qualification: MSW, 10th Pass. Last date to apply: 21-12-26.",
@@ -14,24 +31,235 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec037371364b3d72ac9a3ed8638e6f0b/uploads/2026/12/2026121679.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
-    "id": "punjab-esic-assistant-professor-professor-amp-more",
-    "title": "ESIC Recruitment 2026 – Assistant Professor, Professor &amp; More Posts",
-    "shortInfo": "ESIC has announced notification for Assistant Professor, Professor &amp; More posts. Required qualification: Diploma, MBBS, M.Phil / Ph.D, MS / MD, DNB, DM, M.Sc. Last date to apply: 20-12-26.",
+    "id": "punjab-esic ludhiana-assistant-professor-professor-amp-more",
+    "title": "ESIC Ludhiana Recruitment 2026 – Assistant Professor, Professor &amp; More Posts",
+    "shortInfo": "ESIC Ludhiana has announced notification for Assistant Professor, Professor &amp; More posts. Required qualification: Diploma, MBBS, M.Phil / Ph.D, MS / MD, DNB, DM, M.Sc. Last date to apply: 20-12-26.",
     "category": "Latest Jobs",
     "categoryIcon": "📚",
     "categoryMarathi": "Latest Jobs",
     "district": "State Level",
     "vacancies": "85",
     "lastDate": "20-12-26",
-    "officialWebsite": "https://esic.gov.in/attachments/recruitmentfile/ROLLING_ADVERTISEMENT_FOR_RECRUITMENT_OF_TEACHING_FACULTY_TUTORS_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1797407813.pdf",
+    "officialWebsite": "https://esic.gov.in",
     "notificationLink": "https://esic.gov.in/attachments/recruitmentfile/ROLLING_ADVERTISEMENT_FOR_RECRUITMENT_OF_TEACHING_FACULTY_TUTORS_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1797407813.pdf",
-    "applyOnlineLink": "https://esic.gov.in/attachments/recruitmentfile/ROLLING_ADVERTISEMENT_FOR_RECRUITMENT_OF_TEACHING_FACULTY_TUTORS_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1797407813.pdf",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/esic-ludhiana-2026/",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18",
+    "fees": [
+      {
+        "category": "SC/ST/ESIC (Regular Employee)/Female Candidate/Defence Ex-servicemen & PH Candidate",
+        "fee": "Nil"
+      },
+      {
+        "category": "All other categories",
+        "fee": "Rs. 500/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Last Date to Submit Online Application",
+        "date": "20/12/2026"
+      },
+      {
+        "event": "Eligibility List Publication",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Date of Interview",
+        "date": "23/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Professor - Anaesthesia",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Professor - General Medicine",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Professor - General Surgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Professor - Radiology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Dermatology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Community Medicine",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Ophthalmology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Pharmacology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Radiology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Endocrinology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Gastroenterology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Dermatology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Radiology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident - Anaesthesia",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident - General Medicine",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident - General Surgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident - ICU",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident - OBS & GYNAE",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident - Pediatrics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident - Pulmonary Medicine",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident - Burns & Plastic Surgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident - Cardiology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident - Medical Oncology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident - Nephrology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident - Endocrinology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Eligible candidates must submit their application in the prescribed format along with copies of certificates/documents supporting eligibility conditions, publications etc. and Demand Draft (if applicable).",
+      "Submit an advanced copy of application to the email id: dean-ludhiana.pb@esic.gov.in.",
+      "All documents, application form and demand draft (if applicable) must be compiled into a single PDF file in the order specified in PART G – DOCUMENTS ENCLOSED (checklist).",
+      "Candidates must mention their Name, Post applied and department in the subject of email.",
+      "Submit application before 20th December 2026 (Sunday).",
+      "Bring original certificates for verification at the time of interview on 23rd December 2026.",
+      "Reporting Time: 09:00 AM to 10:00 AM at 2nd Floor, Dean’s Office, ESIC Medical College &amp; Hospital, Ludhiana – 141001, Punjab.",
+      "Application should be submitted for each post separately in the prescribed Performa only [Annexure-1]."
+    ]
   },
   {
     "id": "punjab-pau-junior-lab-field-helper",
@@ -48,7 +276,7 @@
     "applyOnlineLink": "https://pau.edu/index.php?_act=manageVacancy&#038;DO=viewVacancyDetail&#038;intID=7706",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-jalandhar district court-lift-operator",
@@ -65,7 +293,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec03d54ce9de9df77c579775a7b6b1a4/uploads/2026/12/2026121645.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-pau-junior-research-fellow",
@@ -82,7 +310,7 @@
     "applyOnlineLink": "https://pau.edu/index.php?_act=manageVacancy&#038;DO=viewVacancyDetail&#038;intID=7705",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-cup-field-assistant",
@@ -99,7 +327,7 @@
     "applyOnlineLink": "https://www.cup.edu.in/sites/default/files/Detailed_Advertisement_PRO_367_2026.docx",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-niper mohali-research-associate",
@@ -116,7 +344,7 @@
     "applyOnlineLink": "https://www.niper.gov.in/sites/default/files/inline-files/upload_835efb667c67.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-iiser mohali-project-research-scientist-i-non-medical-",
@@ -133,7 +361,7 @@
     "applyOnlineLink": "https://web.iisermohali.ac.in/noticeportal/iiserm-project-openings/application-for-the-position-of-project-research-scientist-i-non-medical-for-an-icmr-funded-project",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-pspcl-retired-lineman-and-ssas-walk-in-",
@@ -150,7 +378,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/pspcl-retired-lineman-and-ssas-recruitment-2026/",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17",
+    "scrapedAt": "2026-12-18",
     "fees": [
       {
         "category": "Fee",
@@ -206,7 +434,7 @@
     "applyOnlineLink": "https://pau.edu/index.php?_act=manageVacancy&#038;DO=viewVacancyDetail&#038;intID=7704",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-inst-various-posts",
@@ -223,7 +451,7 @@
     "applyOnlineLink": "https://inst.ac.in/userpics/1723_1796709619.docx",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-icar-iimr-young-professional-i",
@@ -240,7 +468,7 @@
     "applyOnlineLink": "https://iimr.res.in/storage/events/1797248835_127608.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-iit ropar-junior-research-fellow",
@@ -257,7 +485,7 @@
     "applyOnlineLink": "https://www.iitrpr.ac.in/api/v2/files/download/245",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-hbch &amp; rc punjab-medical-officer",
@@ -274,7 +502,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2785",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-ggsmch-project-technical-support-ii-project-technical-sup",
@@ -291,7 +519,7 @@
     "applyOnlineLink": "https://bfuhs.ggsmch.org/wp-content/uploads/2026/12/AdvertisementICMR-funded.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-bfuhs-lab-assistant-lab-technician-amp-more",
@@ -308,7 +536,7 @@
     "applyOnlineLink": "https://bfuhs.ggsmch.org/wp-content/uploads/2026/12/AdvRecriutMRUProject1112.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-iim amritsar-associate-professor-professor-amp-more",
@@ -325,7 +553,7 @@
     "applyOnlineLink": "https://iimamritsar.ac.in/storage/files/2322.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-cupb-udc-ldc-amp-more",
@@ -342,7 +570,7 @@
     "applyOnlineLink": "https://www.cup.edu.in/sites/default/files/Advt%20details%2026_27_017%20Dec%2026.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-iit ropar scale foundation-accounts-executive",
@@ -359,7 +587,7 @@
     "applyOnlineLink": "https://www.iitrpr.ac.in/api/v2/files/download/243",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-gmc patiala-house-surgeon",
@@ -376,7 +604,7 @@
     "applyOnlineLink": "https://gmcpatiala.edu.in/wp-content/uploads/2026/12/Regarding-Selection-of-House-Surgeons.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-aims mohali-project-technical-support-ii-project-technical-sup",
@@ -393,7 +621,7 @@
     "applyOnlineLink": "https://aimsmohali.punjab.gov.in/media/documents/Advertisement_.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-cupb-consultancy-project-fellow",
@@ -410,7 +638,7 @@
     "applyOnlineLink": "https://www.cup.edu.in/sites/default/files/Pro_364%20details%20document%202.docx",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-iit ropar-project-research-scientist-i",
@@ -427,7 +655,7 @@
     "applyOnlineLink": "https://www.iitrpr.ac.in/api/v2/files/download/242",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-district &amp; sessions judge sbs nagar-stenographer-gr-iii",
@@ -444,7 +672,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec024ad13f04ef4373992c9d3046200a/uploads/2026/12/2026120584.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-pau-junior-field-lab-helper",
@@ -461,7 +689,7 @@
     "applyOnlineLink": "https://pau.edu/index.php?_act=manageVacancy&#038;DO=viewVacancyDetail&#038;intID=7689",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-hbch sangrur-senior-resident",
@@ -478,7 +706,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/Careers#new-3c4b8c4f",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-pserc-deputy-registrar-dy-director-legal-",
@@ -495,7 +723,7 @@
     "applyOnlineLink": "https://pserc.punjab.gov.in/pages/VC-81-2026-12.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-iit ropar-office-attendant-field-assistant-amp-more",
@@ -512,7 +740,7 @@
     "applyOnlineLink": "https://www.iitrpr.ac.in/api/v2/files/download/241",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-gmc amritsar-senior-resident",
@@ -529,7 +757,7 @@
     "applyOnlineLink": "https://tinyurl.com/Senior-Residency",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17",
+    "scrapedAt": "2026-12-18",
     "fees": [],
     "dates": [
       {
@@ -573,7 +801,7 @@
     "applyOnlineLink": "https://inst.ac.in/userpics/1695_1793594519.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-bric nabi-management-assistant-system-analyst",
@@ -590,7 +818,7 @@
     "applyOnlineLink": "https://nabi.res.in/backend/web/img/jobs/jobs-708-Advt1126.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-punjab &amp; sind bank-specialist-officer-so-last-date-extended-",
@@ -607,7 +835,7 @@
     "applyOnlineLink": "https://ibpsreg.ibps.in/psbltoct26/",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17",
+    "scrapedAt": "2026-12-18",
     "fees": [
       {
         "category": "SC / ST / PwBD",
@@ -781,7 +1009,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/pspcl-lineman-apprentice-recruitment-2026/",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17",
+    "scrapedAt": "2026-12-18",
     "fees": [
       {
         "category": "General/BC",
@@ -890,7 +1118,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=z0PKujgKvJD6GdFC06Rqcg==",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-partap college of education-professor-in-education",
@@ -907,7 +1135,7 @@
     "applyOnlineLink": "https://facultyjobs.puchd.ac.in/uploads/advt/A490-advertisement-ADD_(1).pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-nfl-doctor",
@@ -924,7 +1152,7 @@
     "applyOnlineLink": "https://www.nationalfertilizers.com/wp-content/uploads/2026/11/ADVT-02Cont.-2026-Doctor-dated-27.11.2026.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-pbti-assistant-scientific-officer-scientific-assistant-",
@@ -941,7 +1169,7 @@
     "applyOnlineLink": "https://pbtilabs.punjab.gov.in/pdf/Recruitment-----Notice.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-hbchrc-one-year-fellow",
@@ -958,7 +1186,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2674",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-punjab university-clerk",
@@ -975,7 +1203,7 @@
     "applyOnlineLink": "https://jobs.puchd.ac.in/includes/noticeboard/2026/20261125103031-conductoftestforappointmenttothepostsofclerksfromin-servicesclasscemployees.pdf?2026=",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-saint sahara college of education-assistant-professor",
@@ -992,7 +1220,7 @@
     "applyOnlineLink": "https://facultyjobs.puchd.ac.in/uploads/advt/A489-advertisement-add_of_Prospective_in_Education_nov_2026_(1).pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-mlbggc-principal-female-only-",
@@ -1009,7 +1237,7 @@
     "applyOnlineLink": "https://facultyjobs.puchd.ac.in/uploads/advt/A488-advertisement-Principal_Advt__(1).pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-aiims bathinda-counsellor",
@@ -1026,7 +1254,7 @@
     "applyOnlineLink": "https://aiimsbathinda.edu.in/images/Reqruitment/20261120052723.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-pserc-director-finance-staff-consultant-finance",
@@ -1043,7 +1271,7 @@
     "applyOnlineLink": "https://pserc.punjab.gov.in/pages/dirfin-scfin.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "punjab-gndu-junior-technician",
@@ -1060,6 +1288,6 @@
     "applyOnlineLink": "https://digital.gndu.ac.in/pdf/news/Advt._No._12_(2026)_20260820151330443.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-17"
+    "scrapedAt": "2026-12-18"
   }
 ]

@@ -406,6 +406,35 @@ export const ImageResizer: React.FC<ImageResizerProps> = ({ onBackToHome }) => {
             </ul>
           </div>
         </div>
+
+        <div className="tool-guide-card" style={{ marginTop: '1.25rem' }}>
+          <h3>Worked Example: Resizing a 2 MB Mobile Photo for SSC CGL</h3>
+          <p>
+            A standard smartphone photo is often 3000×4000 pixels and 2–4 MB, which will be rejected by SSC, UPSC, and IBPS portals. Select the <strong>SSC Photo (20KB - 50KB)</strong> preset above, upload your image, and the tool automatically resizes it to <strong>200×230 px</strong> and compresses it into the 20–50 KB range in your browser—without uploading your photo to any external server.
+          </p>
+        </div>
+
+        <div className="tool-guide-card" style={{ marginTop: '1.25rem' }}>
+          <h3>Frequently Asked Questions (Photo &amp; Signature Upload)</h3>
+          <div style={{ display: 'grid', gap: '0.75rem', marginTop: '0.5rem' }}>
+            <div>
+              <strong>1. Is my photo uploaded to a server when I use this resizer?</strong>
+              <p>No. All resizing and compression happens 100% locally in your browser using HTML5 Canvas, so your personal documents never leave your device.</p>
+            </div>
+            <div>
+              <strong>2. Why does my form get rejected even when the KB size is correct?</strong>
+              <p>Common reasons include wearing spectacles/goggles, a dark or patterned background, blurred signatures, or signing in ALL CAPITAL LETTERS (which IBPS/SBI strictly reject).</p>
+            </div>
+            <div>
+              <strong>3. What file format should I download?</strong>
+              <p>Most Indian government portals (SSC, UPSC, IBPS, RRB) require <strong>JPG / JPEG</strong> format for photographs and signatures.</p>
+            </div>
+            <div>
+              <strong>4. Can I also check my exam age eligibility before applying?</strong>
+              <p>Yes—use our <a href="/tools/age-calculator">Sarkari Age Calculator</a> and check <a href="/latest-jobs">Latest Govt Jobs</a> or <a href="/admit-card">Admit Card updates</a>.</p>
+            </div>
+          </div>
+        </div>
       </section>
     </div>
   );

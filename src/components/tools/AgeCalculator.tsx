@@ -265,6 +265,50 @@ export const AgeCalculator: React.FC<AgeCalculatorProps> = ({ onBackToHome }) =>
             </ul>
           </div>
         </div>
+
+        <div className="tool-guide-cards" style={{ marginTop: '1.25rem' }}>
+          <div className="tool-guide-card">
+            <h3>Worked Example: SSC CGL &amp; UPSC Age Check</h3>
+            <p>
+              Suppose your Date of Birth is <strong>15 March 1998</strong> and the notification specifies the cut-off date as <strong>1 August 2026</strong>. Your exact age on the cut-off date is <strong>28 years, 4 months, and 17 days</strong>.
+            </p>
+            <ul>
+              <li><strong>General / EWS:</strong> Eligible for SSC CGL (20–30 yrs) and UPSC CSE (21–32 yrs), but over-age for SSC CHSL (18–27 yrs).</li>
+              <li><strong>OBC-NCL (+3 yrs):</strong> Effective upper limit for SSC CHSL becomes 30 years, making you eligible.</li>
+            </ul>
+          </div>
+          <div className="tool-guide-card">
+            <h3>Common Cut-Off Dates by Exam</h3>
+            <ul>
+              <li><strong>SSC (CGL, CHSL, MTS, GD):</strong> Usually 1st January or 1st August of the recruitment year.</li>
+              <li><strong>UPSC Civil Services / CDS:</strong> 1st August of the exam year (1st January / 1st July for NDA).</li>
+              <li><strong>IBPS / SBI PO &amp; Clerk:</strong> 1st April or 1st August depending on the notification cycle.</li>
+              <li><strong>RRB NTPC &amp; Group D:</strong> 1st July of the notification year.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="tool-guide-card" style={{ marginTop: '1.25rem' }}>
+          <h3>Frequently Asked Questions (Age Eligibility)</h3>
+          <div style={{ display: 'grid', gap: '0.75rem', marginTop: '0.5rem' }}>
+            <div>
+              <strong>1. What if I am 27 years and 1 day old on the cut-off date for a 18–27 year post?</strong>
+              <p>You will be considered over-age for the General/UR category unless you qualify for category-based age relaxation (OBC/SC/ST/PwD/Ex-Servicemen).</p>
+            </div>
+            <div>
+              <strong>2. Can EWS candidates claim age relaxation?</strong>
+              <p>No. Economically Weaker Section (EWS) reservation provides a 10% quota in vacancies, but the upper age limit remains the same as General/UR candidates.</p>
+            </div>
+            <div>
+              <strong>3. Which document is accepted as proof of Date of Birth?</strong>
+              <p>Only your Class 10 (Matriculation) certificate or Birth Certificate issued by a recognized board/municipality is accepted during document verification.</p>
+            </div>
+            <div>
+              <strong>4. What is the next step after confirming my age eligibility?</strong>
+              <p>Once eligible, prepare your <a href="/tools/image-resizer">passport photo and signature</a> as per exam norms and browse <a href="/latest-jobs">Latest Govt Jobs</a> or <a href="/blog">Exam Preparation Guides</a>.</p>
+            </div>
+          </div>
+        </div>
       </section>
     </div>
   );

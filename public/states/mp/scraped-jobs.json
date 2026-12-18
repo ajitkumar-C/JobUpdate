@@ -1,5 +1,39 @@
 [
   {
+    "id": "mp-iit indore-ipr-chair",
+    "title": "IIT Indore Recruitment 2026 – IPR Chair Posts",
+    "shortInfo": "IIT Indore has announced notification for IPR Chair posts. Required qualification: M.Phil / Ph.D. Last date to apply: 31-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "31-12-26",
+    "officialWebsite": "https://www.iiti.ac.in/uploads/career/2026/Dec/b92f8e5fc743605b87e5acb1ddb92a16.pdf",
+    "notificationLink": "https://www.iiti.ac.in/uploads/career/2026/Dec/b92f8e5fc743605b87e5acb1ddb92a16.pdf",
+    "applyOnlineLink": "https://www.iiti.ac.in/uploads/career/2026/Dec/b92f8e5fc743605b87e5acb1ddb92a16.pdf",
+    "state": "Madhya Pradesh",
+    "stateCode": "mp",
+    "scrapedAt": "2026-12-18"
+  },
+  {
+    "id": "mp-government polytechnic college betul-skilled-assistant-electronics-mechanic-",
+    "title": "Government Polytechnic College Betul Recruitment 2026 – Skilled Assistant (Electronics Mechanic) Posts",
+    "shortInfo": "Government Polytechnic College Betul has announced notification for Skilled Assistant (Electronics Mechanic) posts. Required qualification: Diploma, ITI. Last date to apply: 20-01-27.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "20-01-27",
+    "officialWebsite": "https://cdn.s3waas.gov.in/s31534b76d325a8f591b52d302e7181331/uploads/2026/12/17975797441205.pdf",
+    "notificationLink": "https://cdn.s3waas.gov.in/s31534b76d325a8f591b52d302e7181331/uploads/2026/12/17975797441205.pdf",
+    "applyOnlineLink": "https://cdn.s3waas.gov.in/s31534b76d325a8f591b52d302e7181331/uploads/2026/12/17975797441205.pdf",
+    "state": "Madhya Pradesh",
+    "stateCode": "mp",
+    "scrapedAt": "2026-12-18"
+  },
+  {
     "id": "mp-iiser bhopal-investment-program-manager",
     "title": "IISER Bhopal Recruitment 2026 – Investment Program Manager Posts",
     "shortInfo": "IISER Bhopal has announced notification for Investment Program Manager posts. Required qualification: MBA / PGDM. Last date to apply: 27-12-26.",
@@ -111,116 +145,12 @@
     "district": "State Level",
     "vacancies": "54",
     "lastDate": "26-12-26",
-    "officialWebsite": "https://ircon.org/",
-    "notificationLink": "https://ircon.org/sites/default/files/2026-10/Final_advt_of_apprentice_a01_2026.pdf",
+    "officialWebsite": "https://govtjobguru.in/jobs/ircon-apprentice-recruitment-2026/",
+    "notificationLink": "https://govtjobguru.in/jobs/ircon-apprentice-recruitment-2026/",
     "applyOnlineLink": "https://govtjobguru.in/jobs/ircon-apprentice-recruitment-2026/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-18",
-    "fees": [],
-    "dates": [
-      {
-        "event": "Start Date of Online Application",
-        "date": "16/10/2026"
-      },
-      {
-        "event": "Last Date of Online Application",
-        "date": "05/11/2026"
-      },
-      {
-        "event": "Addendum-II - Extended Hard Copy Submission Deadline",
-        "date": "26/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Civil (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Electrical (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "S&T (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Human Resource (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Finance (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Rajbhasha (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "CSR (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Legal (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Information Technology (Graduate)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Civil (Diploma)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Electrical (Diploma)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Candidates must register on www.mhrdnats.gov.in as &#8216;Student&#8217; and obtain unique registration number",
-      "Apply online on IRCON website (www.ircon.org) from 16.10.2026 to 05.11.2026 (extended due to technical issues)",
-      "Upload required documents: 10th Certificate, Mark sheets, Degree Certificates, Caste/EWS Certificate (if applicable), Identity Proof, Photograph, and Signature",
-      "Preview and submit application form carefully as details cannot be changed after final submission",
-      "Print the submitted online application form and send hard copy with self-attested documents to Manager/HRM, IRCON, C-4, District Centre, Saket, New Delhi-110017",
-      "Hard copy must reach IRCON office on or before 26.12.2026 (as per Addendum-II)",
-      "Only one application per candidate per location is allowed",
-      "Incomplete applications will be summarily rejected"
-    ]
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "mp-aps gwalior-tgt-english-",
@@ -419,78 +349,12 @@
     "district": "State Level",
     "vacancies": "79",
     "lastDate": "01-01-27",
-    "officialWebsite": "https://portal.mpcz.in/web",
-    "notificationLink": "https://portal.mpcz.in/upload_files/Advertisement_for_Graduate_and_Technical_Apprentice_Training.pdf",
+    "officialWebsite": "https://govtjobguru.in/jobs/pdtc-mpmkvvcl-apprentice-recruitment-2026/",
+    "notificationLink": "https://govtjobguru.in/jobs/pdtc-mpmkvvcl-apprentice-recruitment-2026/",
     "applyOnlineLink": "https://govtjobguru.in/jobs/pdtc-mpmkvvcl-apprentice-recruitment-2026/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-18",
-    "fees": [
-      {
-        "category": "Fee",
-        "fee": "Not Mentioned"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Notification Date",
-        "date": "09/12/2026"
-      },
-      {
-        "event": "Last Date to Apply",
-        "date": "01/01/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Graduate Apprentice – Civil",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Graduate Apprentice – Electrical/Electrical & Electronics",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Graduate Apprentice – IT",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Diploma/Technical Apprentice – Civil",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Diploma/Technical Apprentice – Electrical/Electrical & Electronics",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Diploma/Technical Apprentice – IT",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Register/Enroll on the NATS portal at nats.education.gov.in. Registration on NATS is mandatory; otherwise the application will be rejected.",
-      "Download the application form from the company website https://portal.mpcz.in/web or apply online through the NATS portal.",
-      "Submit the duly filled application form along with self-attested copies of the following documents by post or in person to: Power Distribution Training and Excellence Centre, Diksha Parisar, Govindpura, Bhopal (M.P.) 462023, by 5:30 PM on …/01/2027.",
-      "Required documents: Degree/Diploma certificate, Mark sheets (semester/year-wise), Caste certificate (if applicable), Domicile certificate, 10th class/SSC/Matriculation mark sheet, 12th class mark sheet, Photo ID proof (Aadhaar/PAN/Voter card – any one), Copy of NATS enrollment number, Physical disability certificate (if applicable), 2 passport size photos, 2 stamp size photos, Bank passbook copy (linked with Aadhaar)."
-    ]
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "mp-iifm-assistant-manager-assistant-amp-more",
@@ -519,90 +383,12 @@
     "district": "State Level",
     "vacancies": "77",
     "lastDate": "19-12-26",
-    "officialWebsite": "https://esic.gov.in/",
-    "notificationLink": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_interview_for_Recruitment_of_Teaching_Faculty_and_Senior_Residents_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Indore_M_P_1796876552.pdf",
+    "officialWebsite": "https://govtjobguru.in/jobs/esic-indore-faculty-senior-resident-recruitment-2026-2/",
+    "notificationLink": "https://govtjobguru.in/jobs/esic-indore-faculty-senior-resident-recruitment-2026-2/",
     "applyOnlineLink": "https://govtjobguru.in/jobs/esic-indore-faculty-senior-resident-recruitment-2026-2/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-18",
-    "fees": [
-      {
-        "category": "SC/ST/ESIC Regular Employee/Defence Ex-servicemen/Woman Candidates/PWD (Divyangjan)",
-        "fee": "Nil"
-      },
-      {
-        "category": "All Other Categories",
-        "fee": "Rs. 500/-"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Publication of vacancy details",
-        "date": "01/12/2026"
-      },
-      {
-        "event": "Receipt of applications via email (Up to 15th of every month till 4:00PM only)",
-        "date": ""
-      },
-      {
-        "event": "Walk-in Interview (18th of every month)",
-        "date": ""
-      },
-      {
-        "event": "Email submission deadline",
-        "date": "19/12/2026"
-      },
-      {
-        "event": "Original documents submission deadline",
-        "date": "21/12/2026"
-      },
-      {
-        "event": "Interview Date",
-        "date": "22/12/2026"
-      },
-      {
-        "event": "Eligibility cutoff date",
-        "date": "19/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Professor",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Associate Professor",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Assistant Professor",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Senior Resident",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Eligible candidates must send scanned copy of Application Form, Demand Draft (if applicable) and supporting documents via email to dean-indore.mp@esic.gov.in latest by 01:00 PM on 19/12/2026",
-      "All documents must be sent in a single compiled PDF file through one email only",
-      "Original Application Form with self-attested documents and original Demand Draft must reach The Dean, ESIC Medical College &amp; Hospital, Nanda Nagar, Indore (MP) – 452011 on or before 21/12/2026",
-      "Candidate must write on envelope: ‘Recruitment of Teaching Faculty/Senior Residents on contract basis’ with Name of Post and Department",
-      "Walk-in-interview will be conducted on 22/12/2026 at 09:00 AM onwards (Reporting Time: 09:00 AM, no candidate allowed after 9:00 AM)",
-      "Subsequent interviews on 18th of every month or next working day if 18th is a holiday"
-    ]
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "mp-dmi-assistant-director-ndmu-assistant-director-idmu-",
@@ -631,102 +417,12 @@
     "district": "State Level",
     "vacancies": "36",
     "lastDate": "03-01-27",
-    "officialWebsite": "https://www.mprdc.gov.in",
-    "notificationLink": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/293",
+    "officialWebsite": "https://govtjobguru.in/jobs/mprdc-recruitment-2026/",
+    "notificationLink": "https://govtjobguru.in/jobs/mprdc-recruitment-2026/",
     "applyOnlineLink": "https://govtjobguru.in/jobs/mprdc-recruitment-2026/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-18",
-    "fees": [
-      {
-        "category": "All Candidates",
-        "fee": "Rs. 250/-"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Date of release of advertisement in newspaper",
-        "date": "19/11/2026"
-      },
-      {
-        "event": "Activation of MP Online website / Opening for application submission",
-        "date": "04/12/2026"
-      },
-      {
-        "event": "Last date of submission of online application",
-        "date": "03/01/2027"
-      },
-      {
-        "event": "Last date of submission of Acknowledgement No. along with GATE Score Card at MPRDC office",
-        "date": "11/01/2027"
-      },
-      {
-        "event": "Tentative date of publishing list of shortlisted candidates (Contract posts)",
-        "date": "11/01/2027"
-      },
-      {
-        "event": "Tentative date of publishing provisional merit list (Manager posts)",
-        "date": "15/01/2027"
-      },
-      {
-        "event": "Date of interview (Contract posts)",
-        "date": "20/01/2027"
-      },
-      {
-        "event": "Physical verification of documents (Manager posts)",
-        "date": "27/01/2027"
-      },
-      {
-        "event": "Publishing the list of selected candidates (Contract posts)",
-        "date": "21/01/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Assistant General Manager (Tech.) - Contract",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Assistant General Manager (Electrical) - Contract",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Computer Technician (Contract/Deputation)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Manager (Technical) - Regular",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Manager (Electrical) - Regular",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the MP Online website at www.mponline.gov.in (activated from 04/12/2026).",
-      "Read all instructions carefully before filling the online application form.",
-      "Fill in the online application form with accurate information including GATE registration number and score card (for Manager posts).",
-      "Pay the application/processing fee of Rs. 250/- online through MP Online.",
-      "On submission, the system will generate an Acknowledgement Slip with a unique Acknowledgement No.",
-      "For Manager (Tech.)/Manager (Electrical) posts: Take a printout of the Acknowledgement Slip, affix the same photograph as used for GATE-2024/2025/2026, sign it, and submit it along with proof of payment and a copy of GATE registration number and score card to the Chief General Manager (Admin.), MPRDC, 45-A, Arera Hills, Bhopal by 11/01/2027.",
-      "Ensure all required documents are ready for submission/verification as per the checklist provided in the notification."
-    ]
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "mp-mp rera-various-posts",
@@ -865,23 +561,6 @@
     "scrapedAt": "2026-12-18"
   },
   {
-    "id": "mp-ndvsu-laboratory-assistant",
-    "title": "NDVSU Recruitment 2026 – Laboratory Assistant Posts",
-    "shortInfo": "NDVSU has announced notification for Laboratory Assistant posts. Required qualification: B.Sc. Last date to apply: 16-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "16-12-26",
-    "officialWebsite": "https://ndvsu.org/assets/images/recruitment/Laboratory_Assistant_1.pdf",
-    "notificationLink": "https://ndvsu.org/assets/images/recruitment/Laboratory_Assistant_1.pdf",
-    "applyOnlineLink": "https://ndvsu.org/assets/images/recruitment/Laboratory_Assistant_1.pdf",
-    "state": "Madhya Pradesh",
-    "stateCode": "mp",
-    "scrapedAt": "2026-12-18"
-  },
-  {
     "id": "mp-iifm-deputy-manager-manager-amp-more",
     "title": "IIFM Recruitment 2026 – Deputy Manager, Manager &amp; More Posts",
     "shortInfo": "IIFM has announced notification for Deputy Manager, Manager &amp; More posts. Required qualification: PG, M.Phil / Ph.D, Graduate. Last date to apply: 01-01-27.",
@@ -950,23 +629,6 @@
     "scrapedAt": "2026-12-18"
   },
   {
-    "id": "mp-iit indore-field-worker",
-    "title": "IIT Indore Recruitment 2026 – Field Worker Posts",
-    "shortInfo": "IIT Indore has announced notification for Field Worker posts. Required qualification: Diploma, 12th Pass. Last date to apply: 16-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "16-12-26",
-    "officialWebsite": "https://www.iiti.ac.in/uploads/career/2026/Dec/88bb08a0f77dc37da7bc3deb133458fb.pdf",
-    "notificationLink": "https://www.iiti.ac.in/uploads/career/2026/Dec/88bb08a0f77dc37da7bc3deb133458fb.pdf",
-    "applyOnlineLink": "https://www.iiti.ac.in/uploads/career/2026/Dec/88bb08a0f77dc37da7bc3deb133458fb.pdf",
-    "state": "Madhya Pradesh",
-    "stateCode": "mp",
-    "scrapedAt": "2026-12-18"
-  },
-  {
     "id": "mp-drdo drde-junior-research-fellow",
     "title": "DRDO DRDE Recruitment 2026 – Junior Research Fellow Posts",
     "shortInfo": "DRDO DRDE has announced notification for Junior Research Fellow posts. Required qualification: M.Sc. Last date to apply: 06-01-27.",
@@ -993,91 +655,12 @@
     "district": "State Level",
     "vacancies": "215",
     "lastDate": "28-12-26",
-    "officialWebsite": "https://careers.bhel.in",
-    "notificationLink": "https://careers.bhel.in/et_st_2027/ST%20Detailed%20AD%202026.pdf",
-    "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
+    "officialWebsite": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
+    "notificationLink": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-18",
-    "fees": [
-      {
-        "category": "UR/EWS/OBC",
-        "fee": "Rs. 600 (Exam Fee) + Rs. 400 + GST (Processing Fee) = Rs. 1072 Total"
-      },
-      {
-        "category": "SC/ST/PWD/Ex-Servicemen",
-        "fee": "NIL (Exam Fee) + Rs. 400 + GST (Processing Fee) = Rs. 472 Total"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Opening of Online Application",
-        "date": "25/11/2026"
-      },
-      {
-        "event": "Closing of Online Application",
-        "date": "28/12/2026"
-      },
-      {
-        "event": "Date of Examination",
-        "date": "27/01/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Supervisor Trainee (Mechanical)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Supervisor Trainee (Electrical)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Supervisor Trainee (Electronics)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Supervisor Trainee (Civil)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Supervisor Trainee (HR)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Supervisor Trainee (Finance)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official BHEL Careers website at https://careers.bhel.in",
-      "Read the detailed instructions and eligibility criteria carefully before applying.",
-      "Register and fill in the Online Application Form with accurate personal, educational, and category details as per SSC/Matriculation Certificate.",
-      "Indicate preferences for Manufacturing Units or Power Sector Sites as applicable against vacancies in respective disciplines.",
-      "Upload required documents/photographs as specified.",
-      "Pay the applicable non-refundable Application Fee and Processing Fee online via Internet Banking/Debit Card/Credit Card.",
-      "Submit the application successfully and note the transaction/reference number for payment.",
-      "Candidates are advised to retain a valid e-mail ID active for at least one year for all future communications from BHEL.",
-      "No other mode of application will be entertained."
-    ]
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "mp-bhel-engineer-executive-trainee-2027",
@@ -1089,98 +672,12 @@
     "district": "State Level",
     "vacancies": "200",
     "lastDate": "28-12-26",
-    "officialWebsite": "https://careers.bhel.in",
-    "notificationLink": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
-    "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
+    "officialWebsite": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
+    "notificationLink": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-18",
-    "fees": [
-      {
-        "category": "UR/EWS/OBC",
-        "fee": "Rs. 1072 (Examination Fee Rs. 600 + Processing Fee Rs. 400 + GST)"
-      },
-      {
-        "category": "SC/ST/PWD/Ex-Servicemen",
-        "fee": "Rs. 472 (Processing Fee Rs. 400 + GST; Examination Fee NIL)"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Opening of Online Application",
-        "date": "25/11/2026"
-      },
-      {
-        "event": "Closing of Online Application",
-        "date": "28/12/2026"
-      },
-      {
-        "event": "Date of Examination",
-        "date": "27/01/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Engineer Trainee – Mechanical",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Engineer Trainee – Electrical",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Engineer Trainee – Electronics",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Engineer Trainee – Civil",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Executive Trainee – HR",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Executive Trainee – Finance",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Engineer Trainee – IT/CS",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official BHEL careers website: https://careers.bhel.in",
-      "Read the detailed instructions and eligibility criteria carefully before applying.",
-      "Register and fill in the Online Application Form with accurate personal, educational, and category details.",
-      "Indicate preferences for Manufacturing Units or Power Sector Sites as applicable against vacancies in respective disciplines.",
-      "Upload required documents as specified.",
-      "Pay the applicable non-refundable Application Fee and Processing Fee online via Internet Banking/Debit Card/Credit Card.",
-      "Submit the application form online. In case of multiple submissions, only the last submitted application will be considered.",
-      "Retain a copy of the submitted application and payment receipt for future reference.",
-      "Candidates are advised to keep their registered e-mail ID active for at least one year for important communications from BHEL."
-    ]
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "mp-ihm bhopal-principal",
@@ -1246,23 +743,6 @@
     "officialWebsite": "https://iiitbhopal.ac.in/Media/Notice/N26110003/61185.pdf",
     "notificationLink": "https://iiitbhopal.ac.in/Media/Notice/N26110003/61185.pdf",
     "applyOnlineLink": "https://iiitbhopal.ac.in/Media/Notice/N26110003/61185.pdf",
-    "state": "Madhya Pradesh",
-    "stateCode": "mp",
-    "scrapedAt": "2026-12-18"
-  },
-  {
-    "id": "mp-icar ciae-young-professional-senior-research-fellow-and-more",
-    "title": "ICAR CIAE Recruitment 2026 – Young Professional, Senior Research Fellow and More Posts",
-    "shortInfo": "ICAR CIAE has announced notification for Young Professional, Senior Research Fellow and More posts. Required qualification: PG, B.B.A, B.Tech / B.E, B.Lib, B.Com. Last date to apply: 16-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "15",
-    "lastDate": "16-12-26",
-    "officialWebsite": "https://ciae.res.in/assets/announcement/employment/Advertisement%20November%20-December%202026.PDF",
-    "notificationLink": "https://ciae.res.in/assets/announcement/employment/Advertisement%20November%20-December%202026.PDF",
-    "applyOnlineLink": "https://ciae.res.in/assets/announcement/employment/Advertisement%20November%20-December%202026.PDF",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
     "scrapedAt": "2026-12-18"

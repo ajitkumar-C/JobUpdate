@@ -26,70 +26,12 @@
     "district": "State Level",
     "vacancies": "57",
     "lastDate": "04-02-27",
-    "officialWebsite": "https://mpsc.mizoram.gov.in",
-    "notificationLink": "https://mpsc.mizoram.gov.in/uploads/attachments/2026/12/49c910efbe1121ac6a47eae0668de543/advertisement-no-27-of-2026-27-high-school-teacher-under-school-education.pdf",
+    "officialWebsite": "https://govtjobguru.in/jobs/mizoram-psc-high-school-teacher-recruitment-2027/",
+    "notificationLink": "https://govtjobguru.in/jobs/mizoram-psc-high-school-teacher-recruitment-2027/",
     "applyOnlineLink": "https://govtjobguru.in/jobs/mizoram-psc-high-school-teacher-recruitment-2027/",
     "state": "Mizoram",
     "stateCode": "mizoram",
-    "scrapedAt": "2026-12-18",
-    "fees": [
-      {
-        "category": "General Category",
-        "fee": "Rs. 400"
-      },
-      {
-        "category": "SC/ST/OBC",
-        "fee": "Rs. 200"
-      },
-      {
-        "category": "PwBD (Persons with Disabilities)",
-        "fee": "Exempted"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Notification Date",
-        "date": "16/12/2026"
-      },
-      {
-        "event": "Last Date to Apply",
-        "date": "04/02/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "High School Teacher (General)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "High School Teacher (Mathematics)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "High School Teacher (Science)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the Mizoram Public Service Commission’s official online portal at https://mpsconline.mizoram.gov.in.",
-      "If not already registered, complete the one-time registration (OTR) on the portal well in advance before the last date.",
-      "Log in and fill in the online application form with accurate details.",
-      "Upload all mandatory documents as specified in the advertisement (educational qualifications, computer proficiency certificate, age proof, Mizo language proficiency, and category certificates if applicable).",
-      "Pay the application fee online (Rs. 400 for General category; Rs. 200 for SC/ST/OBC; PwBD candidates are exempted). If paying via UPI, use only the mobile number used for one-time registration.",
-      "Verify that the application is actually submitted after payment is made.",
-      "Government servants must apply through proper channel and submit ‘Certificate by Head of Department / Cadre Authority’ in the prescribed format.",
-      "Applicants eligible for more than one category (General/Mathematics/Science) must apply separately for each category.",
-      "Submit the application before 04.02.2027 up to 4:00 PM."
-    ]
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "mizoram-fcs&amp;ca-president",
@@ -155,23 +97,6 @@
     "officialWebsite": "https://vigilance.mizoram.gov.in/uploads/qms/790bc5dec6177e17d76b318444033327/advertisement-for-the-post-of-director-acb.pdf",
     "notificationLink": "https://vigilance.mizoram.gov.in/uploads/qms/790bc5dec6177e17d76b318444033327/advertisement-for-the-post-of-director-acb.pdf",
     "applyOnlineLink": "https://vigilance.mizoram.gov.in/uploads/qms/790bc5dec6177e17d76b318444033327/advertisement-for-the-post-of-director-acb.pdf",
-    "state": "Mizoram",
-    "stateCode": "mizoram",
-    "scrapedAt": "2026-12-18"
-  },
-  {
-    "id": "mizoram-gad-driver-provisional-employee-",
-    "title": "GAD Recruitment 2026 – Driver (Provisional Employee) Posts",
-    "shortInfo": "GAD has announced notification for Driver (Provisional Employee) posts. Required qualification: 8th. Last date to apply: 16-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "10",
-    "lastDate": "16-12-26",
-    "officialWebsite": "https://sad.mizoram.gov.in/uploads/attachments/2026/11/1505e50c30fa091df07858a0e61d0625/driver-pe-advertisement-and-syllabus.pdf",
-    "notificationLink": "https://sad.mizoram.gov.in/uploads/attachments/2026/11/1505e50c30fa091df07858a0e61d0625/driver-pe-advertisement-and-syllabus.pdf",
-    "applyOnlineLink": "https://sad.mizoram.gov.in/uploads/attachments/2026/11/1505e50c30fa091df07858a0e61d0625/driver-pe-advertisement-and-syllabus.pdf",
     "state": "Mizoram",
     "stateCode": "mizoram",
     "scrapedAt": "2026-12-18"

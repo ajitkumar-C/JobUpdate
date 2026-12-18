@@ -43,43 +43,12 @@
     "district": "State Level",
     "vacancies": "103",
     "lastDate": "19-12-26",
-    "officialWebsite": "https://nehu.ac.in",
-    "notificationLink": "https://nehu.ac.in/public/assets/files/advertisements/20261214055356_New-Doc-2026-12-10-163617.pdf",
-    "applyOnlineLink": "https://nehut.samarth.edu.in/",
+    "officialWebsite": "https://govtjobguru.in/jobs/nehu-guest-faculty-2026/",
+    "notificationLink": "https://govtjobguru.in/jobs/nehu-guest-faculty-2026/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/nehu-guest-faculty-2026/",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-18",
-    "fees": [
-      {
-        "category": "Fee",
-        "fee": "Not Mentioned"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Notification Date",
-        "date": "10/12/2026"
-      },
-      {
-        "event": "Last Date for Apply",
-        "date": "19/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Guest Faculty",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official website: https://nehu.ac.in",
-      "Download the official notification PDF for complete details.",
-      "Fill in the application form as per the instructions provided in the notification.",
-      "Submit the application along with required documents before the last date."
-    ]
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "megha-brdc-analyst-molecular-biologist-amp-more",
@@ -108,76 +77,12 @@
     "district": "State Level",
     "vacancies": "20",
     "lastDate": "12-01-27",
-    "officialWebsite": "https://mpsc.meghalaya.gov.in",
-    "notificationLink": "https://mpsc.meghalaya.gov.in/advt/Advt12Nov2026.pdf",
-    "applyOnlineLink": "https://rpa.meghalaya.gov.in/rpaonline/login",
+    "officialWebsite": "https://govtjobguru.in/jobs/meghalaya-psc-recruitment-2026-27/",
+    "notificationLink": "https://govtjobguru.in/jobs/meghalaya-psc-recruitment-2026-27/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/meghalaya-psc-recruitment-2026-27/",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-18",
-    "fees": [
-      {
-        "category": "General/OBC",
-        "fee": "Rs. 460 (for posts 01, 02)"
-      },
-      {
-        "category": "SC/ST (Permanent residents of Meghalaya)",
-        "fee": "Rs. 350 (for posts 03, 04)"
-      },
-      {
-        "category": "Persons with Benchmark Disabilities (PWDs)",
-        "fee": "Rs. 320 (for post 05)"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Online Application Submission Deadline (Extended Upto)",
-        "date": "12/01/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Assistant Engineer (Mechanical) under P.W.D (R&B), Meghalaya",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Assistant Research Officer in Finance (Economic Affairs) Department",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Junior Athletic Coach under Directorate of Sports & Youth Affairs, Meghalaya",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Junior Archery Coach under Directorate of Sports & Youth Affairs, Meghalaya",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Journalist under Directorate of Information and Public Relations",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Candidates must register on the MPSC website for the first time",
-      "Fill in the required details in the online application form",
-      "Pay the application fee through e-Challan or online payment gateway",
-      "Submit the application before 17:00 hrs on 12th December, 2026",
-      "Candidates who have already registered may log in and apply directly"
-    ]
+    "scrapedAt": "2026-12-18"
   },
   {
     "id": "megha-merb-garo-assistant-professor-lecturer-in-khasi",
@@ -226,23 +131,6 @@
     "officialWebsite": "https://cdn.s3waas.gov.in/s3a67f096809415ca1c9f112d96d27689b/uploads/2026/12/17963692669075.pdf",
     "notificationLink": "https://cdn.s3waas.gov.in/s3a67f096809415ca1c9f112d96d27689b/uploads/2026/12/17963692669075.pdf",
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3a67f096809415ca1c9f112d96d27689b/uploads/2026/12/17963692669075.pdf",
-    "state": "Meghalaya",
-    "stateCode": "megha",
-    "scrapedAt": "2026-12-18"
-  },
-  {
-    "id": "megha-nehu-junior-research-fellow",
-    "title": "NEHU Recruitment 2026 – Junior Research Fellow Posts",
-    "shortInfo": "NEHU has announced notification for Junior Research Fellow posts. Required qualification: M.Sc, M.Phil / Ph.D. Last date to apply: 16-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "16-12-26",
-    "officialWebsite": "https://nehu.ac.in/public/assets/files/advertisements/20261202112452_Advertisement-Project-SRJoshi.pdf",
-    "notificationLink": "https://nehu.ac.in/public/assets/files/advertisements/20261202112452_Advertisement-Project-SRJoshi.pdf",
-    "applyOnlineLink": "https://nehu.ac.in/public/assets/files/advertisements/20261202112452_Advertisement-Project-SRJoshi.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
     "scrapedAt": "2026-12-18"

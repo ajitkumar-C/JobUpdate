@@ -604,12 +604,96 @@
     "district": "State Level",
     "vacancies": "115",
     "lastDate": "31-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/aiims-kalyani-faculty-recruitment-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/aiims-kalyani-faculty-recruitment-2027/",
+    "officialWebsite": "https://aiimskalyani.edu.in",
+    "notificationLink": "https://aiimskalyani.edu.in/aiimsapi/uploads/documents/general/faculty_recruitment_2026_27_20261212_225848_5495703e.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/aiims-kalyani-faculty-recruitment-2027/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-19",
+    "fees": [
+      {
+        "category": "General/OBC Candidates",
+        "fee": "Rs. 3,000/- + 18% GST = Rs. 3,540/-"
+      },
+      {
+        "category": "EWS Candidates",
+        "fee": "Rs. 2,400/- + 18% GST = Rs. 2,832/-"
+      },
+      {
+        "category": "SC/ST Candidates",
+        "fee": "Rs. 2,400/- + 18% GST = Rs. 2,832/-"
+      },
+      {
+        "category": "PwBD Candidates",
+        "fee": "Exempted"
+      },
+      {
+        "category": "Deputation (All Categories)",
+        "fee": "Nil"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Date of Commencement of Online Application Form",
+        "date": "12/12/2026"
+      },
+      {
+        "event": "Last Date for Submission of Online Application Form (1st Cut-off)",
+        "date": "31/01/2027"
+      },
+      {
+        "event": "Tentative Date of Publication of Provisional Eligibility List",
+        "date": "06/02/2027"
+      },
+      {
+        "event": "Tentative Date of Interview (2nd or 3rd week of February 2027_",
+        "date": ""
+      },
+      {
+        "event": "Tentative Date of Publication of Result and Issuance of Offer of Appointment",
+        "date": "25/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website of AIIMS Kalyani at https://aiimskalyani.edu.in and access the online application link activated on the date of advertisement.",
+      "Fill in the online application form with all required details including personal information, educational qualifications, and experience.",
+      "Pay the prescribed application fee online through the SBI Collect link: https://sbcollect.sbi.bank.in/sbicollect/icollecthome.htm — Select ‘Hospitals’ &gt; ‘ALL INDIA INSTITUTE OF MEDICAL SCIENCES(AIIMS), KALYANI’ &gt; ‘Recruitment Fees (Faculty)’ and complete the payment.",
+      "Note the SBI Collect transaction number and mention it in the online application form.",
+      "Upload soft copies of all required certificates and supporting documents (as per Annexure-III) in a single PDF through the Google Form link: https://forms.gle/zZRDTt4JoYfREYU88",
+      "Ensure the duly signed application form and all supporting documents are uploaded in the prescribed order.",
+      "For Deputation candidates: Forward hard copy of application through present employer to Recruitment Cell, AIIMS Kalyani, NH-34 Connector, Basantapur, Saguna, Nadia, West Bengal – 741245, along with Vigilance Clearance Certificate, Integrity Certificate (Annexure-I), and attested copies of ACRs/APARs for the last 5 years.",
+      "Candidates applying for more than one post must fill a separate application form and pay separate fees for each post."
+    ]
   },
   {
     "id": "wb-isi-accounts-audit-apprentice-administrative-services-",
@@ -621,12 +705,78 @@
     "district": "State Level",
     "vacancies": "52",
     "lastDate": "21-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/isi-apprentice-recruitment-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/isi-apprentice-recruitment-2027/",
+    "officialWebsite": "https://www.isical.ac.in",
+    "notificationLink": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261211_180522_168ed5_Detailed_advertisement-for-website.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/isi-apprentice-recruitment-2027/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-19",
+    "fees": [],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "08/12/2026"
+      },
+      {
+        "event": "Last Date for Online Application (Google Form)",
+        "date": "21/01/2027"
+      },
+      {
+        "event": "Last Date for Receipt of Hard Copy Application",
+        "date": "28/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Library Science & Museum/Archive (A-01)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Accounts and Audit (A-02)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Administrative Services (A-03)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Computer Networking/IT (A-04)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Civil Engineering (A-05)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Electrical Engineering (A-06)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Interested and eligible candidates are required to submit their applications through the prescribed Google Form available at (Link: https://forms.gle/DPwrUNHgfgiQT5Db8) on or before 21.01.2027.",
+      "Applicants are also required to send the hard copy of duly completed Google application form along with self-attested copies of the certificates, mark sheets, in support of age, education qualifications, category (if applicable) to (1) ISI Kolkata (2) ISI Delhi (3) ISI Bangalore (4) ISI Tezpur (5) ISI Chennai on or before 28.01.2027.",
+      "The envelope containing the complete application form with attachments must be superscribed as “Application for the engagement of Apprentices” and Post Code.",
+      "Incomplete applications i.e. applications without photographs, without the required attested copies of certificates, testimonials etc., not in the prescribed application form, missing page of application form, unsigned or incomplete in any manner will not be entertained and will be summarily rejected.",
+      "Candidates can apply for one Trade ONLY. Candidates applying for more than one Trade will not be considered for any post and their applications will be summarily rejected."
+    ]
   },
   {
     "id": "wb-aiims kalyani-laboratory-technician-mts-amp-more",
@@ -1114,12 +1264,58 @@
     "district": "State Level",
     "vacancies": "20",
     "lastDate": "22-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/wbpsc-audit-and-accounts-service-notification-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/wbpsc-audit-and-accounts-service-notification-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/wbpsc-audit-and-accounts-service-notification-2026/",
+    "officialWebsite": "https://psc.wb.gov.in",
+    "notificationLink": "https://psc.wb.gov.in/Download?param1=An_20261202124856_DetailedAdvtWBAAS2302.pdf&param2=advertisement",
+    "applyOnlineLink": "https://psc.wb.gov.in/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-19",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "Nil (Exempted)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Commencement of Online Application",
+        "date": "02/12/2026"
+      },
+      {
+        "event": "Closing Date for Online Application",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Edit Window Start",
+        "date": "25/12/2026"
+      },
+      {
+        "event": "Edit Window End",
+        "date": "27/12/2026"
+      },
+      {
+        "event": "Preliminary Examination (Tentative) (February, 202)",
+        "date": ""
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "West Bengal Audit and Accounts Service",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website at https://psc.wb.gov.in",
+      "Fill in the online application form with accurate personal, educational, and other required details.",
+      "Upload required documents including Photo ID proof.",
+      "Submission of more than one application by the same candidate is strictly forbidden.",
+      "After submission, take a printout of the application form for future reference.",
+      "Edit window is available from 25/12/2026 to 27/12/2026 (upto 3:00 P.M.) — this option can be availed only once.",
+      "No request for change will be entertained after the closing date."
+    ]
   },
   {
     "id": "wb-sail dsp-consultant-gdmo-gdmo-dental-specialist-",
@@ -1216,12 +1412,91 @@
     "district": "State Level",
     "vacancies": "52",
     "lastDate": "23-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/dhfws-purulia-jobs-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/dhfws-purulia-jobs-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/dhfws-purulia-jobs-2026/",
+    "officialWebsite": "https://wbhealth.gov.in",
+    "notificationLink": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/12/17963009378009.pdf",
+    "applyOnlineLink": "https://hr.wbhealth.gov.in/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-19",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Application Start Date",
+        "date": "08/12/2026"
+      },
+      {
+        "event": "Last Date of Online Registration",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Last Date of Online Submission",
+        "date": "23/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Staff Nurse (NHM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Medical Officer (XVFC HG - Category 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Medical Officer (XVFC HG - Category 2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "ANM/GNM (Community Health Worker)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Group D / Retired State Govt Employee",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Yoga Instructor (Male)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Yoga Instructor (Female)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website: wbhealth.gov.in",
+      "Go to Quick Links &gt; Career, Education &amp; Recruitment &gt; Online Recruitment",
+      "Fill in the online application form with accurate details",
+      "Submit the application online between 08.12.2026 (10:00 hrs) to 23.12.2026",
+      "No physical documents need to be sent to the office",
+      "Candidates must appear in person during document verification with original copies of all testimonials and self-attested copies of all necessary documents"
+    ]
   },
   {
     "id": "wb-ipgme&amp;r-laboratory-technician",
@@ -1369,12 +1644,80 @@
     "district": "State Level",
     "vacancies": "37",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/wbsedcl-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/wbsedcl-recruitment-2026/",
+    "officialWebsite": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/Home.html",
+    "notificationLink": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Post%20of%20Chief%20Security%20Officer,%20Deputy%20Chief%20Security%20Officer,%20Security%20Officer,%20Assistant%20Security%20Officer,%20Security%20Supervisor%20&%20Special%20Officer%20(S&LP)_02_12.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/wbsedcl-recruitment-2026/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-19",
+    "fees": [],
+    "dates": [
+      {
+        "event": "Application Start Date",
+        "date": "02/12/2026"
+      },
+      {
+        "event": "Application End Date",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Walk-in Interview (Dy. CSO, SO, Special Officer S&LP)",
+        "date": "15/12/2026"
+      },
+      {
+        "event": "Walk-in Interview (ASO, Security Supervisor)",
+        "date": "16/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Chief Security Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Chief Security Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Security Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Security Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Security Supervisor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Special Officer (S&LP)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "For Chief Security Officer: Download prescribed application format from www.wbsedcl.in, fill the form, attach relevant documents, and send by email to rectt@wbsedcl.in between 2 December 2026 and 31 December 2026 (05:00 PM). Eligible candidates will be shortlisted for Personal Interview.",
+      "For Other Posts (Deputy Chief Security Officer, Security Officer, Assistant Security Officer, Security Supervisor, Special Officer S&amp;LP): Download prescribed application form from www.wbsedcl.in under Career tab, fill the form, attach one photograph, and appear for walk-in interview at Seminar Hall-I, 7th Floor, D-Block, Vidyut Bhavan, Block-DJ, Sector-II, Salt Lake, Bidhannagar, Kolkata-700091 at 10:30 A.M on the specified date with all required documents.",
+      "Applicants may apply for more than one post on the basis of eligibility with separate application forms and complete set of self-attested documents for each post."
+    ]
   },
   {
     "id": "wb-rrc er-sports-quota-group-c-amp-group-d-level-",

@@ -723,96 +723,12 @@
     "district": "State Level",
     "vacancies": "200",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://sssc.uk.gov.in/",
-    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf",
-    "applyOnlineLink": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx",
+    "officialWebsite": "https://govtjobguru.in/jobs/uksssc-si-platoon-commander-recruitment-2026/",
+    "notificationLink": "https://govtjobguru.in/jobs/uksssc-si-platoon-commander-recruitment-2026/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/uksssc-si-platoon-commander-recruitment-2026/",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-20",
-    "fees": [
-      {
-        "category": "Unreserved (UR) / Uttarakhand OBC",
-        "fee": "Rs. 300/-"
-      },
-      {
-        "category": "Uttarakhand SC / Uttarakhand ST / EWS",
-        "fee": "Rs. 150/-"
-      },
-      {
-        "category": "Orphan (ORPHAN)",
-        "fee": "Rs. 0/-"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Advertisement Publication Date",
-        "date": "25/11/2026"
-      },
-      {
-        "event": "Online Application Start Date",
-        "date": "01/12/2026"
-      },
-      {
-        "event": "Online Application Last Date",
-        "date": "31/12/2026"
-      },
-      {
-        "event": "Online Application Correction Period (04-01-2027 to 06-01-2027)",
-        "date": ""
-      },
-      {
-        "event": "Tentative Written Exam Date",
-        "date": "18/04/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Sub Inspector Civil Police (Male/Female) - Uttarakhand Police Department",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Sub Inspector Intelligence (Male/Female) - Uttarakhand Police Department",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Platoon Commander (Male) PAC/IRB/SDRF - Uttarakhand Police Department",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Fire Second Officer - Uttarakhand Police Department",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Sub Excise Inspector - Excise Department, Uttarakhand",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official website www.sssc.uk.gov.in.",
-      "Complete Step 1: Registration &amp; Personal Details using your Aadhaar number.",
-      "Complete Step 2: Fill in Educational &amp; Other Details.",
-      "Complete Step 3: Upload Photo (live capture), Signature (150w x 100H px), and Left Thumb Impression (150w x 100H px) in JPG/JPEG format.",
-      "Complete Step 4: Make Payment via Credit/Debit Card, Net Banking, or UPI.",
-      "Complete Step 5: Print the Application Form.",
-      "Upload High School certificate, Aadhaar card (both sides), reservation/category certificates, and hill area certificate as required.",
-      "Ensure the application status shows ‘Completed’ before the last date.",
-      "Keep a printout of the online application form for future reference."
-    ]
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "uttarakhand-bhel-supervisor-trainee",
@@ -824,91 +740,12 @@
     "district": "State Level",
     "vacancies": "215",
     "lastDate": "28-12-26",
-    "officialWebsite": "https://careers.bhel.in",
-    "notificationLink": "https://careers.bhel.in/et_st_2027/ST%20Detailed%20AD%202026.pdf",
-    "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
+    "officialWebsite": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
+    "notificationLink": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-20",
-    "fees": [
-      {
-        "category": "UR/EWS/OBC",
-        "fee": "Rs. 600 (Exam Fee) + Rs. 400 + GST (Processing Fee) = Rs. 1072 Total"
-      },
-      {
-        "category": "SC/ST/PWD/Ex-Servicemen",
-        "fee": "NIL (Exam Fee) + Rs. 400 + GST (Processing Fee) = Rs. 472 Total"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Opening of Online Application",
-        "date": "25/11/2026"
-      },
-      {
-        "event": "Closing of Online Application",
-        "date": "28/12/2026"
-      },
-      {
-        "event": "Date of Examination",
-        "date": "27/01/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Supervisor Trainee (Mechanical)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Supervisor Trainee (Electrical)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Supervisor Trainee (Electronics)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Supervisor Trainee (Civil)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Supervisor Trainee (HR)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Supervisor Trainee (Finance)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official BHEL Careers website at https://careers.bhel.in",
-      "Read the detailed instructions and eligibility criteria carefully before applying.",
-      "Register and fill in the Online Application Form with accurate personal, educational, and category details as per SSC/Matriculation Certificate.",
-      "Indicate preferences for Manufacturing Units or Power Sector Sites as applicable against vacancies in respective disciplines.",
-      "Upload required documents/photographs as specified.",
-      "Pay the applicable non-refundable Application Fee and Processing Fee online via Internet Banking/Debit Card/Credit Card.",
-      "Submit the application successfully and note the transaction/reference number for payment.",
-      "Candidates are advised to retain a valid e-mail ID active for at least one year for all future communications from BHEL.",
-      "No other mode of application will be entertained."
-    ]
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "uttarakhand-bhel-engineer-executive-trainee-2027",
@@ -920,98 +757,12 @@
     "district": "State Level",
     "vacancies": "200",
     "lastDate": "28-12-26",
-    "officialWebsite": "https://careers.bhel.in",
-    "notificationLink": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
-    "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
+    "officialWebsite": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
+    "notificationLink": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-20",
-    "fees": [
-      {
-        "category": "UR/EWS/OBC",
-        "fee": "Rs. 1072 (Examination Fee Rs. 600 + Processing Fee Rs. 400 + GST)"
-      },
-      {
-        "category": "SC/ST/PWD/Ex-Servicemen",
-        "fee": "Rs. 472 (Processing Fee Rs. 400 + GST; Examination Fee NIL)"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Opening of Online Application",
-        "date": "25/11/2026"
-      },
-      {
-        "event": "Closing of Online Application",
-        "date": "28/12/2026"
-      },
-      {
-        "event": "Date of Examination",
-        "date": "27/01/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Engineer Trainee – Mechanical",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Engineer Trainee – Electrical",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Engineer Trainee – Electronics",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Engineer Trainee – Civil",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Executive Trainee – HR",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Executive Trainee – Finance",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Engineer Trainee – IT/CS",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official BHEL careers website: https://careers.bhel.in",
-      "Read the detailed instructions and eligibility criteria carefully before applying.",
-      "Register and fill in the Online Application Form with accurate personal, educational, and category details.",
-      "Indicate preferences for Manufacturing Units or Power Sector Sites as applicable against vacancies in respective disciplines.",
-      "Upload required documents as specified.",
-      "Pay the applicable non-refundable Application Fee and Processing Fee online via Internet Banking/Debit Card/Credit Card.",
-      "Submit the application form online. In case of multiple submissions, only the last submitted application will be considered.",
-      "Retain a copy of the submitted application and payment receipt for future reference.",
-      "Candidates are advised to keep their registered e-mail ID active for at least one year for important communications from BHEL."
-    ]
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "uttarakhand-uksssc-constable-fireman-forest-guard-other",
@@ -1023,140 +774,11 @@
     "district": "State Level",
     "vacancies": "1694",
     "lastDate": "30-12-26",
-    "officialWebsite": "https://sssc.uk.gov.in/",
-    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
-    "applyOnlineLink": "https://ukssscrecruitment.in/",
+    "officialWebsite": "https://govtjobguru.in/jobs/uksssc-constable-recruitment-2026/",
+    "notificationLink": "https://govtjobguru.in/jobs/uksssc-constable-recruitment-2026/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/uksssc-constable-recruitment-2026/",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-20",
-    "fees": [
-      {
-        "category": "Unreserved (UR) / Uttarakhand OBC",
-        "fee": "Rs. 300/-"
-      },
-      {
-        "category": "Uttarakhand SC / Uttarakhand ST / EWS",
-        "fee": "Rs. 150/-"
-      },
-      {
-        "category": "Uttarakhand Divyang (PwD)",
-        "fee": "Rs. 150/-"
-      },
-      {
-        "category": "Orphan (Anath)",
-        "fee": "Rs. 0/-"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Advertisement Publication Date",
-        "date": "17/11/2026"
-      },
-      {
-        "event": "Online Application Start Date (Date Change)",
-        "date": "08/12/2026"
-      },
-      {
-        "event": "Online Application Last Date (Extended Upto)",
-        "date": "30/12/2026"
-      },
-      {
-        "event": "Online Application Form Correction Period (31-12-2026 to 02-01-2027)",
-        "date": ""
-      },
-      {
-        "event": "Tentative Written Competitive Examination Date",
-        "date": "04/04/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Uttarakhand Police Constable - District Police (Male)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Uttarakhand Police Constable - PAC/IRB (Male)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Uttarakhand Police Constable - District Police (Female)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Fireman (Agnishaman) (Male/Female)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Forest Guard (Van Aarakshi)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Special Tiger Guards",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Prisoner Guard (Bandi Rakshak)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Female Prisoner Guard (Mahila Bandi Rakshak)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Secretariat Guard (Sachivalaya Rakshak)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Excise Constable (Aabkari Sipahi)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Transport Constable (Parivahan Aarakshi)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official website www.sssc.uk.gov.in.",
-      "Register using your Aadhaar number (each Aadhaar can be used only once).",
-      "Fill in personal, educational and other required details in the online application form.",
-      "Upload live photo (face detection), signature (150w x 100H px) and left thumb impression (150w x 100H px) in JPG/JPEG format.",
-      "Upload High School certificate, Aadhaar card (both sides), reservation category certificates and hill area certificate as applicable.",
-      "Pay the application fee via Credit Card / Debit Card / Net Banking / UPI.",
-      "Click the ‘Submit’ button before the last date and time.",
-      "Take a printout of the completed application form for future reference."
-    ]
+    "scrapedAt": "2026-12-20"
   }
 ]

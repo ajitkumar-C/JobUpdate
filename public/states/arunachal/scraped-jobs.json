@@ -1,5 +1,67 @@
 [
   {
+    "id": "arunachal-ippb-assistant-manager-scale-i-junior-associate",
+    "title": "IPPB Recruitment 2026 – Assistant Manager (Scale-I), Junior Associate Posts",
+    "shortInfo": "IPPB has announced notification for Assistant Manager (Scale-I), Junior Associate posts. Required qualification: Graduation in any discipline. Last date to apply: 10-01-27.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "285",
+    "lastDate": "10-01-27",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ippbonline.bank.in/en/web/ippb/current-openings",
+    "state": "Arunachal Pradesh",
+    "stateCode": "arunachal",
+    "scrapedAt": "2026-12-20",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
+  },
+  {
     "id": "arunachal-coa pasighat-yp-i-project-coordinator",
     "title": "COA Pasighat Recruitment 2026 – YP-I, Project Coordinator Posts",
     "shortInfo": "COA Pasighat has announced notification for YP-I, Project Coordinator posts. Required qualification: M.Sc, B.Sc, B.Tech / B.E. Last date to apply: 28-12-26.",
@@ -14,7 +76,7 @@
     "applyOnlineLink": "https://cau.ac.in/wp-content/uploads/2026/12/Advertisement-notification-website-Dec.-2026.pdf",
     "state": "Arunachal Pradesh",
     "stateCode": "arunachal",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "arunachal-rari-senior-research-fellow-ayurveda-",
@@ -31,7 +93,7 @@
     "applyOnlineLink": "https://ccras.nic.in/wp-content/uploads/2026/12/17122026-SRF-Advt.pdf",
     "state": "Arunachal Pradesh",
     "stateCode": "arunachal",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "arunachal-nit arunachal pradesh-guest-faculty",
@@ -48,7 +110,7 @@
     "applyOnlineLink": "https://api.nitap.ac.in/nitap/documents/cmmopvzkf000007ohp63p4zvb/1797483638956-536_16122026_172701_001198.pdf",
     "state": "Arunachal Pradesh",
     "stateCode": "arunachal",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "arunachal-rgu-mts-office-assistant-amp-more",
@@ -65,7 +127,7 @@
     "applyOnlineLink": "https://rgu.ac.in/uploads/notices/ADV%20Contrt%2015.12.2026.pdf",
     "state": "Arunachal Pradesh",
     "stateCode": "arunachal",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "arunachal-dhs arunachal pradesh-clinical-psychologist-community-nurse-amp-more",
@@ -82,7 +144,7 @@
     "applyOnlineLink": "https://nhm.arunachal.gov.in/public/upload/document/event/DMHP_Recruitment_Advertisement.pdf",
     "state": "Arunachal Pradesh",
     "stateCode": "arunachal",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "arunachal-cihcs-director",
@@ -99,6 +161,6 @@
     "applyOnlineLink": "https://culture.gov.in/files/vacancies_documents/Advertisement_for_the_Post_of_Director_CIHCS.pdf",
     "state": "Arunachal Pradesh",
     "stateCode": "arunachal",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   }
 ]

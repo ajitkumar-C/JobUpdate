@@ -1,5 +1,67 @@
 [
   {
+    "id": "mp-ippb-assistant-manager-scale-i-junior-associate",
+    "title": "IPPB Recruitment 2026 – Assistant Manager (Scale-I), Junior Associate Posts",
+    "shortInfo": "IPPB has announced notification for Assistant Manager (Scale-I), Junior Associate posts. Required qualification: Graduation in any discipline. Last date to apply: 10-01-27.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "285",
+    "lastDate": "10-01-27",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ippbonline.bank.in/en/web/ippb/current-openings",
+    "state": "Madhya Pradesh",
+    "stateCode": "mp",
+    "scrapedAt": "2026-12-20",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
+  },
+  {
     "id": "mp-iit indore-ipr-chair",
     "title": "IIT Indore Recruitment 2026 – IPR Chair Posts",
     "shortInfo": "IIT Indore has announced notification for IPR Chair posts. Required qualification: M.Phil / Ph.D. Last date to apply: 31-12-26.",
@@ -14,7 +76,7 @@
     "applyOnlineLink": "https://www.iiti.ac.in/uploads/career/2026/Dec/b92f8e5fc743605b87e5acb1ddb92a16.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-government polytechnic college betul-skilled-assistant-electronics-mechanic-",
@@ -31,7 +93,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s31534b76d325a8f591b52d302e7181331/uploads/2026/12/17975797441205.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-iiser bhopal-investment-program-manager",
@@ -48,7 +110,7 @@
     "applyOnlineLink": "https://www.iiserb.ac.in/assets_external/vacancy/r&#038;d/1c052aab69cea33525dce7fc1ff3d09a.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-iiser bhopal-field-investigator",
@@ -65,7 +127,7 @@
     "applyOnlineLink": "https://www.iiserb.ac.in/assets_external/vacancy/r&#038;d/0ef13cc4c141c3f92cb03d6c6dcea137.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-iit indore-research-associate",
@@ -82,7 +144,7 @@
     "applyOnlineLink": "https://www.iiti.ac.in/uploads/career/2026/Dec/aea8330c9216e6c02b0bd1b7874c0a8b.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-iim indore-safety-manager",
@@ -99,7 +161,7 @@
     "applyOnlineLink": "https://iimidr.ac.in/careers/manpower-agency-vacancies/advertisement-for-the-post-of-safety-manager/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-iiitdm jabalpur-junior-research-fellow",
@@ -116,7 +178,7 @@
     "applyOnlineLink": "https://www.iiitdmj.ac.in/jobs/download/JRF/JRF-Advt-MB-MPCST-16122026.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-csir-ampri-project-associate-i-pat-i-research-associate-i",
@@ -133,7 +195,7 @@
     "applyOnlineLink": "https://ampri.res.in/en/wp-content/uploads/2026/12/Advt-PROJ-082026.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-ircon-apprentice-last-date-extended-",
@@ -145,29 +207,116 @@
     "district": "State Level",
     "vacancies": "54",
     "lastDate": "26-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/ircon-apprentice-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/ircon-apprentice-recruitment-2026/",
+    "officialWebsite": "https://ircon.org/",
+    "notificationLink": "https://ircon.org/sites/default/files/2026-10/Final_advt_of_apprentice_a01_2026.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/ircon-apprentice-recruitment-2026/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
-  },
-  {
-    "id": "mp-aps gwalior-tgt-english-",
-    "title": "APS Gwalior Recruitment 2026 – TGT (English) Posts",
-    "shortInfo": "APS Gwalior has announced notification for TGT (English) posts. Required qualification: PG. Last date to apply: 18-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "18-12-26",
-    "officialWebsite": "https://armyschoolgwalior.edu.in/upload/1797241958.pdf",
-    "notificationLink": "https://armyschoolgwalior.edu.in/upload/1797241958.pdf",
-    "applyOnlineLink": "https://armyschoolgwalior.edu.in/upload/1797241958.pdf",
-    "state": "Madhya Pradesh",
-    "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20",
+    "fees": [],
+    "dates": [
+      {
+        "event": "Start Date of Online Application",
+        "date": "16/10/2026"
+      },
+      {
+        "event": "Last Date of Online Application",
+        "date": "05/11/2026"
+      },
+      {
+        "event": "Addendum-II - Extended Hard Copy Submission Deadline",
+        "date": "26/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Civil (Graduate)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Electrical (Graduate)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "S&T (Graduate)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Human Resource (Graduate)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Finance (Graduate)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Rajbhasha (Graduate)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "CSR (Graduate)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Legal (Graduate)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Information Technology (Graduate)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Civil (Diploma)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Electrical (Diploma)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates must register on www.mhrdnats.gov.in as ‘Student’ and obtain unique registration number",
+      "Apply online on IRCON website (www.ircon.org) from 16.10.2026 to 05.11.2026 (extended due to technical issues)",
+      "Upload required documents: 10th Certificate, Mark sheets, Degree Certificates, Caste/EWS Certificate (if applicable), Identity Proof, Photograph, and Signature",
+      "Preview and submit application form carefully as details cannot be changed after final submission",
+      "Print the submitted online application form and send hard copy with self-attested documents to Manager/HRM, IRCON, C-4, District Centre, Saket, New Delhi-110017",
+      "Hard copy must reach IRCON office on or before 26.12.2026 (as per Addendum-II)",
+      "Only one application per candidate per location is allowed",
+      "Incomplete applications will be summarily rejected"
+    ]
   },
   {
     "id": "mp-aiims bhopal-project-technical-support-ii-project-nurse-ii",
@@ -184,7 +333,7 @@
     "applyOnlineLink": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/ICMR_SMRITI_Project_Staff_Recruitment_Ad_15th_dec.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-samrat vikramaditya vishwavidyalaya-visiting-vidwan-visiting-scholar-",
@@ -201,7 +350,7 @@
     "applyOnlineLink": "https://vikramuniv.ac.in/uploads/gallery/media/1797320096-7782672176b20eda00f7b0!Visiting%20Faculty%20Advertisement%20Institute%20of%20Dairy%20Technology%20(2).pdf?1797320342",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-kv vfj jabalpur-tgt-social-science-tgt-english-",
@@ -218,7 +367,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3kv02e077c7ddfefcf86f844278f15ebb/uploads/2026/12/2026121596.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-igntu-field-investigator-research-assistant",
@@ -235,7 +384,7 @@
     "applyOnlineLink": "https://portal.igntu.ac.in/upload/notices/Recruitment_Notice/461cc641-6428-4a5d-872e-260507b51708.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-aiims bhopal-nursing-superintendent-medical-superintendent-amp-",
@@ -252,7 +401,7 @@
     "applyOnlineLink": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/Download/Detailed_Advt._10923.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-gail-general-duty-medical-officer-gdmo-shift-duty-medic",
@@ -269,7 +418,7 @@
     "applyOnlineLink": "https://www.gailonline.com/careers/currentOpnning/FINAL-DETAILED-ADVERTISEMENT-08.12.2026.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-iiitdm jabalpur-project-assistant",
@@ -286,7 +435,7 @@
     "applyOnlineLink": "https://www.iiitdmj.ac.in/jobs/download/JRF/JRF-Advt-RA-SAC.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-aiims bhopal-various-posts",
@@ -303,7 +452,7 @@
     "applyOnlineLink": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/Project_Research_Scientist_II_Advertisement_AI_ML_project.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-apsu-laboratory-technician-assistance-attendants-lectur",
@@ -320,7 +469,7 @@
     "applyOnlineLink": "https://apsurewa.ac.in/download/file/latest_updates/DocScanner_11_Dec_2026_19-03.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-manit bhopal-research-assistant",
@@ -337,7 +486,7 @@
     "applyOnlineLink": "https://www.manit.ac.in/sites/default/files/documents/Advertisement_RA_Muisc_and_Brain_Research.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-pdtc mpmkvvcl-technician-diploma-apprentice-graduate-apprentice",
@@ -354,7 +503,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/pdtc-mpmkvvcl-apprentice-recruitment-2026/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-iifm-assistant-manager-assistant-amp-more",
@@ -371,7 +520,7 @@
     "applyOnlineLink": "https://iifm.ac.in/uploads/files/ADVTDEPU.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-esic medical college &amp; hospital indore-associate-professor-professor-amp-more",
@@ -388,7 +537,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/esic-indore-faculty-senior-resident-recruitment-2026-2/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-dmi-assistant-director-ndmu-assistant-director-idmu-",
@@ -405,7 +554,7 @@
     "applyOnlineLink": "https://dmibhopal.mp.gov.in/uploads/events/b77c2b6dbf973b31c2c045cb321e6e81.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-mprdc-computer-technician-assistant-general-manager-amp-",
@@ -422,7 +571,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/mprdc-recruitment-2026/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-mp rera-various-posts",
@@ -439,7 +588,7 @@
     "applyOnlineLink": "https://portal.mphc.gov.in/PDF/web_pdf/RE/1463-Confdl-2026.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-aiims bhopal-research-assistant",
@@ -456,7 +605,7 @@
     "applyOnlineLink": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/Advertisement_and_Application.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-igntu-project-assistant",
@@ -473,7 +622,7 @@
     "applyOnlineLink": "https://portal.igntu.ac.in/upload/notices/Recruitment_Notice/aeb9e729-c7be-4aaa-8c48-1f63ab38985e.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-dot-junior-engineer-ldc-amp-more",
@@ -490,7 +639,7 @@
     "applyOnlineLink": "https://www.dot.gov.in/static/uploads/2026/12/4fee3f4e46048185d6a14093cb3502b6.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-commercial tax department mp-peon-assistant-grade-3",
@@ -507,7 +656,7 @@
     "applyOnlineLink": "https://www.mptax.mp.gov.in/mpvatweb/download/home/Advertisement%20Gwalior%20Division-1.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-mprdc-management-assistant",
@@ -524,7 +673,7 @@
     "applyOnlineLink": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/285",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-aiims bhopal-psychiatrist-consultant-psychiatrist",
@@ -541,7 +690,7 @@
     "applyOnlineLink": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/Advt_Tele_MANAS_24_Dec.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-iiser bhopal-research-associate",
@@ -558,7 +707,7 @@
     "applyOnlineLink": "https://www.iiserb.ac.in/assets_external/vacancy/r&#038;d/e71e8da09f01e41c2540e05fb9d76c2f.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-iifm-deputy-manager-manager-amp-more",
@@ -575,7 +724,7 @@
     "applyOnlineLink": "https://iifm.ac.in/uploads/files/ADVTDEPUTATION.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-iifm-associate-professor-professor-amp-more",
@@ -592,7 +741,7 @@
     "applyOnlineLink": "https://erp.iifmbhopal.edu.in/iifmapp/apply/219",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-iifm-assistant-professor",
@@ -609,7 +758,7 @@
     "applyOnlineLink": "https://iifm.ac.in/uploads/files/advtap.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-mpbdc-various-posts",
@@ -626,7 +775,7 @@
     "applyOnlineLink": "https://iforms.mponline.gov.in/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-drdo drde-junior-research-fellow",
@@ -643,7 +792,7 @@
     "applyOnlineLink": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtDRDE25112026.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-bhel-supervisor-trainee",
@@ -660,7 +809,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-bhel-engineer-executive-trainee-2027",
@@ -677,7 +826,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-ihm bhopal-principal",
@@ -694,24 +843,7 @@
     "applyOnlineLink": "https://ihmbhopal.ac.in/wp-content/uploads/2026/11/Vacancy-Notification-Principal.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
-  },
-  {
-    "id": "mp-mplun-peon-class-iv-assistant-grade-3",
-    "title": "MPLUN Recruitment 2026 – Peon (Class IV), Assistant Grade-3 Posts",
-    "shortInfo": "MPLUN has announced notification for Peon (Class IV), Assistant Grade-3 posts. Required qualification: 12TH, 8TH. Last date to apply: 18-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "10",
-    "lastDate": "18-12-26",
-    "officialWebsite": "https://mplun.mpmsme.gov.in/uploads/files/Class-3%20and%204.pdf",
-    "notificationLink": "https://mplun.mpmsme.gov.in/uploads/files/Class-3%20and%204.pdf",
-    "applyOnlineLink": "https://mplun.mpmsme.gov.in/uploads/files/Class-3%20and%204.pdf",
-    "state": "Madhya Pradesh",
-    "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-iit indore-junior-research-fellow",
@@ -728,7 +860,7 @@
     "applyOnlineLink": "https://www.iiti.ac.in/uploads/career/2026/Nov/5927b50462cc482de7a1891399d1e1e4.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-iiit bhopal-phd-position",
@@ -745,7 +877,7 @@
     "applyOnlineLink": "https://iiitbhopal.ac.in/Media/Notice/N26110003/61185.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-moef&amp;cc-assistant-udc-and-more",
@@ -762,7 +894,7 @@
     "applyOnlineLink": "https://moef.gov.in/storage/tender/1794311520.pdf",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   },
   {
     "id": "mp-mperc-director",
@@ -779,6 +911,6 @@
     "applyOnlineLink": "https://mperc.in/notices?notice_position=7",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-19"
+    "scrapedAt": "2026-12-20"
   }
 ]

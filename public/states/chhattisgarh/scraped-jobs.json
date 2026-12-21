@@ -1,5 +1,335 @@
 [
   {
+    "id": "chhattisgarh-rrc secr-sports-quota",
+    "title": "RRC SECR Recruitment 2026 – Sports Quota Posts",
+    "shortInfo": "RRC SECR has announced notification for Sports Quota posts. Required qualification: 10th Pass, 12th Pass, ITI, National Apprenticeship Certificate or Graduation. Last date to apply: 18-01-27.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "46",
+    "lastDate": "18-01-27",
+    "officialWebsite": "https://secr.indianrailways.gov.in",
+    "notificationLink": "https://secr.indianrailways.gov.in/secr-view/HQ/RRCBSP/English%20SQ%20Notification%202026-27%20for%20upload.pdf",
+    "applyOnlineLink": "https://secr.indianrailways.gov.in/offerings/custom/recruitment/preview/1011",
+    "state": "Chhattisgarh",
+    "stateCode": "chhattisgarh",
+    "scrapedAt": "2026-12-21",
+    "fees": [
+      {
+        "category": "General/All Candidates (except categories below)",
+        "fee": "Rs. 500/- (Rs. 400/- refundable after appearing in sports trials, deducting bank charges)"
+      },
+      {
+        "category": "SC, ST, Ex-Servicemen, PwBD, Female, Transgender, Minorities, Economically Backward Class (EBC)",
+        "fee": "Rs. 250/- (fully refundable after appearing in sports trials, deducting bank charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening Date and Time for Online Application",
+        "date": "19/12/2026"
+      },
+      {
+        "event": "Closing Date and Time of Online Applications",
+        "date": "18/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Archery - Men - Compound (Level 5/4)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Athletics - Women - 20 KM Race Walk (Level 5/4)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Boxing - Men - 47-50 Kgs (Level 5/4)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Kabaddi - Men - Left Corner (Level 5/4)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Basketball - Men - Post (Level 3/2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Basketball - Men - Forward (Level 3/2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Boxing - Men - 60-65 Kgs (Level 3/2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Boxing - Women - 81+ Kgs (Level 3/2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Cricket - Men - Wicket Keeper Batsman (Level 3/2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Cricket - Men - Batting All Rounder (Level 3/2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Cross Country - Men (Level 3/2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Cross Country - Women (Level 3/2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Hockey - Men - Goal Keeper (Level 3/2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Football - Men - Striker (Level 3/2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Volleyball - Men - Mid Blocker (Level 3/2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Volleyball - Men - Outside Attacker (Level 3/2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Swimming - Men - 200-400 Meter Free Style (Level 3/2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Swimming - Men - 200 Meter Butterfly (Level 3/2)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Athletics - Women - 400 Mtr Hurdle (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Badminton - Women (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Basketball - Men - All Rounder (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Cricket - Men - Right Arm Off Spinner (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Hockey - Men - Centre Half (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Hockey - Men - Forward Left (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Hockey - Men - Forward Center (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Hockey - Men - Forward Right (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Kabaddi - Men - Right Corner (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Kabaddi - Men - Right Cover (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Football - Men - Defender (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Football - Men - Midfielder (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Volleyball - Men - Setter (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Weightlifting - Women - 69 Kgs (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Weightlifting - Women - 77 Kgs (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Weightlifting - Women - 86+ Kgs (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Swimming - Men - 200-400 Metre Individual Medley (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Handball - Men - Goal Keeper (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Handball - Men - All Rounder (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Handball - Men - Right Wing (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Handball - Men - Left Wing (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Handball - Men - Centre Back/Pivot (Level 1)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit RRC’s official website https://secr.indianrailways.gov.in and navigate to Offerings → Recruitments → RRC Bilaspur Sports Quota.",
+      "Fill up the personal details/Bio-data carefully in the online application form.",
+      "Upload scanned colour photograph (3.5 cm x 3.5 cm, not older than three months) and signature (3.5 cm x 2.5 cm).",
+      "Upload scanned copies of required documents: minimum academic qualification certificate, sports achievement certificate (held on or after 01.04.2024), date of birth proof, and caste certificate (if applicable).",
+      "Pay the prescribed application fee online through the payment gateway using Debit Card/Credit Card/Internet Banking.",
+      "On successful payment, save/print the e-receipt generated.",
+      "Note the registration number issued for future correspondence.",
+      "Take a printout of the application for production at the time of Documents Verification/Trials.",
+      "Candidates applying for more than one game/event must submit separate applications with separate fees."
+    ]
+  },
+  {
     "id": "chhattisgarh-ippb-assistant-manager-scale-i-junior-associate",
     "title": "IPPB Recruitment 2026 – Assistant Manager (Scale-I), Junior Associate Posts",
     "shortInfo": "IPPB has announced notification for Assistant Manager (Scale-I), Junior Associate posts. Required qualification: Graduation in any discipline. Last date to apply: 10-01-27.",
@@ -11,10 +341,10 @@
     "lastDate": "10-01-27",
     "officialWebsite": "https://ippbonline.bank.in",
     "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
-    "applyOnlineLink": "https://ippbonline.bank.in/en/web/ippb/current-openings",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "All Candidates",
@@ -76,7 +406,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17976713676932.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-mguvv-guest-teacher",
@@ -93,7 +423,7 @@
     "applyOnlineLink": "https://mguvv.ac.in/info/uploads/portal/news_notification/2026/12/news_226_d_2026_12_19_t_14_23_33_426_1797670413425_632540.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-integrated child development project mainpat-anganwadi-sahayika",
@@ -110,7 +440,7 @@
     "applyOnlineLink": "https://dprcg.gov.in/post/1797520931/%E0%A4%85%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AA%E0%A5%81%E0%A4%B0-%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A4%AA%E0%A4%BE%E0%A4%9F-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%86%E0%A4%82%E0%A4%97%E0%A4%A8%E0%A4%AC%E0%A4%BE%E0%A5%9C%E0%A5%80-%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%BF%E0%A4%95%E0%A4%BE-%E0%A4%95%E0%A5%87-%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%A4-%E0%A4%AA%E0%A4%A6-%E0%A4%AA%E0%A4%B0-%E0%A4%AD%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A5%80-%E0%A4%95%E0%A5%87-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%86%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8-%E0%A4%86%",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-women and child development department bemetara-case-worker-counselor",
@@ -127,7 +457,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s36a10bbd480e4c5573d8f3af73ae0454b/uploads/2026/12/17975076221833.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-darbha project-anganwadi-sahayika",
@@ -144,7 +474,7 @@
     "applyOnlineLink": "https://dprcg.gov.in/post/1797503697/%E0%A4%9C%E0%A4%97%E0%A4%A6%E0%A4%B2%E0%A4%AA%E0%A5%81%E0%A4%B0-%E0%A4%86%E0%A4%82%E0%A4%97%E0%A4%A8%E0%A4%AC%E0%A4%BE%E0%A5%9C%E0%A5%80-%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%BF%E0%A4%95%E0%A4%BE-%E0%A4%95%E0%A5%87-%E0%A4%AA%E0%A4%A6-%E0%A4%AA%E0%A4%B0-%E0%A4%AD%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A5%80-%E0%A4%B9%E0%A5%87%E0%A4%A4%E0%A5%81-31-%E0%A4%A6%E0%A4%BF%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%B0-%E0%A4%A4%E0%A4%95-%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-%E0%A4%91%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8-%E0%A4%86%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-insbpcl-accountant-chief-executive-officer-ceo-fpc-",
@@ -161,7 +491,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17975016878525.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-janpad panchayat kuakonda-gram-rozgar-sahayak",
@@ -178,7 +508,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17974934849442.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-cgpsc-subedar-si-platoon-commander",
@@ -195,7 +525,7 @@
     "applyOnlineLink": "https://online.ecgpsconline.in/registration/basic-details",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "Examination Fee",
@@ -347,7 +677,7 @@
     "applyOnlineLink": "https://web.cspdcl.co.in/#/FrmViewRecruitment",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-iti konta-guest-lecturer-copa-",
@@ -364,7 +694,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s358d4d1e7b1e97b258c9ed0b37e02d087/uploads/2026/12/17974226966620.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-gmc ambikapur-assistant-professor-professor-amp-more",
@@ -381,7 +711,7 @@
     "applyOnlineLink": "https://gmcambikapur.co.in/uploads/798Requirement%20Class%201%20&#038;%202.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-ircon-apprentice-last-date-extended-",
@@ -398,7 +728,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/ircon-apprentice-recruitment-2026/",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [],
     "dates": [
       {
@@ -519,7 +849,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s326dd0dbc6e3f4c8043749885523d6a25/uploads/2026/12/17973375015270.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-cgssb-sub-engineer",
@@ -536,7 +866,7 @@
     "applyOnlineLink": "https://vyapamprofile.cgstate.gov.in/online/",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "General (UR)",
@@ -754,7 +1084,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17973294729644.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-janpad panchayat katekalyan-gram-panchayat-rozgar-sahayak",
@@ -771,7 +1101,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17973291715457.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-district project office samagra shiksha mahasamund-music-teacher",
@@ -788,7 +1118,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s300ac8ed3b4327bdd4ebbebcb2ba10a00/uploads/2026/12/17973287821208.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-samagra shiksha mahasamund-speech-therapist-physiotherapist",
@@ -805,7 +1135,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s300ac8ed3b4327bdd4ebbebcb2ba10a00/uploads/2026/12/17973284514092.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-samagra shiksha mahasamund-part-time-yoga-sports-teacher-trainer",
@@ -822,7 +1152,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s300ac8ed3b4327bdd4ebbebcb2ba10a00/uploads/2026/12/17973279111158.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-aiims raipur-data-entry-operator",
@@ -839,7 +1169,7 @@
     "applyOnlineLink": "https://www.aiimsraipur.edu.in/upload/vacancies/6b20d3acb97b4_Advertisement%20%20data%20entry%20operator%20JMRF%20Final.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-iim raipur-psychological-counsellor",
@@ -856,7 +1186,7 @@
     "applyOnlineLink": "https://iimraipur.ac.in/wp-content/uploads/2026/12/Advertisement_Psychological_Counsellor.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-janpad panchayat orchha-gram-rozgar-sahayak",
@@ -868,12 +1198,46 @@
     "district": "State Level",
     "vacancies": "33",
     "lastDate": "04-01-27",
-    "officialWebsite": "https://cdn.s3waas.gov.in/s32afe4567e1bf64d32a5527244d104cea/uploads/2026/12/17973130018313.pdf",
+    "officialWebsite": "https://narayanpur.gov.in/",
     "notificationLink": "https://cdn.s3waas.gov.in/s32afe4567e1bf64d32a5527244d104cea/uploads/2026/12/17973130018313.pdf",
-    "applyOnlineLink": "https://cdn.s3waas.gov.in/s32afe4567e1bf64d32a5527244d104cea/uploads/2026/12/17973130018313.pdf",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/janpad-panchayat-orchha-gram-rozgar-sahayak-recruitment-2026-apply-for-33-posts/",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "14/12/2026"
+      },
+      {
+        "event": "Last Date to Apply",
+        "date": "04/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Gram Rozgar Sahayak (Village Employment Assistant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Obtain the application form from the official notice board of the District/Janpad/Gram Panchayat offices during office hours or download from www.narayanpur.gov.in.",
+      "Fill in the application form completely and accurately in Hindi/English.",
+      "Attach self-attested copies of all required documents including educational certificates, marksheets, caste certificate, residence certificate, date of birth proof, experience certificate (if applicable), disability certificate (if applicable), ex-serviceman certificate (if applicable).",
+      "Attach two envelopes of 9×4 inch size with Rs. 22/- postal stamp each, with the applicant’s current address written on them.",
+      "Submit the completed application form along with all attachments to the Chief Executive Officer, Janpad Panchayat Orchha, District Narayanpur (C.G.) before 05:30 PM on 04 January 2027.",
+      "Applications received after the specified date and time will not be considered.",
+      "Incomplete, unclear, or erroneous application forms will not be considered."
+    ]
   },
   {
     "id": "chhattisgarh-district minor forest produce cooperative union mahasamund-manager",
@@ -890,7 +1254,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s300ac8ed3b4327bdd4ebbebcb2ba10a00/uploads/2026/12/17972527788788.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-icds magarlod-anganwadi-worker",
@@ -907,7 +1271,7 @@
     "applyOnlineLink": "https://dprcg.gov.in/post/1797250523/%E0%A4%A7%E0%A4%AE%E0%A4%A4%E0%A4%B0%E0%A5%80-%E0%A4%86%E0%A4%82%E0%A4%97%E0%A4%A8%E0%A4%AC%E0%A4%BE%E0%A4%A1%E0%A4%BC%E0%A5%80-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%95%E0%A5%87-%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%A4-%E0%A4%AA%E0%A4%A6-%E0%A4%AA%E0%A4%B0-%E0%A4%AD%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A5%80-%E0%A4%95%E0%A5%87-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%86%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8-23-%E0%A4%A6%E0%A4%BF%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%B0-%E0%A4%A4%E0%A4%95",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-janpad panchayat sukma-rojgar-sahayak-employment-assistant-",
@@ -924,24 +1288,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s358d4d1e7b1e97b258c9ed0b37e02d087/uploads/2026/12/17972386248684.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "chhattisgarh-iit bhilai-project-assistant",
-    "title": "IIT Bhilai Recruitment 2026 – Project Assistant Posts",
-    "shortInfo": "IIT Bhilai has announced notification for Project Assistant posts. Required qualification: M.E / M.Tech, B.Tech / B.E. Last date to apply: 19-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://iitbhilai.ac.in/index.php?pid=adv_dec26_11_3",
-    "notificationLink": "https://iitbhilai.ac.in/index.php?pid=adv_dec26_11_3",
-    "applyOnlineLink": "https://iitbhilai.ac.in/index.php?pid=adv_dec26_11_3",
-    "state": "Chhattisgarh",
-    "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-aiims raipur-senior-research-fellow-research-officer",
@@ -958,7 +1305,7 @@
     "applyOnlineLink": "https://www.aiimsraipur.edu.in/upload/vacancies/6b1bdc468c627_2299%20Advertisment%20for%20the%20Post%20of%20%20Research%20Officer.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-women and child development department kabirdham-various-posts",
@@ -975,7 +1322,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s328dd2c7955ce926456240b2ff0100bde/uploads/2026/12/17969761304145.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-nit raipur-project-assistant-project-associate-i",
@@ -992,7 +1339,7 @@
     "applyOnlineLink": "https://nitrr.ac.in/others/announcement_docs/1796972762_9206.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-wcd sukma-coordination-specialist-financial-literacy",
@@ -1009,7 +1356,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s358d4d1e7b1e97b258c9ed0b37e02d087/uploads/2026/12/17969684856705.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-cgssb-forest-guard",
@@ -1026,7 +1373,7 @@
     "applyOnlineLink": "https://vyapamprofile.cgstate.gov.in/online/",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [],
     "dates": [
       {
@@ -1078,7 +1425,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17967392246075.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-women and child development department, jashpur-psycho-social-counsellor-central-administrator-amp",
@@ -1095,7 +1442,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17967389295379.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-collector office sukma-case-worker",
@@ -1112,7 +1459,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s358d4d1e7b1e97b258c9ed0b37e02d087/uploads/2026/12/17967305804285.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-women and child development department, sukma-assistant-cum-data-entry-operator",
@@ -1129,7 +1476,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s358d4d1e7b1e97b258c9ed0b37e02d087/uploads/2026/12/17967304495490.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-cmho surguja-senior-treatment-supervisor",
@@ -1146,7 +1493,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s38c7bbbba95c1025975e548cee86dfadc/uploads/2026/12/17967122709646.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-nit raipur-postdoctoral-fellow",
@@ -1163,7 +1510,7 @@
     "applyOnlineLink": "https://nitrr.ac.in/others/announcement_docs/1796708871_7296.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-cserc-various-posts",
@@ -1180,24 +1527,7 @@
     "applyOnlineLink": "https://web.cspdcl.co.in/#/FrmViewRecruitment",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "chhattisgarh-collector office sukma-data-entry-operator",
-    "title": "Collector Office Sukma Recruitment 2026 – Data Entry Operator Posts",
-    "shortInfo": "Collector Office Sukma has announced notification for Data Entry Operator posts. Required qualification: Graduate. Last date to apply: 20-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://cdn.s3waas.gov.in/s358d4d1e7b1e97b258c9ed0b37e02d087/uploads/2026/12/17962954006219.pdf",
-    "notificationLink": "https://cdn.s3waas.gov.in/s358d4d1e7b1e97b258c9ed0b37e02d087/uploads/2026/12/17962954006219.pdf",
-    "applyOnlineLink": "https://cdn.s3waas.gov.in/s358d4d1e7b1e97b258c9ed0b37e02d087/uploads/2026/12/17962954006219.pdf",
-    "state": "Chhattisgarh",
-    "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-wcd sakti-outreach-worker-legal-cum-probation-officer",
@@ -1214,7 +1544,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3c042f4db68f23406c6cecf84a7ebb0fe/uploads/2026/12/17962030119110.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-women and child development department, sakti-child-helpline-supervisor",
@@ -1231,7 +1561,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3c042f4db68f23406c6cecf84a7ebb0fe/uploads/2026/12/17961469602046.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-iiit-nr-temporary-faculty",
@@ -1248,7 +1578,7 @@
     "applyOnlineLink": "https://www.iiitnr.ac.in/sites/default/files/employment_documents/RECRUITMENT%20ADVERTISEMENT%20NOV%202026.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-women and child development department, sakti-outreach-worker-probation-officer",
@@ -1265,7 +1595,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3c042f4db68f23406c6cecf84a7ebb0fe/uploads/2026/12/17961483763610.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-cspdcl-graduate-apprentice-engg-diploma-apprentice-engg-g",
@@ -1282,7 +1612,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/cspdcl-graduate-diploma-apprentice-recruitment-2026/",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "Fee",
@@ -1329,7 +1659,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s324681928425f5a9133504de568f5f6df/uploads/2026/11/17956918777184.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-aamcho bastar heritage society-irregular-post",
@@ -1346,7 +1676,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s324681928425f5a9133504de568f5f6df/uploads/2026/11/17956918591535.pdf",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "chhattisgarh-nmdc-graduate-apprentice-trade-apprentice-amp-more",
@@ -1363,7 +1693,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/nmdc-apprentice-recruitment-2026/",
     "state": "Chhattisgarh",
     "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "Fee",
@@ -1566,39 +1896,5 @@
       "Bring all required documents: Approved copy of NAPS/NATS registration profile, Bio-data form with passport size photograph, self-attested photocopy of 10th class/birth certificate, qualification certificate, and caste certificate (if applicable).",
       "Fill up the online Google Form (provided at Help Desk) on the date of interview."
     ]
-  },
-  {
-    "id": "chhattisgarh-csvtu-associate-professor-professor",
-    "title": "CSVTU Recruitment 2026 – Associate Professor, Professor Posts",
-    "shortInfo": "CSVTU has announced notification for Associate Professor, Professor posts. Required qualification: M.Phil / Ph.D. Last date to apply: 19-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "3",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://www.csvtu.ac.in/uploads/notifications/cse-prof-asso-prof-advt-r-01_6afc44caecc95.pdf",
-    "notificationLink": "https://www.csvtu.ac.in/uploads/notifications/cse-prof-asso-prof-advt-r-01_6afc44caecc95.pdf",
-    "applyOnlineLink": "https://www.csvtu.ac.in/uploads/notifications/cse-prof-asso-prof-advt-r-01_6afc44caecc95.pdf",
-    "state": "Chhattisgarh",
-    "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "chhattisgarh-csvtu-assistant-professor",
-    "title": "CSVTU Recruitment 2026 – Assistant Professor Posts",
-    "shortInfo": "CSVTU has announced notification for Assistant Professor posts. Required qualification: B.Tech / B.E, M.E / M.Tech, M.Phil / Ph.D. Last date to apply: 19-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "3",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://www.csvtu.ac.in//uploads/notifications/cse-asst-prof-advt-r-02_6afc445fb0eaa.pdf",
-    "notificationLink": "https://www.csvtu.ac.in//uploads/notifications/cse-asst-prof-advt-r-02_6afc445fb0eaa.pdf",
-    "applyOnlineLink": "https://www.csvtu.ac.in//uploads/notifications/cse-asst-prof-advt-r-02_6afc445fb0eaa.pdf",
-    "state": "Chhattisgarh",
-    "stateCode": "chhattisgarh",
-    "scrapedAt": "2026-12-20"
   }
 ]

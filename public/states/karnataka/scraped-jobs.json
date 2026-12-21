@@ -9,12 +9,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "karnataka-chikkaballapur district court-typist-peon-amp-more",
@@ -26,12 +71,91 @@
     "district": "State Level",
     "vacancies": "45",
     "lastDate": "19-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/chikkaballapur-district-court-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/chikkaballapur-district-court-recruitment-2026-27/",
+    "officialWebsite": "https://chikkaballapur.dcourts.gov.in",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec01e4a93f0332b2519177ed55741ea4/uploads/2026/12/2026121914.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/chikkaballapur-district-court-recruitment-2026-27/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21",
+    "fees": [
+      {
+        "category": "General Category",
+        "fee": "Rs. 300"
+      },
+      {
+        "category": "Category-1, Category-2A, 2B, 3A, 3B, Scheduled Caste / Scheduled Tribe",
+        "fee": "Rs. 150"
+      },
+      {
+        "category": "Persons with Disabilities",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "09/12/2026"
+      },
+      {
+        "event": "Online Application Starts",
+        "date": "19/12/2026"
+      },
+      {
+        "event": "Last Date to Apply Online",
+        "date": "19/01/2027"
+      },
+      {
+        "event": "Last Date for Fee Payment",
+        "date": "22/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Stenographer Grade III",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Typist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Typist-Copyist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Process Server",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Peon",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Open the official recruitment link at https://chikkaballapur.dcourts.gov.in/online-recruitment/ and register or submit the application by 11:59 PM on 19 January 2027.",
+      "Submit one application for all categories and state in it the reservations you claim.",
+      "Enter a valid mobile number and email ID – both are mandatory.",
+      "Upload a recent colour photograph (5 cm height x 3.6 cm width, 50 kb, JPG format, white background, not signed on).",
+      "Upload your signature in black ballpoint pen on white paper (2.5 cm height x 7.5 cm width, 26 kb, JPG format).",
+      "Upload a clear scan of the SSLC (or equivalent) marks card issued by the Karnataka Secondary Education Examination Board in PDF format.",
+      "Fill in all required details accurately and pay the prescribed application fee through the court website via State Bank of India’s State Bank Collect (e-Payment, net banking, credit card, debit card, or UPI ID) by 22 January 2027.",
+      "Download the filled application and the fee payment copy, retain them until the recruitment process ends, and produce them at the qualifying test/interview."
+    ]
   },
   {
     "id": "karnataka-jncasr-summer-research-fellow",
@@ -48,7 +172,7 @@
     "applyOnlineLink": "https://www.gmuniversity.ac.in/images/documents/doc_1797661874.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-kea-textile-inspector",
@@ -65,7 +189,7 @@
     "applyOnlineLink": "https://cetonline.karnataka.gov.in/keawebentry456/tehakk2026/TEXTILES_HANDLOOM_DEPARTMENT_NOTIFICATION_KKkannada.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-udupi zilla panchayat-cleaner-clerk-cum-data-entry-operator-amp-more",
@@ -82,7 +206,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/udupi-zilla-panchayat-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-kea-assistant-agriculture-officer-agriculture-officer",
@@ -99,7 +223,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kea-rpc-ao-aao-recruitment-2026kea-recruitment-2026-apply-online-for-1082-agriculture-officer-assistant-posts/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-kea-assistant-agriculture-officer-agriculture-officer",
@@ -116,7 +240,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kea-kk-ao-aao-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-raichur university-guest-lecturer",
@@ -133,7 +257,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/raichur-university-guest-lecturer-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-district urban development cell, dakshina kannada-poura-karmika",
@@ -150,7 +274,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/district-urban-development-cell-dakshina-kannada-recruitment-2026-apply-offline-for-71-poura-karmika-posts/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-nrlm karnataka-block-manager-farm-livelihoods",
@@ -167,7 +291,7 @@
     "applyOnlineLink": "https://jobsksrlps.karnataka.gov.in/RecentJobs/Details/F_5-_hyvXSGSTc9IOhhx9g",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-ppsm-post-doctoral-fellow",
@@ -184,7 +308,7 @@
     "applyOnlineLink": "https://ppsm.res.in/recruitments/fellow.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-debel-junior-research-fellow",
@@ -201,7 +325,7 @@
     "applyOnlineLink": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtDEBEL17122026.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-mandya district court-typist-copyist-peon-amp-more",
@@ -218,7 +342,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/mandya-district-court-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-iit dharwad-research-associate-structural-engineer-",
@@ -235,7 +359,7 @@
     "applyOnlineLink": "https://www.iitdh.ac.in/sites/default/files/2026-12/Draft%20Advertisement%20General_RA%20post_2.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-kptcl-junior-powerman-junior-station-attendant",
@@ -252,7 +376,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kptcl-junior-powerman-recruitment-2027/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-csir-cimap-project-associate-ii-pat-ii-",
@@ -269,7 +393,7 @@
     "applyOnlineLink": "https://cimap.res.in/CimapAdmin/Data/Vacancy/CRCB_PAT_DEC2026.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-nccs-research-associate",
@@ -286,7 +410,7 @@
     "applyOnlineLink": "https://www.dot.gov.in/static/uploads/2026/12/ae87dd69baf32df1b17fa552b233fc69.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-uas dharwad-assistant-professor-of-agril-extension",
@@ -303,7 +427,7 @@
     "applyOnlineLink": "https://drive.google.com/uc?export=download&#038;id=1h-DINAI7fEzWSv_lCxWI84MiMGDlVP2E",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-uas dharwad-young-professional-i-yp-i-senior-research-fellow-s",
@@ -320,7 +444,7 @@
     "applyOnlineLink": "https://drive.google.com/uc?export=download&#038;id=12eC33wZfWcxDkyPmnQbU9_ZTJO0uo4a7",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-cbi-special-public-prosecutor-retainer-counsel-",
@@ -337,7 +461,7 @@
     "applyOnlineLink": "https://cbi.gov.in/download/L2Fzc2V0cy9maWxlcy92YWNhbmN5LzEwNDgwMTQ5NDlBZHZlcnRpc2VtZW50IGZvciBhcHBvaW50bWVudCBvZiBSZXRhaW5lciBDb3Vuc2Vscy5QREY=",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-krcu-research-assistant-research-officer",
@@ -354,7 +478,7 @@
     "applyOnlineLink": "https://rcub.ac.in/uploads/pdf/Recruitment/Peetha/ambedkar_chair_research_officer_assistant_recruitment_2026_2026-12-15.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-mcc bank-senior-manager-junior-assistant-amp-more",
@@ -371,7 +495,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/mcc-bank-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-aps belagavi-school-bus-driver",
@@ -388,24 +512,7 @@
     "applyOnlineLink": "https://apsbelagavi.in/storage/uploads/home/marquees/files/marquees_6b20c1a78a3f95.43172474.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "karnataka-esic mch gulbarga-project-technical-support-project-research-scienti",
-    "title": "ESIC MCH Gulbarga Recruitment 2026 – Project Technical Support, Project Research Scientist &amp; More Posts",
-    "shortInfo": "ESIC MCH Gulbarga has announced notification for Project Technical Support, Project Research Scientist &amp; More posts. Required qualification: MLT, M.Phil / Ph.D. Last date to apply: 19-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "4",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://esic.gov.in/attachments/recruitmentfile/Applications_Invited_for_Project_Research_Scientist_Non_Medical_and_Project_Technical_Support_Positions_at_ESIC_Medical_College_and_Hospital_Gulbarg_1797319448.pdf",
-    "notificationLink": "https://esic.gov.in/attachments/recruitmentfile/Applications_Invited_for_Project_Research_Scientist_Non_Medical_and_Project_Technical_Support_Positions_at_ESIC_Medical_College_and_Hospital_Gulbarg_1797319448.pdf",
-    "applyOnlineLink": "https://esic.gov.in/attachments/recruitmentfile/Applications_Invited_for_Project_Research_Scientist_Non_Medical_and_Project_Technical_Support_Positions_at_ESIC_Medical_College_and_Hospital_Gulbarg_1797319448.pdf",
-    "state": "Karnataka",
-    "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-nmpa-pilot",
@@ -422,7 +529,7 @@
     "applyOnlineLink": "https://newmangaloreport.gov.in/sites/default/files/2026-12/Notification%20of%20Pilot%2014122026%20%281%29.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-jncasr-administrative-assistant",
@@ -439,24 +546,24 @@
     "applyOnlineLink": "https://www.jncasr.ac.in/sites/default/files/Join_Us/Opportunities/2026-12/Admin_Assistant_Advertisement......pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
-    "id": "karnataka-esic kalaburagi-associate-professor-professor-amp-more",
-    "title": "ESIC Kalaburagi Recruitment 2026 – Associate Professor, Professor &amp; More Posts",
-    "shortInfo": "ESIC Kalaburagi has announced notification for Associate Professor, Professor &amp; More posts. Required qualification: PG, MBBS. Last date to apply: 23-12-26.",
+    "id": "karnataka-esic kalaburagi-associate-professor-professor-amp-more-walk-in-",
+    "title": "ESIC Kalaburagi Recruitment 2026 – Associate Professor, Professor &amp; More (Walk-in) Posts",
+    "shortInfo": "ESIC Kalaburagi has announced notification for Associate Professor, Professor &amp; More (Walk-in) posts. Required qualification: PG, MBBS. Last date to apply: 23-12-26.",
     "category": "Others",
     "categoryIcon": "🏢",
     "categoryMarathi": "Others",
     "district": "State Level",
     "vacancies": "28",
     "lastDate": "23-12-26",
-    "officialWebsite": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_THE_POST_OF_PROFESSOR_ASSOCIATE_PROFESSOR_amp_ASSISTANT_PROFESSOR_ON_CONTRACT_BASIS_BROAD_SPECIALTY_DEPARTMENT_1797231996.pdf",
-    "notificationLink": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_THE_POST_OF_PROFESSOR_ASSOCIATE_PROFESSOR_amp_ASSISTANT_PROFESSOR_ON_CONTRACT_BASIS_BROAD_SPECIALTY_DEPARTMENT_1797231996.pdf",
-    "applyOnlineLink": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_THE_POST_OF_PROFESSOR_ASSOCIATE_PROFESSOR_amp_ASSISTANT_PROFESSOR_ON_CONTRACT_BASIS_BROAD_SPECIALTY_DEPARTMENT_1797231996.pdf",
+    "officialWebsite": "https://govtjobguru.in/jobs/esic-kalaburagi-faculty-recruitment-2026/",
+    "notificationLink": "https://govtjobguru.in/jobs/esic-kalaburagi-faculty-recruitment-2026/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/esic-kalaburagi-faculty-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-esic kalaburagi-senior-resident",
@@ -473,24 +580,7 @@
     "applyOnlineLink": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_THE_POST_OF_SENIOR_RESIDENT_1797231996.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "karnataka-district health and family welfare office, chikkaballapur-pharmacy-officer-junior-laboratory-technical-offic",
-    "title": "District Health and Family Welfare Office, Chikkaballapur Recruitment 2026 – Pharmacy Officer, Junior Laboratory Technical Officer &amp; More Posts",
-    "shortInfo": "District Health and Family Welfare Office, Chikkaballapur has announced notification for Pharmacy Officer, Junior Laboratory Technical Officer &amp; More posts. Required qualification: Diploma. Last date to apply: 19-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "28",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://cdn.s3waas.gov.in/s35751ec3e9a4feab575962e78e006250d/uploads/2026/08/17972420564973.pdf",
-    "notificationLink": "https://cdn.s3waas.gov.in/s35751ec3e9a4feab575962e78e006250d/uploads/2026/08/17972420564973.pdf",
-    "applyOnlineLink": "https://cdn.s3waas.gov.in/s35751ec3e9a4feab575962e78e006250d/uploads/2026/08/17972420564973.pdf",
-    "state": "Karnataka",
-    "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-uidai-director-technology-",
@@ -507,7 +597,7 @@
     "applyOnlineLink": "https://career.uidai.gov.in/en/opportunities/director-technology--19961",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-nfsu dharwad-assistant-professor",
@@ -524,7 +614,7 @@
     "applyOnlineLink": "https://beta.nfsu.ac.in/data/pdfs/Contarctual_Recruitment/CFR_Advt_Dec_2026_Final_11.12.2026.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-nrlm-block-manager-farm-livelihoods",
@@ -541,7 +631,7 @@
     "applyOnlineLink": "https://jobsksrlps.karnataka.gov.in/RecentJobs/Details/61Ojb-Kk-mUXyJ-cLQpISg",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-esic dental college kalaburagi-assistant-professor-associate-professor",
@@ -558,7 +648,7 @@
     "applyOnlineLink": "https://esic.gov.in/attachments/recruitmentfile/H_1796985005.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-raichur district court-typist-peon-amp-more",
@@ -575,7 +665,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec0103bfc1d4783966c69cc6aef8247e/uploads/2026/12/2026121078.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-raichur district court-typist-peon-amp-more",
@@ -592,7 +682,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec0103bfc1d4783966c69cc6aef8247e/uploads/2026/12/2026121042.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-kea-sericulture-promoter-sericulture-demonstrator",
@@ -609,7 +699,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kea-sericulture-group-c-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-bel-senior-assistant-engineer",
@@ -626,7 +716,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/bel-sr-assistant-engineer-jobs-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-iit dharwad-jr-project-assistant-project-engineer",
@@ -643,7 +733,7 @@
     "applyOnlineLink": "https://www.iitdh.ac.in/sites/default/files/2026-12/Advertisement%20for%20Project%20staff%20under%20PM%20VIKAS%20Project..pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-csb-istr-project-assistant-junior-research-fellow-amp-more",
@@ -660,7 +750,7 @@
     "applyOnlineLink": "https://csb.gov.in/sites/default/files/2026-12/Advertisement%20of%20JRF.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-sjmu-associate-professor-professor-amp-more",
@@ -672,12 +762,58 @@
     "district": "State Level",
     "vacancies": "85",
     "lastDate": "24-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/gsvm-faculty-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/gsvm-faculty-recruitment-2026/",
+    "officialWebsite": "https://gsvmmedicalcollege.com/",
+    "notificationLink": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/Notice-no-294.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/gsvm-faculty-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notice Date",
+        "date": "08/12/2026"
+      },
+      {
+        "event": "Walk-in Interview",
+        "date": "11/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Appear for the walk-in interview on Friday, 11-12-2026 at Examination Hall-3, Medical College, Kanpur between 10:00 AM and 04:00 PM.",
+      "Bring all original certificates.",
+      "Bring one set of self-attested photocopies of educational/experience certificates, research papers, and Senior Residency or MET/BCBR certificate, along with biodata.",
+      "Bring a declaration that no criminal case is pending in any court.",
+      "EWS candidates must bring an EWS certificate issued/certified by an officer not below Tehsildar."
+    ]
   },
   {
     "id": "karnataka-sjmu-associate-professor-assistant-professor-amp-more",
@@ -694,7 +830,7 @@
     "applyOnlineLink": "https://sjmu.edu.in/careers/uploads/notifications/sjmu-job-notifications-20261208213911-1b941f.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-iisc-executive-level-officer-level",
@@ -711,7 +847,7 @@
     "applyOnlineLink": "https://odaa.iisc.ac.in/jobs-at-odaa/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-rri-various-posts",
@@ -728,7 +864,7 @@
     "applyOnlineLink": "https://www.rri.res.in/sites/default/files/other-openings/Advt_27_2026.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-nccs-junior-engineer-telecom-junior-telecom-officer",
@@ -745,7 +881,7 @@
     "applyOnlineLink": "https://nccs.gov.in/public/latest_updates/Engagement%20of%20JTO%20JE(T)%20%20employees%20on%20contract%20basis%20(02-12-2026)%20(1)_11zon.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-balmer lawrie-assistant-manager-deputy-manager-amp-more",
@@ -762,7 +898,7 @@
     "applyOnlineLink": "https://www.balmerlawrie.com/storage/CareerDocument//Career_1796115511.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-jncasr-postdoctoral-fellow",
@@ -779,7 +915,7 @@
     "applyOnlineLink": "https://www.jncasr.ac.in/sites/default/files/2026-12/RAL-Advt-Post%20doc_0.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-kshrc-court-officer",
@@ -796,7 +932,7 @@
     "applyOnlineLink": "https://kshrc.karnataka.gov.in/uploads/Kannanda_Notification_0001_4_1796195788.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-aiish-purchase-officer-assistant-registrar-stores-amp-mo",
@@ -813,7 +949,7 @@
     "applyOnlineLink": "https://aiishmysore.in/storage/files/advt-23.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-aiish-assistant-administrative-officer-assistant-audit-o",
@@ -830,7 +966,7 @@
     "applyOnlineLink": "https://aiishmysore.in/storage/files/advt24.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-niepid-clerk-typist-assistant-amp-more",
@@ -847,7 +983,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ca43108ded5aabc7793d3f9b928cdd54/uploads/2026/11/20261130448565753.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-cabs drdo-junior-research-fellow",
@@ -864,7 +1000,7 @@
     "applyOnlineLink": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCABS_JRF27112026.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-cmru-post-doctoral-fellow",
@@ -881,7 +1017,7 @@
     "applyOnlineLink": "https://cmr.edu.in/blog/cmr-university-opens-applications-for-post-doctoral-fellowship/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-bhel-sr-medical-officer-specialist-general-duty-medical",
@@ -898,7 +1034,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-gdom-sr-medical-officer-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-kea-kannada-lecturer-lecturer-amp-more",
@@ -915,7 +1051,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kea-lecturer-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-kea-lecturer",
@@ -932,7 +1068,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kea-lecturer-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-ncrl-srf",
@@ -949,24 +1085,7 @@
     "applyOnlineLink": "https://www.iiitb.ac.in/includefiles/userfiles/files/srf_iot_Nov2026_ver2.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "karnataka-iisc-research-associate-i",
-    "title": "IISc Recruitment 2026 – Research Associate-I Posts",
-    "shortInfo": "IISc has announced notification for Research Associate-I posts. Required qualification: M.Phil / Ph.D. Last date to apply: 20-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://www.iisc.ac.in/wp-content/uploads/2026/11/RA-I_Ad_WRLDC.pdf",
-    "notificationLink": "https://www.iisc.ac.in/wp-content/uploads/2026/11/RA-I_Ad_WRLDC.pdf",
-    "applyOnlineLink": "https://www.iisc.ac.in/wp-content/uploads/2026/11/RA-I_Ad_WRLDC.pdf",
-    "state": "Karnataka",
-    "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-karnataka high court-civil-judge",
@@ -983,7 +1102,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/karnataka-high-court-civil-judge-recruitment-2026-2/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-bhel-supervisor-trainee",
@@ -1000,7 +1119,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-bhel-engineer-executive-trainee-2027",
@@ -1017,7 +1136,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-iwst-ldc-mts-amp-more",
@@ -1034,7 +1153,7 @@
     "applyOnlineLink": "https://iwst.icfre.gov.in/docs/recruitment%20notification%20of%20TA,%20LDC,%20and%20MTS%20for%20website.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-ksfes-fire-fighter",
@@ -1051,7 +1170,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/ksfes-fire-fighter-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-ksfes-fire-station-officer",
@@ -1068,24 +1187,7 @@
     "applyOnlineLink": "https://cetonline.karnataka.gov.in/keawebentry456/ksfedrpc2026/FSO_NHKkannada.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "karnataka-rri-senior-project-associate",
-    "title": "RRI Recruitment 2026 – Senior Project Associate Posts",
-    "shortInfo": "RRI has announced notification for Senior Project Associate posts. Required qualification: B.Tech / B.E. Last date to apply: 20-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://www.rri.res.in/sites/default/files/other-openings/Advt_26_2026.pdf",
-    "notificationLink": "https://www.rri.res.in/sites/default/files/other-openings/Advt_26_2026.pdf",
-    "applyOnlineLink": "https://www.rri.res.in/sites/default/files/other-openings/Advt_26_2026.pdf",
-    "state": "Karnataka",
-    "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-karnataka forest department-beat-forester-forest-guard",
@@ -1102,7 +1204,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kfd-beat-forest-guard-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-karnataka forest department-forest-guard",
@@ -1119,7 +1221,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/karnataka-beat-forest-guard-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-kea-assistant-public-prosecutor-cum-assistant-governme",
@@ -1131,12 +1233,66 @@
     "district": "State Level",
     "vacancies": "268",
     "lastDate": "30-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kea-assistant-public-prosecutor-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kea-assistant-public-prosecutor-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/kea-assistant-public-prosecutor-recruitment-2026/",
+    "officialWebsite": "https://cetonline.karnataka.gov.in/kea/",
+    "notificationLink": "https://cetonline.karnataka.gov.in/keawebentry456/lawrpc2026/lawrpckannada.pdf",
+    "applyOnlineLink": "https://cetonline.karnataka.gov.in/kea/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21",
+    "fees": [
+      {
+        "category": "General Merit and other categories (Category-2A / 2B / 3A / 3B)",
+        "fee": "Rs. 750/-"
+      },
+      {
+        "category": "Scheduled Caste / Scheduled Tribe / Category-1 / Ex-servicemen / Third gender candidates",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "Persons with disabilities",
+        "fee": "Rs. 250/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "17/11/2026"
+      },
+      {
+        "event": "Online Application Starts",
+        "date": "18/11/2026"
+      },
+      {
+        "event": "Last Date for Online Application (Extended upto)",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Last Date for Online Fee Payment (Extended upto)",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Preliminary Examination (Paper-1 and Paper-2) (February 2027)",
+        "date": ""
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Public Prosecutor-cum-Assistant Government Pleader (Group-B)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Open the KEA website at https://cetonline.karnataka.gov.in/kea/ between 18 November 2026 and 15 December 2026.",
+      "Fill in the online application for the Assistant Public Prosecutor-cum-Assistant Government Pleader post.",
+      "Enter the correct RD number of your caste/reservation certificate where reservation is claimed.",
+      "Upload a recent passport-size photograph in JPEG format with a white background, between 50KB and 200KB.",
+      "Upload your signature (made with black ink on white paper, scanned in JPEG format between 50KB and 70KB). Applications without a photograph and signature will be rejected.",
+      "Pay the application fee online by 16 December 2026.",
+      "Submit the application. No information can be changed or corrected at any stage after submission."
+    ]
   },
   {
     "id": "karnataka-kea-assistant-public-prosecutor-cum-assistant-governme",
@@ -1148,12 +1304,65 @@
     "district": "State Level",
     "vacancies": "52",
     "lastDate": "30-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kea-app-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kea-app-recruitment-2026/",
+    "officialWebsite": "https://cetonline.karnataka.gov.in/kea/",
+    "notificationLink": "https://cetonline.karnataka.gov.in/keawebentry456/lawkk2026/lawkkkannada.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/kea-app-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21",
+    "fees": [
+      {
+        "category": "General Merit and other categories (Category-2A / 2B / 3A / 3B)",
+        "fee": "Rs. 750/-"
+      },
+      {
+        "category": "Scheduled Caste / Scheduled Tribe / Category-1 / Ex-servicemen / Third gender candidates",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "Persons with disabilities",
+        "fee": "Rs. 250/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "17/11/2026"
+      },
+      {
+        "event": "Online Application Starts",
+        "date": "18/11/2026"
+      },
+      {
+        "event": "Last Date to Apply Online (Extended Upto)",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Last Date for Online Fee Payment (Extended Upto)",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Preliminary Examination",
+        "date": "01/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Public Prosecutor-cum-Assistant Government Pleader (Group-B)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Open the link given on the KEA website https://cetonline.karnataka.gov.in/kea/ between 18.11.2026 and 15.12.2026.",
+      "Read the instructions on eligibility and fill the online application according to them.",
+      "Enter the correct RD number of each reservation certificate (caste, rural, Kalyana-Karnataka and others) obtained by the last date.",
+      "Upload a recent photograph in JPEG format with a white background, of 50 KB to 200 KB, and your signature in JPEG format.",
+      "Pay the fee online by 16.12.2026.",
+      "Check the details before submitting: no information in the submitted application can be changed or corrected at any stage."
+    ]
   },
   {
     "id": "karnataka-rri-assistant-administrative-officer-i",
@@ -1170,7 +1379,7 @@
     "applyOnlineLink": "https://www.rri.res.in/sites/default/files/other-openings/Advt_25_2026.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "karnataka-crs-sr-inspector-technical-",
@@ -1187,6 +1396,6 @@
     "applyOnlineLink": "https://www.civilaviation.gov.in/sites/default/files/2026-11/request-to-upload-for-vacancy-circular-letter.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   }
 ]

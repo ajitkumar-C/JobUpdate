@@ -1,5 +1,51 @@
 [
   {
+    "id": "kerala-kudumbashree-buds-teacher",
+    "title": "Kudumbashree Recruitment 2026 – Buds Teacher Posts",
+    "shortInfo": "Kudumbashree has announced notification for Buds Teacher posts. Required qualification: Degree with B.Ed, 12th + Diploma. Last date to apply: 31-2-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "44",
+    "lastDate": "31-2-26",
+    "officialWebsite": "https://kudumbashree.org",
+    "notificationLink": "https://www.kudumbashree.org/storage//files/djxqe_kudumbashree-buds-vacancy-notification.pdf",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/kudumbashree-buds-teacher-recruitment-2026/",
+    "state": "Kerala",
+    "stateCode": "kerala",
+    "scrapedAt": "2026-12-21",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Last Date to Submit Application",
+        "date": "31/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Buds Teacher",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Obtain the prescribed application form (nishchitha form) from the concerned Kudumbashree District Mission office or official website.",
+      "Fill in the application form along with your biodata.",
+      "Attach copies of certificates proving your qualification and other required documents.",
+      "At the time of applying, choose the block where you want to be appointed. You will be considered only for the rank list of the block you choose.",
+      "Submit the completed application with all enclosures at the respective Kudumbashree District Mission office before 31 December 2026.",
+      "For further details regarding the prescribed form and submission mode (post or by hand), contact the concerned Kudumbashree District Mission office."
+    ]
+  },
+  {
     "id": "kerala-ippb-assistant-manager-scale-i-junior-associate",
     "title": "IPPB Recruitment 2026 – Assistant Manager (Scale-I), Junior Associate Posts",
     "shortInfo": "IPPB has announced notification for Assistant Manager (Scale-I), Junior Associate posts. Required qualification: Graduation in any discipline. Last date to apply: 10-01-27.",
@@ -9,12 +55,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "kerala-kannur university-assistant-engineer-civil-",
@@ -31,7 +122,7 @@
     "applyOnlineLink": "https://www.kannuruniversity.ac.in/media/documents/Notification__Application_-Dep._AECivil.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-calicut university-dtp-operator-cum-layout-designer",
@@ -48,7 +139,7 @@
     "applyOnlineLink": "https://docs.uoc.ac.in/website/vacancies/2026-12-19%2014:23:28_vac2190.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-thodupuzha district court-confidential-assistant-office-attendant-amp-more",
@@ -65,7 +156,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec03c91e3483cf4f90057d02aa492d2b/uploads/2026/12/2026121919.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-cet-adhoc-assistant-professor",
@@ -82,7 +173,7 @@
     "applyOnlineLink": "https://www.cet.ac.in/wp-content/uploads/2026/12/adhoccse19122026.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-icar-cmfri-junior-research-fellow",
@@ -99,7 +190,7 @@
     "applyOnlineLink": "https://cmfri.org.in/uploads/jobs/career_6b2524c11b670.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-ksec-technical-assistant",
@@ -116,7 +207,7 @@
     "applyOnlineLink": "https://prd.kerala.gov.in/storage/notifications/xbgABdW006UgK5MF97NOMMJgYjklncdY67YJDQDm.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-cuk-resident-matron-resident-caretaker",
@@ -133,7 +224,7 @@
     "applyOnlineLink": "https://cukerala.ac.in/Uploads/PDFs/856479405_.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-spices board-consultant-assistant",
@@ -150,7 +241,7 @@
     "applyOnlineLink": "https://www.indianspices.com/sites/default/files/Notification%20consultant%20A%20%20V)18-12-26.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-cvv-physical-education-female-assistant-director-sport",
@@ -167,7 +258,7 @@
     "applyOnlineLink": "https://www.cvv.ac.in/careers/assistant-director-sports-physical-education-female/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-mpeda-director",
@@ -184,7 +275,7 @@
     "applyOnlineLink": "https://mpeda.gov.in/wp-content/uploads/2026/12/RGCA-Vacancy-Circular-Bilingual-1.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-kmb-registering-authority",
@@ -201,7 +292,7 @@
     "applyOnlineLink": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/KERALA-MARITIME-BOARD-notification.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-kerala high court-system-assistant-last-date-extended-",
@@ -218,7 +309,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kerala-high-court-recruitment-2026-apply-online-for-90-system-assistant-posts/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-gec tcr pta-male-contingent-worker-office-assistant-amp-more",
@@ -235,7 +326,7 @@
     "applyOnlineLink": "https://staff.gectcr.ac.in/uploads/webnews/7160_PTAstaff2026.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-iiit kottayam-junior-research-fellow-jrf-senior-research-fellow-",
@@ -252,7 +343,7 @@
     "applyOnlineLink": "https://www.iiitkottayam.ac.in/data/pdf/Advertisement_-SRF-JRF-ISRO.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-c-dit-server-administrator-system-assistant-amp-more",
@@ -269,7 +360,7 @@
     "applyOnlineLink": "https://careers.cdit.org/2026Con/notfn27_2026.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-iiser thiruvananthapuram-junior-research-fellow",
@@ -286,7 +377,7 @@
     "applyOnlineLink": "https://www.iisertvm.ac.in/files/read/opening-proj-jrf-dr-nishana-2026-12-16",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-c-dit-digital-media-expert-content-developer-amp-more",
@@ -303,7 +394,7 @@
     "applyOnlineLink": "https://careers.cdit.org/2026Con/notn26_2026.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-kite-master-trainer",
@@ -320,7 +411,7 @@
     "applyOnlineLink": "https://kite.kerala.gov.in/KITE/itsadmin/uploads/docs/1173.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-mgu-co-ordinator",
@@ -337,7 +428,7 @@
     "applyOnlineLink": "https://www.mgu.ac.in/uploads/2026/12/MGU-PRESS-RELEASE-2026-December-15.pdf?x29510=",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-sh college-student-development-officer",
@@ -354,7 +445,7 @@
     "applyOnlineLink": "https://www.shcollege.ac.in/career/applications-are-invited-for-the-post-of-student-development-officer/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-kudumbashree-office-secretarial-staff",
@@ -366,12 +457,12 @@
     "district": "State Level",
     "vacancies": "40",
     "lastDate": "24-12-26",
-    "officialWebsite": "https://www.kudumbashree.org/storage//files/xdwfn_kudumbashree-oss-deputation-vacancies-notification.pdf",
-    "notificationLink": "https://www.kudumbashree.org/storage//files/xdwfn_kudumbashree-oss-deputation-vacancies-notification.pdf",
-    "applyOnlineLink": "https://www.kudumbashree.org/storage//files/xdwfn_kudumbashree-oss-deputation-vacancies-notification.pdf",
+    "officialWebsite": "https://govtjobguru.in/jobs/kudumbashree-office-secretarial-staff-recruitment-2026/",
+    "notificationLink": "https://govtjobguru.in/jobs/kudumbashree-office-secretarial-staff-recruitment-2026/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/kudumbashree-office-secretarial-staff-recruitment-2026/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-cmd-accounts-assistant",
@@ -388,7 +479,7 @@
     "applyOnlineLink": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/Government-Organisation__Notification.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-nit calicut-project-associate-i",
@@ -405,7 +496,7 @@
     "applyOnlineLink": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__390579e6-6f3a-461a-ae35-eb2caa57877e_.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-ckcl-sector-coordinator",
@@ -422,7 +513,7 @@
     "applyOnlineLink": "https://prd.kerala.gov.in/storage/notifications/HoToIu3x5cUsn22brjAINEC3lwKI56jC1WXMIws9.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-copa-deputy-chief-mech-engineer-mech-",
@@ -439,24 +530,7 @@
     "applyOnlineLink": "https://cochinport.gov.in/uploads/tenders_attachments/career_1220_1797327658_655.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "kerala-nhm kerala-public-health-consultant-team-leader-public-health",
-    "title": "NHM Kerala Recruitment 2026 – Public Health Consultant, Team Leader (Public Health) Posts",
-    "shortInfo": "NHM Kerala has announced notification for Public Health Consultant, Team Leader (Public Health) posts. Required qualification: PG Diploma, BDS, MPH, MS / MD. Last date to apply: 19-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "2",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/Image_5395.pdf",
-    "notificationLink": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/Image_5395.pdf",
-    "applyOnlineLink": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/Image_5395.pdf",
-    "state": "Kerala",
-    "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-custom house cochin-canteen-attendant-clerk",
@@ -473,7 +547,7 @@
     "applyOnlineLink": "https://cgstcustvmzone.gov.in/wp-content/uploads/establishment-docs/Recruitment-of-Canteen-Staff-in-Custom-House-Cochin.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-rcc-administrative-medical-officer",
@@ -490,7 +564,7 @@
     "applyOnlineLink": "https://rcctvm.gov.in/uploads/Downloadtemsuppy/Notification%20of%20AMO-1797322684740441350.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-nhm thiruvananthapuram-medical-officer-specialist-doctor-amp-more",
@@ -507,7 +581,7 @@
     "applyOnlineLink": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/Notification-Dec-2026.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-uoc-assistant-professor",
@@ -524,7 +598,7 @@
     "applyOnlineLink": "https://docs.uoc.ac.in/website/vacancies/2026-12-15%2011:59:20_vac2180.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-kufos-public-aquarium-curator-museum",
@@ -541,7 +615,7 @@
     "applyOnlineLink": "https://kufos.ac.in/wp-content/uploads/2026/12/Notification-with-Application-form-13.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-kmscl-pharmacist-deo-amp-more",
@@ -558,7 +632,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kmscl-recruitment-2026/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-gmctvm-anesthesiologist",
@@ -575,7 +649,7 @@
     "applyOnlineLink": "https://tmc.kerala.gov.in/uploads/forms/5220_20261215_100128.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-kerala university-various-posts",
@@ -592,7 +666,7 @@
     "applyOnlineLink": "https://keralauniversity.ac.in/pdfs/jobNoti/utyhostel1797246778.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-nit calicut-junior-research-fellow-project-associate-ii",
@@ -609,7 +683,7 @@
     "applyOnlineLink": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__23b2c35e-08ee-4a2e-b63b-7a73187be8ca_.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-nitc-junior-technical-assistant-hostel-attendant-multi-",
@@ -626,7 +700,7 @@
     "applyOnlineLink": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__e0288077-ed97-4959-807c-7c28fd94d289_.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-spices board-publicity-trainees",
@@ -643,7 +717,7 @@
     "applyOnlineLink": "https://www.indianspices.com/sites/default/files/Notification%20for%20PR%20trainees(3)(1)(1)(1).pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-district court, ernakulam-confidential-assistant-office-attendant-peon-amp-m",
@@ -660,7 +734,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec01dc6a7e655d7e5840e66733e9ee67/uploads/2026/12/2026121182.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-si-met-nursing-professor-professor",
@@ -677,7 +751,7 @@
     "applyOnlineLink": "https://simet.in/storage/2026/12/Associate-Professor-Chavara-Varkala-palluruthy.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-si-met-associate-professor",
@@ -694,7 +768,7 @@
     "applyOnlineLink": "https://simet.in/storage/2026/12/Associate-professor-Palluruthy.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-si-met-associate-professor",
@@ -711,7 +785,7 @@
     "applyOnlineLink": "https://simet.in/storage/2026/12/Associate-Professsor-Taliparamba-Tanur.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-ernakulam district court-confidential-assistant",
@@ -728,7 +802,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec01dc6a7e655d7e5840e66733e9ee67/uploads/2026/12/2026121111.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-iiser thiruvananthapuram-project-scientist-ii",
@@ -745,7 +819,7 @@
     "applyOnlineLink": "https://www.iisertvm.ac.in/files/read/opening-proj-ps2-prof-sandhyag-2026-12-11",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-si-met-nursing-professor-professor",
@@ -762,7 +836,7 @@
     "applyOnlineLink": "https://simet.in/storage/2026/12/Professor-Palakkad-malappuram.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-sctimst-junior-research-fellow",
@@ -779,7 +853,7 @@
     "applyOnlineLink": "https://www.sctimst.ac.in/Recruitment/RESOURCES/H_2026-27_2969.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-esic-junior-engineer",
@@ -796,7 +870,7 @@
     "applyOnlineLink": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Engagement_of_Engineers_on_Contract_Basis_1796973718.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-spices board-clerical-assistant",
@@ -813,7 +887,7 @@
     "applyOnlineLink": "https://www.indianspices.com/sites/default/files/Notification%20clerical%20Ass.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-shsrc-kerala-various-posts",
@@ -830,7 +904,7 @@
     "applyOnlineLink": "https://shsrc.kerala.gov.in/images/pdf/notification/Advertisement%20for%20project%20Psychiatrist.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-iiser tvm-graduate-apprentice-trainee-secretarial-assistance",
@@ -847,24 +921,7 @@
     "applyOnlineLink": "https://www.iisertvm.ac.in/files/read/opening-admin-apprentice-2026-12-10",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "kerala-iiser thiruvananthapuram-research-associate",
-    "title": "IISER Thiruvananthapuram Recruitment 2026 – Research Associate Posts",
-    "shortInfo": "IISER Thiruvananthapuram has announced notification for Research Associate posts. Required qualification: M.Phil / Ph.D. Last date to apply: 20-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://www.iisertvm.ac.in/files/read/opening-proj-ra-prof-nishantkt-2026-12-10",
-    "notificationLink": "https://www.iisertvm.ac.in/files/read/opening-proj-ra-prof-nishantkt-2026-12-10",
-    "applyOnlineLink": "https://www.iisertvm.ac.in/files/read/opening-proj-ra-prof-nishantkt-2026-12-10",
-    "state": "Kerala",
-    "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-iucds-office-attendant-accountant-amp-more",
@@ -881,24 +938,7 @@
     "applyOnlineLink": "https://www.mgu.ac.in/uploads/2026/12/vacancy-notification-.pdf?x70356=",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "kerala-kau-assistant-professor",
-    "title": "KAU Recruitment 2026 – Assistant Professor Posts",
-    "shortInfo": "KAU has announced notification for Assistant Professor posts. Required qualification: M.Sc, M.Phil / Ph.D. Last date to apply: 19-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "3",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://www.kau.in/sites/default/files/announcements/stat.pdf",
-    "notificationLink": "https://www.kau.in/sites/default/files/announcements/stat.pdf",
-    "applyOnlineLink": "https://www.kau.in/sites/default/files/announcements/stat.pdf",
-    "state": "Kerala",
-    "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-keltron-senior-engineer-electronics-",
@@ -915,24 +955,7 @@
     "applyOnlineLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/045-2026-Senior-Engineer-Electronics-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "kerala-kvasu-research-assistant",
-    "title": "KVASU Recruitment 2026 – Research Assistant Posts",
-    "shortInfo": "KVASU has announced notification for Research Assistant posts. Required qualification: MS / MD, M.E / M.Tech, PG. Last date to apply: 19-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://www.kvasu.ac.in/files/1796876642_NOTIFICATION+RESEARCH+ASSISTANT.pdf",
-    "notificationLink": "https://www.kvasu.ac.in/files/1796876642_NOTIFICATION+RESEARCH+ASSISTANT.pdf",
-    "applyOnlineLink": "https://www.kvasu.ac.in/files/1796876642_NOTIFICATION+RESEARCH+ASSISTANT.pdf",
-    "state": "Kerala",
-    "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-kfri-consultant-marketing-walk-in-",
@@ -949,7 +972,7 @@
     "applyOnlineLink": "https://www.kfri.res.in/noticeboard/opportunities.asp?ID=2666",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-pathanamthitta district court-senior-clerk-office-attendant-amp-more",
@@ -966,7 +989,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec037a4bf9ba2bd774068ad50351fb89/uploads/2026/12/2026120918.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-pathanamthitta district court-confidential-assistant",
@@ -983,7 +1006,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec037a4bf9ba2bd774068ad50351fb89/uploads/2026/12/2026120969.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-kpesrb-engineer-trainee-mech-",
@@ -1000,7 +1023,7 @@
     "applyOnlineLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/037-2026-Engineer-Trainee-Mechanical-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-keltron-engineer-trainee-electronics-",
@@ -1017,7 +1040,7 @@
     "applyOnlineLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/038-2026-Engineer-Trainee-Electronics-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-kpesrb-engineer-officer-gis-specialist-",
@@ -1034,7 +1057,7 @@
     "applyOnlineLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/039-2026-Engineer-Officer-GIS-Specialist-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-kudumbashree-public-relations-intern",
@@ -1051,7 +1074,7 @@
     "applyOnlineLink": "https://www.kudumbashree.org/storage//files/roayf_vacancy-notification-pr-intern-tvm-district.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-iav-office-attendant-office-assistant",
@@ -1068,7 +1091,7 @@
     "applyOnlineLink": "http://iav.res.in/wp-content/uploads/2026/12/office-assistant-OFFICE-ATTENDANT.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-nec-deputy-adviser",
@@ -1085,7 +1108,7 @@
     "applyOnlineLink": "https://irrigation.kerala.gov.in/sites/default/files/2026-12/Deputation_Flood_Control_NE.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-hocl-unit-in-charge-executive-director",
@@ -1102,7 +1125,7 @@
     "applyOnlineLink": "https://hoclindia.com/uploads/careerss/1296206963_2026-12-08_04-08-23.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-sha kerala-medical-auditor-manager-amp-more",
@@ -1119,7 +1142,7 @@
     "applyOnlineLink": "https://arogyakeralam.gov.in/wp-content/uploads/2026/12/document-81-1.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-iim kozhikode-admin-associate",
@@ -1136,7 +1159,7 @@
     "applyOnlineLink": "https://webapps.iimk.ac.in/jobportal/notifications/Notif_1796644023.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-kscste-programme-lead-program-assistant-amp-more",
@@ -1153,24 +1176,7 @@
     "applyOnlineLink": "https://kscste.kerala.gov.in/storage/2026/12/EIACP_Noti_Dec26.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "kerala-kesnik-finishing-school-for-skill-improvement",
-    "title": "KESNIK Recruitment 2026 – Finishing School for Skill Improvement Posts",
-    "shortInfo": "KESNIK has announced notification for Finishing School for Skill Improvement posts. Required qualification: B.Tech / B.E. Last date to apply: 19-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://statenirmithi.kerala.gov.in/wp-content/uploads/2026/12/Site-Finishing-School.pdf",
-    "notificationLink": "https://statenirmithi.kerala.gov.in/wp-content/uploads/2026/12/Site-Finishing-School.pdf",
-    "applyOnlineLink": "https://statenirmithi.kerala.gov.in/wp-content/uploads/2026/12/Site-Finishing-School.pdf",
-    "state": "Kerala",
-    "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-csl-marine-fitter-intern-warehouse-assistant-amp-more",
@@ -1187,58 +1193,7 @@
     "applyOnlineLink": "https://cochinshipyard.in/uploads/career/e11437eb986839af23346f2dabcd15a5.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "kerala-sctimst-project-research-scientist-ii",
-    "title": "SCTIMST Recruitment 2026 – Project Research Scientist II Posts",
-    "shortInfo": "SCTIMST has announced notification for Project Research Scientist II posts. Required qualification: M.Sc. Last date to apply: 19-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://www.sctimst.ac.in/Recruitment/RESOURCES/H_2026-27_2902.pdf",
-    "notificationLink": "https://www.sctimst.ac.in/Recruitment/RESOURCES/H_2026-27_2902.pdf",
-    "applyOnlineLink": "https://www.sctimst.ac.in/Recruitment/RESOURCES/H_2026-27_2902.pdf",
-    "state": "Kerala",
-    "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "kerala-rcc-interventional-radiologist",
-    "title": "RCC Recruitment 2026 – Interventional Radiologist Posts",
-    "shortInfo": "RCC has announced notification for Interventional Radiologist posts. Required qualification: DM, M.Phil / Ph.D. Last date to apply: 19-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://rcctvm.gov.in/uploads/Downloadtemsuppy/Notification%20for%20Interventional%20Radiologist-179638218259664053.pdf",
-    "notificationLink": "https://rcctvm.gov.in/uploads/Downloadtemsuppy/Notification%20for%20Interventional%20Radiologist-179638218259664053.pdf",
-    "applyOnlineLink": "https://rcctvm.gov.in/uploads/Downloadtemsuppy/Notification%20for%20Interventional%20Radiologist-179638218259664053.pdf",
-    "state": "Kerala",
-    "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "kerala-calicut university-assistant-professor-on-contract-in-tamil",
-    "title": "Calicut University Recruitment 2026 – Assistant Professor on contract in Tamil Posts",
-    "shortInfo": "Calicut University has announced notification for Assistant Professor on contract in Tamil posts. Required qualification: M.Phil / Ph.D, M.Ed, M.A. Last date to apply: 20-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://docs.uoc.ac.in/website/vacancies/2026-12-04%2014:35:25_vac2165.pdf",
-    "notificationLink": "https://docs.uoc.ac.in/website/vacancies/2026-12-04%2014:35:25_vac2165.pdf",
-    "applyOnlineLink": "https://docs.uoc.ac.in/website/vacancies/2026-12-04%2014:35:25_vac2165.pdf",
-    "state": "Kerala",
-    "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-sribs-principal-scientist-junior-scientist",
@@ -1255,24 +1210,7 @@
     "applyOnlineLink": "https://kscste.kerala.gov.in/storage/2026/12/SRIBS_JSPS_Notif26.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "kerala-bfk-assistant-engineer-site-supervisor-amp-more",
-    "title": "BFK Recruitment 2026 – Assistant Engineer, Site Supervisor &amp; More Posts",
-    "shortInfo": "BFK has announced notification for Assistant Engineer, Site Supervisor &amp; More posts. Required qualification: MBA / PGDM, Diploma, B.Tech / B.E. Last date to apply: 19-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "5",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/Notification-for-the-post-of-AEs-AM-and-SS-1-4.pdf",
-    "notificationLink": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/Notification-for-the-post-of-AEs-AM-and-SS-1-4.pdf",
-    "applyOnlineLink": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/Notification-for-the-post-of-AEs-AM-and-SS-1-4.pdf",
-    "state": "Kerala",
-    "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-icar ctcri-multi-tasking-staff",
@@ -1289,7 +1227,7 @@
     "applyOnlineLink": "https://www.ctcri.org/public/pdf/2026-12/filling-up-the-mts-posts-at-icar-ctcri-by-permanent-absorption-through-transfer-1.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-cusat-assistant-professor",
@@ -1306,7 +1244,7 @@
     "applyOnlineLink": "https://recruit.cusat.ac.in/files/NOTIFICATION_493.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-kerala psc-peon-watchman-electrician-amp-more",
@@ -1323,7 +1261,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kerala-psc-recruitment-2026-apply-online-for-62-assistant-professor-beat-forest-other-posts/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-kerala high court-assistant",
@@ -1340,7 +1278,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kerala-high-court-assistant-recruitment-2026/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-cochin port authority-deputy-chief-vigilance-officer",
@@ -1357,7 +1295,7 @@
     "applyOnlineLink": "https://cochinport.gov.in/uploads/tenders_attachments/career_1216_1795671825_268.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-copa-dy-chief-engineer-civil-",
@@ -1374,58 +1312,7 @@
     "applyOnlineLink": "https://cochinport.gov.in/uploads/tenders_attachments/career_1217_1795687155_480.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "kerala-kpesrb-supervisor-assistant-manager-junior-manager-engine",
-    "title": "KPESRB Recruitment 2026 – Supervisor, Assistant Manager, Junior Manager, Engineer, Advisor &amp; Other Posts",
-    "shortInfo": "KPESRB has announced notification for Supervisor, Assistant Manager, Junior Manager, Engineer, Advisor &amp; Other posts. Required qualification: Degree, Diploma, MBA, LLB, CA, CMA, CS. Last date to apply: 19-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "33",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kpesrb-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kpesrb-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/kpesrb-recruitment-2026/",
-    "state": "Kerala",
-    "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "kerala-kpesrb-junior-manager-personnel-",
-    "title": "KPESRB Recruitment 2026 – Junior Manager (Personnel) Posts",
-    "shortInfo": "KPESRB has announced notification for Junior Manager (Personnel) posts. Required qualification: MSW, MBA / PGDM. Last date to apply: 19-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/025-2026-Junior-Manager-Personnel-Kerala-State-Textile-Corporation-Limited.pdf",
-    "notificationLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/025-2026-Junior-Manager-Personnel-Kerala-State-Textile-Corporation-Limited.pdf",
-    "applyOnlineLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/025-2026-Junior-Manager-Personnel-Kerala-State-Textile-Corporation-Limited.pdf",
-    "state": "Kerala",
-    "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "kerala-ktdfc-company-secretary",
-    "title": "KTDFC Recruitment 2026 – Company Secretary Posts",
-    "shortInfo": "KTDFC has announced notification for Company Secretary posts. Required qualification: PG. Last date to apply: 19-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/020-2026-Company-Secretary-Kerala-Transport-Development-Finance-Corporation-Limited.pdf",
-    "notificationLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/020-2026-Company-Secretary-Kerala-Transport-Development-Finance-Corporation-Limited.pdf",
-    "applyOnlineLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/020-2026-Company-Secretary-Kerala-Transport-Development-Finance-Corporation-Limited.pdf",
-    "state": "Kerala",
-    "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-cdb-chief-coconut-development-officer",
@@ -1442,7 +1329,7 @@
     "applyOnlineLink": "https://coconutboard.gov.in/docs/ccdo2026-empnews.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-copa-sr-dy-chief-medical-officer",
@@ -1459,7 +1346,7 @@
     "applyOnlineLink": "https://cochinport.gov.in/uploads/tenders_attachments/career_1215_1795171855_670.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-cochin port authority-asst-secretary-gr-i-official-language-",
@@ -1476,7 +1363,7 @@
     "applyOnlineLink": "https://cochinport.gov.in/uploads/tenders_attachments/career_1214_1795089141_521.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-cochin port authority-executive-engineer",
@@ -1493,7 +1380,7 @@
     "applyOnlineLink": "https://cochinport.gov.in/uploads/tenders_attachments/career_1191_1786447858_155.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-coconut development board-driver",
@@ -1510,7 +1397,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/cdb-driver-recruitment-2026/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-amrita vishwa vidyapeetham-research-assistant",
@@ -1527,7 +1414,7 @@
     "applyOnlineLink": "https://www.amrita.edu/job/research-assistant/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "kerala-rgcb-laboratory-technologist-intern",
@@ -1544,6 +1431,6 @@
     "applyOnlineLink": "https://rgcb.res.in/adv-2026-mls-23",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   }
 ]

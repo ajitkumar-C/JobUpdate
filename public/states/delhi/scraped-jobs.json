@@ -1,5 +1,55 @@
 [
   {
+    "id": "delhi-dpiit-technical-assistant",
+    "title": "DPIIT Recruitment 2026 – Technical Assistant Posts",
+    "shortInfo": "DPIIT has announced notification for Technical Assistant posts. Required qualification: Graduation. Last date to apply: 15-01-27.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "20",
+    "lastDate": "15-01-27",
+    "officialWebsite": "https://www.dpiit.gov.in/",
+    "notificationLink": "https://www.dpiit.gov.in/static/uploads/2026/12/0cefb32c9ac5c54e2cf16185afc64902.pdf",
+    "applyOnlineLink": "https://eaindustry.nic.in/recruitment.asp",
+    "state": "Delhi",
+    "stateCode": "delhi",
+    "scrapedAt": "2026-12-21",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Date of Advertisement",
+        "date": "15/12/2026"
+      },
+      {
+        "event": "Last Date to Apply ((30 days from the date of this Advertisement))",
+        "date": "15/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Technical Assistant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official web portal: https://eaindustry.nic.in/recruitment.asp",
+      "Fill in the application form with accurate personal, educational, and work experience details.",
+      "Submit the application online within 30 days from the date of advertisement.",
+      "No other means of submission (offline/postal) will be entertained.",
+      "Once submitted, the application shall be treated as final and no subsequent modification shall be entertained.",
+      "Ensure a valid e-mail address and mobile number are provided, as all communications will be made electronically."
+    ]
+  },
+  {
     "id": "delhi-apeda-secretary-director-amp-more",
     "title": "APEDA Recruitment 2026 – Secretary, Director &amp; More Posts",
     "shortInfo": "APEDA has announced notification for Secretary, Director &amp; More posts. Required qualification: MBA / PGDM, Any PG. Last date to apply: 18-01-27.",
@@ -14,7 +64,7 @@
     "applyOnlineLink": "https://apeda.gov.in/sites/default/files/announcements/Filling_up_post_Director_Secretary_GM_and_AGM.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-iipa-data-analyst-research-assistant-amp-more",
@@ -31,7 +81,7 @@
     "applyOnlineLink": "https://iipa.org.in/upload/adv_mopr_26.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-spmcil-sr-security-officer-coordination-",
@@ -48,7 +98,7 @@
     "applyOnlineLink": "https://www.spmcil.com/wp-content/uploads/2026/12/Advt.-No.-072026-Final.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-bsnl-chief-technology-officer",
@@ -65,7 +115,7 @@
     "applyOnlineLink": "https://bsnl.co.in/documents/career/Invitation_of_Applications_for_CTO.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-maids-extern-bds-internship-",
@@ -82,7 +132,7 @@
     "applyOnlineLink": "https://maids.delhi.gov.in/sites/default/files/maids/circulars-orders/externship_0.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nsb-secretary",
@@ -99,7 +149,7 @@
     "applyOnlineLink": "https://vacancy.dopt.gov.in/Uploads/SPPORTSvSNck.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nhb-assistant-general-manager-human-resource-general-m",
@@ -116,7 +166,7 @@
     "applyOnlineLink": "https://www.nhb.org.in/wp-content/uploads/2026/12/Advertisement-on-deputation.docx.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nafcub-computer-operator",
@@ -133,7 +183,7 @@
     "applyOnlineLink": "https://nafcub.org/uploads/latest_news/825237602_NAFCUB%20%20Vacancy%20Letter.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-mod-director-signal-intelligence-research-",
@@ -150,7 +200,7 @@
     "applyOnlineLink": "https://caomod.gov.in/storage/circulars/en/IcrfRwAMLDlFKAWIuyGN.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-anh-senior-resident",
@@ -167,7 +217,7 @@
     "applyOnlineLink": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wanh_56.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-icar-hindi-translator-consultant",
@@ -184,7 +234,7 @@
     "applyOnlineLink": "https://icar.org.in/sites/default/files/2026-12/hindi-advt-2026_organized.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nsic-recovery-consultant-law",
@@ -201,7 +251,7 @@
     "applyOnlineLink": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261218171949.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-new delhi district court-law-researcher",
@@ -218,7 +268,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2026/12/2026121792.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-negd-application-security-vapt-engineer",
@@ -235,7 +285,7 @@
     "applyOnlineLink": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Advt_Application-Security-VAPT-Engineer_NeGD.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-icsil dsci-gardener-mali-skilled-",
@@ -252,7 +302,7 @@
     "applyOnlineLink": "https://icsil.in/sites/default/files/2026-12/29.12.2026%20(Gardener).pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-rlac-guest-faculty",
@@ -269,7 +319,7 @@
     "applyOnlineLink": "https://rlacollege.edu.in/uploads/focus/Notice_regarding_online_applications_for_the_post_of_guest_faculty_in_the_dept__of_History.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-bric-nipgr-semi-skilled-worker",
@@ -286,7 +336,7 @@
     "applyOnlineLink": "https://nipgr.ac.in/nipgrv4/wp-content/uploads/2026/12/Advt_Dr.-Senthil-Kumar-Muthappa-_11-12-2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aai-sports-psychologist-physiotherapist-amp-more",
@@ -303,7 +353,7 @@
     "applyOnlineLink": "https://www.indianarchery.org/api/file/RecruitmentEmpanelment_of_Support_Staff.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aai-research-officer-young-professional-amp-more",
@@ -320,7 +370,7 @@
     "applyOnlineLink": "https://sportsauthorityofindia.nic.in/sai_new/public/assets/uploads/jobs/9bc97a55-5bb6-4742-9239-bbf36a6b93f4.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nddtc aiims-project-technical-support-iii",
@@ -337,7 +387,7 @@
     "applyOnlineLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/NDDTC-18-12-26.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nitrd-senior-resident",
@@ -354,7 +404,7 @@
     "applyOnlineLink": "https://nitrd.mohfw.gov.in/wp-content/uploads/2026/12/ADV-INTERVIEW-SENIOR-RESIDENT-1.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dop, gnctd-director-of-prosecution",
@@ -371,7 +421,7 @@
     "applyOnlineLink": "https://delhi.gov.in/sites/default/files/centralized-cos/dop_deputation_advertisement_2026_0.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cci-consultant-information-technology-",
@@ -388,7 +438,7 @@
     "applyOnlineLink": "https://www.cciltd.in/UserFiles/files/Advertisement%20-%20Consultant%20(IT)(1).pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-pesb-managing-director",
@@ -405,7 +455,7 @@
     "applyOnlineLink": "https://www.cwceportal.com/Careers/Guidelines/46/46_Advertisement%20for%20MD-CWC_d4574ec5-4ca3-4011-bada-9e0be299889e.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aiasl-chief-human-resources-officer",
@@ -422,7 +472,7 @@
     "applyOnlineLink": "https://aiahl.in/public/uploads/recruitments/Advertisement%20-%20Chief%20Human%20Resources%20Officer,%20AIASL.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-svc-software-programmer-professional-experts-",
@@ -439,7 +489,7 @@
     "applyOnlineLink": "https://www.du.ac.in/uploads/new-web/18122026-svc-Professional%20Experts-Physics%20Dept-DRDO%20.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ihe-guest-faculty",
@@ -456,7 +506,7 @@
     "applyOnlineLink": "https://www.du.ac.in/uploads/new-web/18122026-ihe-Guest_Advertisement.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-iit delhi-project-scientist-sr-project-engineer-scientist",
@@ -473,7 +523,7 @@
     "applyOnlineLink": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1796121979166_xljxrcm-5a13dc6b.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-abgh-senior-resident",
@@ -490,7 +540,7 @@
     "applyOnlineLink": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wabgh_12.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-pt. mmmh-junior-resident-doctors",
@@ -507,7 +557,7 @@
     "applyOnlineLink": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wptmh_26.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ilbs-project-assistant",
@@ -524,7 +574,7 @@
     "applyOnlineLink": "https://www.ilbs.in//images/media/Advertisement%20Walk%20in%20Interview%20RM%20(3).pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aiims delhi-junior-resident",
@@ -541,7 +591,7 @@
     "applyOnlineLink": "https://www.aiimsexams.ac.in/advertisement/6b1faea82d7ed01f5539d826",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [],
     "dates": [
       {
@@ -790,7 +840,7 @@
     "applyOnlineLink": "https://rvnl.org/RVNL_cms/uploads/careers/73_hr.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-bcas-guest-faculty",
@@ -807,7 +857,7 @@
     "applyOnlineLink": "https://www.du.ac.in/uploads/new-web/17122026_Guest_PhyEd_BCAS.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncb-senior-public-prosecutor",
@@ -824,7 +874,7 @@
     "applyOnlineLink": "https://vacancy.dopt.gov.in/Uploads/NCBbP6L5.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dte.ghs-nursing-adviser",
@@ -841,7 +891,7 @@
     "applyOnlineLink": "https://vacancy.dopt.gov.in/Uploads/HEALTHgqRdf.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cari-senior-research-fellow-ayurveda-",
@@ -858,7 +908,7 @@
     "applyOnlineLink": "https://ccras.nic.in/wp-content/uploads/2026/12/17122026-Advt-CARI-New-Delhi.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cie experimental basic school-tgt-social-science-tgt-english-",
@@ -875,7 +925,7 @@
     "applyOnlineLink": "https://www.du.ac.in/uploads/new-web/17122026_CIE_AdvertisementNotice.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-gipmer-junior-resident-walk-in-",
@@ -892,7 +942,7 @@
     "applyOnlineLink": "https://gbpant.delhi.gov.in/sites/default/files/gbpant/circulars-orders/interview_jr.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nbt-regional-engagement-expert-content-manager-amp-mor",
@@ -909,7 +959,7 @@
     "applyOnlineLink": "https://www.nbtindia.gov.in/writereaddata/attachment/thursday-december-17-202612-32-59-pmvacancy-notice-for-the-post-of-content-manager-regional-engagement-expert-and-content-reviewer-writer-on-contract-basis.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cbse-joint-secretary-director-amp-more",
@@ -926,7 +976,7 @@
     "applyOnlineLink": "https://www.cbse.gov.in/cbsenew/documents/Detailed_Notification_17122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-negd-full-stack-developer-senior-full-stack-developer",
@@ -943,7 +993,7 @@
     "applyOnlineLink": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/FSD-Common-pool-Adv.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cerc-research-officer-senior-research-officer-amp-more",
@@ -960,7 +1010,7 @@
     "applyOnlineLink": "https://www.cercind.gov.in/2026/vacancy/TOR-ECO-Dec-2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aera-various-posts",
@@ -977,7 +1027,7 @@
     "applyOnlineLink": "https://aera.gov.in/uploads/topics/17974244619203.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dda-senior-consultant",
@@ -994,7 +1044,7 @@
     "applyOnlineLink": "https://dda.gov.in/sites/default/files/latest_jobs/notice_for_sr._consultation.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-lbsh-senior-resident",
@@ -1011,7 +1061,7 @@
     "applyOnlineLink": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wlbsh_11.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-spa delhi-clinical-psychologist",
@@ -1028,7 +1078,7 @@
     "applyOnlineLink": "https://spa.ac.in/sites/default/files/2026-12/Clinical_5.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-jamia hamdard-associate-professor",
@@ -1045,7 +1095,7 @@
     "applyOnlineLink": "https://www.jamiahamdard.ac.in/uploads/FR-19_2026-_Mahiyatul_Amraz_(1).pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aiims delhi-data-entry-operator",
@@ -1062,7 +1112,7 @@
     "applyOnlineLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/radiodiagno-16-12-26.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-orgi-map-analyst-research-officer-amp-more",
@@ -1079,7 +1129,7 @@
     "applyOnlineLink": "https://censusindia.gov.in/nada/index.php/catalog/47183/download/51431/Vacancy_101.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-hansraj college-research-associate",
@@ -1096,24 +1146,79 @@
     "applyOnlineLink": "https://www.hansrajcollege.ac.in/hCPanel/uploads/focus/WhatsApp%20Image%202026-12-16%20at%203.04.15%20PM_20261216093908.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
-    "id": "delhi-dpiit-young-professional-technical-assistant-amp-more",
-    "title": "DPIIT Recruitment 2026 – Young Professional, Technical Assistant &amp; More Posts",
-    "shortInfo": "DPIIT has announced notification for Young Professional, Technical Assistant &amp; More posts. Required qualification: As per notification. Last date to apply: 14-01-27.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
+    "id": "delhi-dpiit-young-professional-consultant-amp-more",
+    "title": "DPIIT Recruitment 2026 – Young Professional, Consultant &amp; More Posts",
+    "shortInfo": "DPIIT has announced notification for Young Professional, Consultant &amp; More posts. Required qualification: Master's Degree. Last date to apply: Within.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
     "district": "State Level",
-    "vacancies": "39",
-    "lastDate": "14-01-27",
-    "officialWebsite": "https://eaindustry.nic.in/recruitment/Short_Advertisement_2026.pdf",
-    "notificationLink": "https://eaindustry.nic.in/recruitment/Short_Advertisement_2026.pdf",
-    "applyOnlineLink": "https://eaindustry.nic.in/recruitment/Short_Advertisement_2026.pdf",
+    "vacancies": "15",
+    "lastDate": "Within",
+    "officialWebsite": "https://www.dpiit.gov.in/",
+    "notificationLink": "https://www.dpiit.gov.in/static/uploads/2026/12/8128311151c013520cb0bc775ba33003.pdf",
+    "applyOnlineLink": "https://eaindustry.nic.in/recruitment.asp",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Date of Advertisement",
+        "date": "15/12/2026"
+      },
+      {
+        "event": "Last Date to Apply (30 days from the date of this Advertisement)",
+        "date": ""
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Consultant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Consultant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Young Professional",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Young Professional (Information Technology)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official recruitment portal at https://eaindustry.nic.in/recruitment.asp",
+      "Fill in the application form online with accurate personal, educational, and work experience details.",
+      "Upload all required documents including self-attested copies of qualifications, experience certificates, and photo ID proof.",
+      "Submit the application within 30 days from the date of advertisement (on or before 14 January 2027).",
+      "No other means of submission (offline/postal) will be entertained.",
+      "Once submitted, the application shall be treated as final and no subsequent modification shall be entertained.",
+      "Ensure a valid email address and mobile number are provided as all communications will be made electronically."
+    ]
   },
   {
     "id": "delhi-ireda-accounts-apprentice-information-technology-apprent",
@@ -1130,7 +1235,7 @@
     "applyOnlineLink": "https://www.ireda.in/IredaWebPortal/documents/view/6e43d403de484ccfb17d96617896d960",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ccryn-driver",
@@ -1147,7 +1252,7 @@
     "applyOnlineLink": "https://naturopathyday.in/upload/Advertisement_Driver_16122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ppv&amp;fra-chairperson",
@@ -1164,7 +1269,7 @@
     "applyOnlineLink": "https://plantauthority.gov.in/sites/default/files/cpadvertinempnews2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-icar-crida-young-professional-i-computer-application-",
@@ -1181,7 +1286,7 @@
     "applyOnlineLink": "https://icar-crida.res.in/Recruitment/2026/Dec_2026/NRM_Delhi_NICRA_Advt_27_2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ircon-apprentice-last-date-extended-",
@@ -1198,7 +1303,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/ircon-apprentice-recruitment-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [],
     "dates": [
       {
@@ -1319,7 +1424,7 @@
     "applyOnlineLink": "https://vacancy.dopt.gov.in/Uploads/CORPORATEF15DU.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-sgmh-senior-resident",
@@ -1336,7 +1441,7 @@
     "applyOnlineLink": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wsgm_18.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ggsipu-associate-assistant-professor-professor",
@@ -1353,7 +1458,7 @@
     "applyOnlineLink": "https://www.ipu.ac.in/Pubinfo2027/nt151226175926_65a5dc5647b67cce.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nhsrc-consultant-administrative-officer",
@@ -1370,7 +1475,7 @@
     "applyOnlineLink": "https://recruitment.nhsrcindia.org/web/content/3027072?download=true",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dea-technical-member",
@@ -1387,7 +1492,7 @@
     "applyOnlineLink": "https://vacancy.dopt.gov.in/Uploads/FINANCEuca9m.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-maitreyi college-guest-faculty",
@@ -1404,7 +1509,7 @@
     "applyOnlineLink": "https://www.du.ac.in/uploads/new-web/15122026-maitreyi-Guest-Zoology-1.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-mamc-senior-resident",
@@ -1421,7 +1526,7 @@
     "applyOnlineLink": "https://mamc.delhi.gov.in/sites/default/files/mamc/circulars-orders/926_0001.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dtc-chief-medical-officer",
@@ -1438,7 +1543,7 @@
     "applyOnlineLink": "https://dtc.delhi.gov.in/sites/default/files/DTC/circulars-orders/recruitment.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-icmr-nirdh-young-professional-ii-young-professional-i",
@@ -1455,7 +1560,7 @@
     "applyOnlineLink": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797325383_document435.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncb-deputy-director-law-",
@@ -1472,7 +1577,7 @@
     "applyOnlineLink": "https://home.wb.gov.in/public/uploads/notices/2026/notice_108_20261215.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-iari-senior-research-fellow-project-assistant-amp-more",
@@ -1489,7 +1594,7 @@
     "applyOnlineLink": "https://iari.res.in/files/jobs/SRF_and__YP_and_PA_15122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-hpl-consultant-civil-engineering-",
@@ -1506,7 +1611,7 @@
     "applyOnlineLink": "https://www.hindprefab.in/career/Engagement-of-Consultant-Civil-Engineering.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-grid india-graduate-apprentice",
@@ -1523,7 +1628,7 @@
     "applyOnlineLink": "https://recruitment.grid-india.in/apprentice/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "All Candidates",
@@ -1605,7 +1710,7 @@
     "applyOnlineLink": "https://fiuindia.gov.in/pdfs/downloads/vacancy04112026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-drdo issa-junior-research-fellow",
@@ -1622,7 +1727,7 @@
     "applyOnlineLink": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtISSA14122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cris-assistant-manager-wgps-",
@@ -1639,7 +1744,7 @@
     "applyOnlineLink": "https://cris.org.in/PDF/Non_Gazetted/Vacancy%20Notice%20AM%20WGPS.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-mdniy-project-coordinator-junior-research-fellow-amp-mor",
@@ -1656,7 +1761,7 @@
     "applyOnlineLink": "https://yogamdniy.nic.in/files/announcement/announcement_6b1fca3c3919d1797245500.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-du-junior-research-fellow",
@@ -1673,7 +1778,7 @@
     "applyOnlineLink": "https://www.du.ac.in/uploads/new-web/14122026_Advertisement-for-JRF_Geology_MoESProject.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ipa-executive-director-satellite-office-",
@@ -1690,7 +1795,7 @@
     "applyOnlineLink": "https://cochinport.gov.in/uploads/tenders_attachments/career_1219_1797241081_636.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dcpc-joint-industrial-advisor",
@@ -1707,7 +1812,7 @@
     "applyOnlineLink": "https://chemicals.gov.in/sites/default/files/recruitment-documents/JIA%20vacancy%20circular%20dated%2010.12.2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-csir-director",
@@ -1724,7 +1829,7 @@
     "applyOnlineLink": "https://www.csir.res.in/sites/default/files/2026-12/advt_no_06-2026_eng.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dcpc-deputy-industrial-advisor",
@@ -1741,7 +1846,7 @@
     "applyOnlineLink": "https://chemicals.gov.in/sites/default/files/recruitment-documents/DIA%20vacancy%20circular%20dated%2010.12.2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-iari-young-professional-ii",
@@ -1758,7 +1863,7 @@
     "applyOnlineLink": "https://iari.res.in/files/jobs/Young_professional_II_14122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-wccb-assistant-director-stenographer-grade-i-personal-a",
@@ -1775,7 +1880,7 @@
     "applyOnlineLink": "https://moef.gov.in/storage/tender/1797233457.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-vmmc &amp; safdarjung hospital-project-research-scientist-iii-medical-",
@@ -1792,7 +1897,7 @@
     "applyOnlineLink": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2012.12.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Research%20Scientist-III%20(Medical)%20on%20Contract%20basis%20in%20Sports%20Injury%20Centre.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-negd-test-lead-performance-test-engineering-amp-more",
@@ -1809,7 +1914,7 @@
     "applyOnlineLink": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/NHA-Open-market-Positions13-Advertisement-1.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncert-junior-project-fellow",
@@ -1826,7 +1931,7 @@
     "applyOnlineLink": "https://ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/dess_jpf_480_hi.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-bcas-dispatch-rider-aviation-security-officer-amp-more",
@@ -1843,7 +1948,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/bcas-group-b-c-recruitment-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "Fee",
@@ -1915,7 +2020,7 @@
     "applyOnlineLink": "https://www.paradipport.gov.in/uploads/2026/11/Advertisement-IT-Vacany.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nskfdc-consultant-finance-",
@@ -1932,7 +2037,7 @@
     "applyOnlineLink": "https://durwo6bhtjtqt.cloudfront.net/wp-content/uploads/2026/12/Revised-Notice-Inviting-Application-for-Consultant.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-drdo dis-consultant-admin-",
@@ -1949,24 +2054,7 @@
     "applyOnlineLink": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtHQ_DIS11122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "delhi-ilbs-social-worker-walk-in-",
-    "title": "ILBS Recruitment 2026 – Social Worker (Walk-in) Posts",
-    "shortInfo": "ILBS has announced notification for Social Worker (Walk-in) posts. Required qualification: 12th Pass, Diploma. Last date to apply: 20-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://www.ilbs.in//images/media/social_worker_12122026.pdf",
-    "notificationLink": "https://www.ilbs.in//images/media/social_worker_12122026.pdf",
-    "applyOnlineLink": "https://www.ilbs.in//images/media/social_worker_12122026.pdf",
-    "state": "Delhi",
-    "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aiims new delhi-project-research-scientist-i-medical-project-resea",
@@ -1983,7 +2071,7 @@
     "applyOnlineLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/cder-12-12-26_rotated.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-icgeb-programme-assistant",
@@ -2000,7 +2088,7 @@
     "applyOnlineLink": "https://www.icgeb.org/wp-content/uploads/2026/12/VACANCY-NOTICE-%E2%80%93-VN-BMG26006_2.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aiims delhi-various-posts",
@@ -2017,7 +2105,7 @@
     "applyOnlineLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/psy-12-12-26.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-rml hospital-assistant-professor-walk-in-",
@@ -2034,7 +2122,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/rml-hospital-assistant-professor-recruitment-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "Fee",
@@ -2223,7 +2311,7 @@
     "applyOnlineLink": "https://forms.gle/wK3V9Rg8iV4tugkg9",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "All Candidates",
@@ -2360,7 +2448,7 @@
     "applyOnlineLink": "https://pharma-dept.gov.in/sites/default/files/Revised%20Advt%20and%20Application%20Form%20-%20(1).pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nmedt-accountant-assistant-amp-more",
@@ -2377,7 +2465,7 @@
     "applyOnlineLink": "https://nmet.gov.in/sites/default/files/whatnews/Vacancy_circular_for_various_posts_in_NMEDT_on_deputation_basis%20(1).pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-abvims &amp; dr rml hospital-mts-deo-amp-more",
@@ -2394,7 +2482,7 @@
     "applyOnlineLink": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/document%20(21)d4de3b09-cf56-4d1c-a8a4-da6f8f07617a.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-pdunippd-nurse-deo-amp-more",
@@ -2411,7 +2499,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/pdunippd-recruitment-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "UR / EWS / OBC",
@@ -2589,7 +2677,7 @@
     "applyOnlineLink": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtHQ_DHRV11122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dmrc-general-manager-rolling-stock-",
@@ -2606,7 +2694,7 @@
     "applyOnlineLink": "https://backend.delhimetrorail.com/documents/12376/Advertisement-237-_GM_RS_OM_01_post_Depu_PRCE.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-krcl-senior-section-engineer-junior-engineer-mech-",
@@ -2623,7 +2711,7 @@
     "applyOnlineLink": "https://konkanrailway.com/sites/default/files/2026-12/Deputation%20of%20SSE%20JE.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ircon-company-secretary",
@@ -2640,7 +2728,7 @@
     "applyOnlineLink": "https://ircon.org/sites/default/files/2026-12/CS_Advt_13_2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cmss-supply-chain-assistant-general-manager-logistics",
@@ -2657,7 +2745,7 @@
     "applyOnlineLink": "https://cmss.gov.in/recruitment_cmss/upload//030_2026/01_1796983575.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncrpb-young-professional-gis-",
@@ -2674,7 +2762,7 @@
     "applyOnlineLink": "https://ncrpb.nic.in/pdf_files/Detailed%20Terms%20of%20Reference%20of%20engagement%20of%20Young%20Professional%20for%20Geographic%20Information%20System%20(GIS).pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-crcs-it-consultant",
@@ -2691,7 +2779,7 @@
     "applyOnlineLink": "https://cooperation.gov.in/sites/default/files/2026-12/Consultant%20%28IT%29%20-%20Hindi.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-srcasw-assistant-professor-guest-faculty-",
@@ -2708,7 +2796,7 @@
     "applyOnlineLink": "https://www.du.ac.in/uploads/new-web/11122026-rajguru-Guest-psychology.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncw-research-assistant-legal-assistant-amp-more",
@@ -2725,7 +2813,7 @@
     "applyOnlineLink": "https://cdn.ncw.gov.in/wp-content/uploads/2026/12/Vacancy-Notice-3-2-13-1.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-icar-iari-young-professional-ii-young-professional-i",
@@ -2742,7 +2830,7 @@
     "applyOnlineLink": "https://iari.res.in/files/jobs/YP1__and_YP2__Water_Technolog__Centre_11122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-tcil-ftth-technician-with-splicing-knowledge",
@@ -2759,7 +2847,7 @@
     "applyOnlineLink": "https://www.tcil.net.in/docs/career/11122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ilbs-gen-ai-developer-healthcare-software-assistant-pro",
@@ -2776,7 +2864,7 @@
     "applyOnlineLink": "https://www.ilbs.in/images/media/faculty_posts_11_2_2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-iimc-mental-health-counsellor",
@@ -2793,7 +2881,7 @@
     "applyOnlineLink": "https://iimc.gov.in/files/announcements/Advt-of-Mental-Health-Counsellor-Advertisement-2026-December.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aiahl-medical-officer",
@@ -2810,7 +2898,7 @@
     "applyOnlineLink": "https://aiahl.in/public/uploads/recruitments/Advertisement-%20Medical%20Officer%20Dec%202026%20(2).pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-mcd-chief-vigilance-officer",
@@ -2827,7 +2915,7 @@
     "applyOnlineLink": "https://mcdonline.nic.in/portal/downloadFile/circular_reg._sponsoring_the_name_for_the_post_of_cvo_in_mcd_on_deputation_basis._261211024806126.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aiims new delhi-project-technical-support-iii-project-research-sci",
@@ -2844,7 +2932,7 @@
     "applyOnlineLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/neuro-11-12-26.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nada-personal-assistant-junior-scientific-officer",
@@ -2861,24 +2949,7 @@
     "applyOnlineLink": "https://nadaindia.yas.gov.in/api/media/serve/image-264-1796906289198-i05aq7.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "delhi-gem-manager-senior-manager-incident-management",
-    "title": "GeM Recruitment 2026 – Manager / Senior Manager – Incident Management Posts",
-    "shortInfo": "GeM has announced notification for Manager / Senior Manager – Incident Management posts. Required qualification: B.Tech / B.E. Last date to apply: 20-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/manager_sm-incident-managment-march26_1796968107.pdf",
-    "notificationLink": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/manager_sm-incident-managment-march26_1796968107.pdf",
-    "applyOnlineLink": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/manager_sm-incident-managment-march26_1796968107.pdf",
-    "state": "Delhi",
-    "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ihbas-associate-professor-professor-amp-more",
@@ -2895,7 +2966,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/ihbas-faculty-recruitment-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "General/OBC/EWS",
@@ -3075,7 +3146,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/lhmc-senior-resident-recruitment-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "Fee",
@@ -3329,7 +3400,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/dpcc-recruitment-2026-27-apply-for-60-environmental-engineer-other-posts/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "Fee",
@@ -3459,7 +3530,7 @@
     "applyOnlineLink": "https://iari.res.in/files/jobs/Advertisement_SRF_and_PA_2026__10122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-icgeb-research-associate",
@@ -3476,7 +3547,7 @@
     "applyOnlineLink": "https://www.icgeb.org/wp-content/uploads/2026/12/RA-1-3-positons_PJ_SS-1.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-mea-under-secretary-deputy-secretary",
@@ -3493,7 +3564,7 @@
     "applyOnlineLink": "https://www.mea.gov.in/Portal/Vacancy/151_1_Vacancy-Circular-101226.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nihfw-deputy-director-technical-",
@@ -3510,7 +3581,7 @@
     "applyOnlineLink": "https://nihfw.ac.in/upload/recruitment/6b1a79cc80c2cAdvt._DD(Tech.)_Final.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-directorate of ayush-consultant",
@@ -3527,7 +3598,7 @@
     "applyOnlineLink": "https://ayush.delhi.gov.in/sites/default/files/ayush/circulars-orders/application_and_terms_conditions.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nmcg-consultant-biodiversity-expert-",
@@ -3544,7 +3615,7 @@
     "applyOnlineLink": "https://nmcg.nic.in/writereaddata/fileupload/9_Detail%20advertisement%20for%20the%20post%20of%20Consultant(Biodiversity%20Expert).pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aiims-senior-research-fellow-srf-non-medical-",
@@ -3561,7 +3632,7 @@
     "applyOnlineLink": "https://jmi.ac.in/upload/menuupload/advertisement_srf_2026dec12.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dst-scientific-attach-",
@@ -3578,7 +3649,7 @@
     "applyOnlineLink": "https://www.dst.gov.in/static/uploads/2026/12/8018a950f67830eda0c5b7516b56e97e.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-mopsw-managing-director",
@@ -3595,7 +3666,7 @@
     "applyOnlineLink": "https://vacancy.dopt.gov.in/Uploads/PORT_11zonr0FEe.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nams-lower-division-clerk",
@@ -3612,24 +3683,7 @@
     "applyOnlineLink": "https://nams-india.in/downloads/Adv.%20%E2%80%93%20NAMS%20Admin%20Lower%20Division%20Clerk.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "delhi-aiims nddtc-various-posts",
-    "title": "AIIMS NDDTC Recruitment 2026 – Various Posts Posts",
-    "shortInfo": "AIIMS NDDTC has announced notification for Various Posts posts. Required qualification: Project Technical Support-II. Last date to apply: 20-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://www.aiims.edu/images/pdf/recruitment/advertisement/PTS-9-12-26_merged.pdf",
-    "notificationLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/PTS-9-12-26_merged.pdf",
-    "applyOnlineLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/PTS-9-12-26_merged.pdf",
-    "state": "Delhi",
-    "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-knc-assistant-professor-on-guest-basis-",
@@ -3646,7 +3700,7 @@
     "applyOnlineLink": "https://www.du.ac.in/uploads/new-web/09122026_Advertisement-Guest-Mathematics.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-lady irwin college-assistant-professor",
@@ -3663,7 +3717,7 @@
     "applyOnlineLink": "https://www.du.ac.in/uploads/new-web/09122026_Walk-in-Interview-Psychology-Guest%20faculty%20.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dr. rmlims-research-assistant",
@@ -3680,7 +3734,7 @@
     "applyOnlineLink": "https://www.drrmlims.ac.in/Assets/pages/recruitment/Dr_RMLIMS_Advertisement_for_Research_Assistant_UPCST_Project_Dept_of_Pathology_09122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ndma-duty-officer-operations-centre-",
@@ -3697,7 +3751,7 @@
     "applyOnlineLink": "https://xn--i1b5bzbybhfo5c8b4bxh.xn--11b7cb3a6a.xn--h2brj9c/files/vacancies_documents/Vacancy_NDMA_09122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-icar-iari-young-professional-ii-young-professional-i",
@@ -3714,7 +3768,7 @@
     "applyOnlineLink": "https://iari.res.in/files/jobs/Advertisement_Combined_Chambal_CSR_Maruti_09122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-iift-accounts-officer",
@@ -3731,7 +3785,7 @@
     "applyOnlineLink": "https://www.iift.ac.in/uploads/manage-files/2026/12/iift_accounts_officer_deputation_advertisement_0001.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cvs-assistant-professor",
@@ -3748,7 +3802,7 @@
     "applyOnlineLink": "https://www.du.ac.in/uploads/new-web/09122026_CVS_Teaching_Advertisement.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-npc-manager-outreach-co-e-manager-amp-more",
@@ -3765,7 +3819,7 @@
     "applyOnlineLink": "https://npcindia.gov.in/api/v1/careers/files/career_20261209050247_8b528ec6903549378252e19efeabb0f4.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-csd-deputy-general-manager",
@@ -3782,7 +3836,7 @@
     "applyOnlineLink": "https://vacancy.dopt.gov.in/Uploads/defense-compressedPLezP.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-bprd-staff-nurse-stenographer",
@@ -3799,7 +3853,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/bprd-recruitment-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "Fee",
@@ -4079,7 +4133,7 @@
     "applyOnlineLink": "https://cris.org.in/PDF/Project_Assistants/VC%2053%202026%20R%2066%202026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aiims-project-research-scientist-i-non-medical-",
@@ -4096,7 +4150,7 @@
     "applyOnlineLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/stemcell-8-12-26.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-abvims &amp; dr. rml hospital-consultant-legal-",
@@ -4113,7 +4167,7 @@
     "applyOnlineLink": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/consultant5ffd4dc9-9b57-41ec-9289-d99b2f97f8a3.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cwc-stenographer-grade-i",
@@ -4130,7 +4184,7 @@
     "applyOnlineLink": "https://cwc.gov.in/sites/default/files/steno-post-english-om.pdf?https://cwc.gov.in/sites/default/files/steno-post-hindi-om.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-iari-field-assistant-senior-research-fellow-srf-",
@@ -4147,7 +4201,7 @@
     "applyOnlineLink": "https://iari.res.in/files/jobs/NASF_manpower_ADVT_Agril_Physics_08122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cea-member-power-system-",
@@ -4164,7 +4218,7 @@
     "applyOnlineLink": "https://kseb.in/uploads/Downloadtemsuppy/document-343-1796712000692365517.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-bric-nipgr-project-scientist-research-associate",
@@ -4181,7 +4235,7 @@
     "applyOnlineLink": "https://nipgr.ac.in/nipgrv4/wp-content/uploads/2026/12/Advt_AISRF_and_DBT_projects-_Dr.-Alok-Krishna-Sinha_07-12-2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aiims new delhi-medical-superintendent",
@@ -4198,7 +4252,7 @@
     "applyOnlineLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/facultycell-8-12-26.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-mcd-senior-resident",
@@ -4215,7 +4269,7 @@
     "applyOnlineLink": "https://mcdonline.nic.in/portal/downloadFile/reg._walk-in-interview__with_terms__conditions_for_senior_resident_(on_contractual_basis)_of_north_dmc_medical_college_to_be_held_on_21.12.2026_2612070500581258.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-sai-chief-executive-officer",
@@ -4232,7 +4286,7 @@
     "applyOnlineLink": "https://vacancy.dopt.gov.in/Uploads/ncab%20222qfvnq.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cris-project-assistant",
@@ -4249,7 +4303,7 @@
     "applyOnlineLink": "https://cris.org.in/PDF/Project_Assistants/VC%2067%20of%202026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-gsl-director",
@@ -4266,7 +4320,7 @@
     "applyOnlineLink": "https://www.ddpmod.gov.in/sites/default/files/b56c856df2e66753d019b6952d7b0bf9ff6c1128cb4313cbf0bd531238d3cdf8/663d4e917f1c62c4f094a7903e17d7630b0db9661546f3f46832ef255d01ca77.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-national security guard-lower-division-clerk-ldc-stenographer",
@@ -4283,7 +4337,7 @@
     "applyOnlineLink": "https://nsg.mha.gov.in/resources/uploads/PageContentPdf/179662702773.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-apeda-associate-quality-",
@@ -4300,7 +4354,7 @@
     "applyOnlineLink": "https://apeda.gov.in/sites/default/files/announcements/Advertisement_Associate_Quality_07_12_2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nihfw-accountant-programmer-accounts-officer",
@@ -4317,7 +4371,7 @@
     "applyOnlineLink": "https://nihfw.ac.in/upload/recruitment/6ad83be74746eDetail%20Advt%20ACO%20Acctt%20Prog..pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dibd-engagement-manager",
@@ -4334,24 +4388,7 @@
     "applyOnlineLink": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/12/Engagement-Manager-Bhubaneswar-Raipur-December-2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "delhi-netherlands embassy new delhi-science-policy-officer-education",
-    "title": "Netherlands Embassy New Delhi Recruitment 2026 – Science, Policy Officer Education Posts",
-    "shortInfo": "Netherlands Embassy New Delhi has announced notification for Science, Policy Officer Education posts. Required qualification: Graduate. Last date to apply: 20-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://www.netherlandsandyou.nl/web/india/about-us/vacancy/policy-officer-education-and-science",
-    "notificationLink": "https://www.netherlandsandyou.nl/web/india/about-us/vacancy/policy-officer-education-and-science",
-    "applyOnlineLink": "https://www.netherlandsandyou.nl/web/india/about-us/vacancy/policy-officer-education-and-science",
-    "state": "Delhi",
-    "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-mowr-staff-car-driver",
@@ -4368,7 +4405,7 @@
     "applyOnlineLink": "http://mowr.nic.in/core/Circulars/2026/Admin_07-12-2026_1477.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ippb-cyber-security-expert",
@@ -4385,7 +4422,7 @@
     "applyOnlineLink": "https://ippbonline.bank.in/documents/20133/133019/1796453898725.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-railtel-advisor-signalling-",
@@ -4402,7 +4439,7 @@
     "applyOnlineLink": "https://www.railtel.in/images/careers/Advisor%20Signalling%20Vc%20notice%20signed.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nrida-young-civil-engineer-product-manager",
@@ -4419,7 +4456,7 @@
     "applyOnlineLink": "https://nrida.dord.gov.in/sites/default/files/vacancy/Advt.%20No.%20082026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nrida-experts-consultants",
@@ -4436,7 +4473,7 @@
     "applyOnlineLink": "https://nrida.dord.gov.in/sites/default/files/vacancy/Advt.%20No.%20092026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cris-executive-rfid",
@@ -4453,7 +4490,7 @@
     "applyOnlineLink": "https://cris.org.in/PDF/Non_Gazetted/document%20-%20RFID_merged.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-mea-various-posts",
@@ -4470,7 +4507,7 @@
     "applyOnlineLink": "https://www.mea.gov.in/Portal/Vacancy/145_1_Advertisement_for_Consultant_in_CCCS.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nst-stenographer-assistant-amp-more",
@@ -4487,7 +4524,7 @@
     "applyOnlineLink": "https://sports.yas.gov.in/public-file/vacancies/vacancies_20261204173413_974fbf429fb1.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-iit delhi-research-associate-i",
@@ -4504,7 +4541,7 @@
     "applyOnlineLink": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1796358254953_82uxbcl-842618e4.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aiims new delhi-project-research-scientist-i-non-medical-",
@@ -4521,7 +4558,7 @@
     "applyOnlineLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/neuro-4-12-26.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dusib-superintending-engineer-chief-engineer-amp-more",
@@ -4538,7 +4575,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/dusib-recruitment-2026-apply-for-42-aao-deputy-director-other-posts/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "Fee",
@@ -4663,7 +4700,7 @@
     "applyOnlineLink": "https://nidm.gov.in/pdf/recruitment/Vacancy%20Circular-Administrative%20Assistant.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-bee-part-time-sector-expert",
@@ -4680,7 +4717,7 @@
     "applyOnlineLink": "https://beeindia.gov.in/WriteReadData/RTF1984/RTF-PDF-22ae196e4cbf01a7_1796357153.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nisd-consultant-accountant-walk-in-",
@@ -4697,7 +4734,7 @@
     "applyOnlineLink": "https://nisd.gov.in/advertisement/Consultant_accounts_walkin_22_12_26.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-delhi labour department-joint-labour-commissioner",
@@ -4714,7 +4751,7 @@
     "applyOnlineLink": "https://labour.delhi.gov.in/sites/default/files/Labour/important-news/circular_jlc_application.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncmei-young-professional-consultant",
@@ -4731,7 +4768,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s33de568f8597b94bda53149c7d7f5958c/uploads/2026/12/202612021560211873.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cpao-consultant-for-pensioner-facility-cell",
@@ -4748,7 +4785,7 @@
     "applyOnlineLink": "https://cga.nic.in//writereaddata/file/Consultant1715dt02122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-delhi university-laboratory-attendant-laboratory-assistant-amp-othe",
@@ -4765,7 +4802,7 @@
     "applyOnlineLink": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19383&cntnt01returnid=219",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [],
     "dates": [
       {
@@ -4865,7 +4902,7 @@
     "applyOnlineLink": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19383&cntnt01returnid=219",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "Fee",
@@ -4942,7 +4979,7 @@
     "applyOnlineLink": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-wccb-cyber-crime-specialist-it-consultant-hindi-consult",
@@ -4959,7 +4996,7 @@
     "applyOnlineLink": "https://moef.gov.in/storage/tender/1796207101.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-itat-member-vice-president-amp-more",
@@ -4976,7 +5013,7 @@
     "applyOnlineLink": "https://www.legalaffairs.gov.in/static/uploads/2026/12/90e485d908d2690ffc0a151de75ba32c.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dh&amp;fw delhi-director",
@@ -4993,7 +5030,7 @@
     "applyOnlineLink": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/recruitment_advertisement.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-da&amp;fw-horticulture-specialist",
@@ -5010,7 +5047,7 @@
     "applyOnlineLink": "https://agriwelfare.gov.in/public/agriwelfare/35/Complete_Vacancy_Circular_17.11.2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nhsrcl-assistant-manager-design-structure-senior-manager-",
@@ -5027,7 +5064,7 @@
     "applyOnlineLink": "https://www.nhsrcl.in/Uploads/CurrentOpening/EN/Pdf1/Vacancy%20Notice%2052-2026%20&#038;%2053-2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nhsrcl-assistant-manager-hr-",
@@ -5044,7 +5081,7 @@
     "applyOnlineLink": "https://www.nhsrcl.in/Uploads/CurrentOpening/EN/Pdf1/Vacancy%20Notice%2055-2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dgosh-director",
@@ -5061,7 +5098,7 @@
     "applyOnlineLink": "https://www.labour.gov.in/static/uploads/2026/12/661017e9bf2036c5056442eeb6d695e5.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dgfscdhg-laboratory-technician-grade-i",
@@ -5078,7 +5115,7 @@
     "applyOnlineLink": "https://xn--i1b5bzbybhfo5c8b4bxh.xn--11b7cb3a6a.xn--h2brj9c/files/vacancies_documents/NFSCVACANCIES_01122026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-department of biotechnology-director",
@@ -5095,7 +5132,7 @@
     "applyOnlineLink": "https://www.nbrc.ac.in/storage/CareerDocument/Career_17961215386b0ea3c2b3345.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-sail-director-in-charge",
@@ -5112,7 +5149,7 @@
     "applyOnlineLink": "https://steel.gov.in/sites/default/files/2026-12/Bhilai%20Steel%20plant%20SAIL-Adv.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-srhc-senior-resident",
@@ -5129,7 +5166,7 @@
     "applyOnlineLink": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wsrhc_34.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-niti aayog-assistant-welfare-officer",
@@ -5146,24 +5183,7 @@
     "applyOnlineLink": "https://www.niti.gov.in/sites/default/files/2026-10/NITI-Aayog-circular-dated-09-10-2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "delhi-department of commerce csez-development-commissioner",
-    "title": "Department of Commerce CSEZ Recruitment 2026 – Development Commissioner Posts",
-    "shortInfo": "Department of Commerce CSEZ has announced notification for Development Commissioner posts. Required qualification: Any Bachelors Degree. Last date to apply: 20-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://seepz.gov.in/uploads/17961264356b0eb6e359e48_Vacancy%20Circular%20dated%2020.11.2026.pdf",
-    "notificationLink": "https://seepz.gov.in/uploads/17961264356b0eb6e359e48_Vacancy%20Circular%20dated%2020.11.2026.pdf",
-    "applyOnlineLink": "https://seepz.gov.in/uploads/17961264356b0eb6e359e48_Vacancy%20Circular%20dated%2020.11.2026.pdf",
-    "state": "Delhi",
-    "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-delhi university-technical-assistant-laboratory-assistant-amp-more",
@@ -5180,7 +5200,7 @@
     "applyOnlineLink": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-burari hospital-senior-resident",
@@ -5197,7 +5217,7 @@
     "applyOnlineLink": "https://burari.delhi.gov.in/sites/default/files/burari/universal/bh_resident_advt_18_sr_12_2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-icar-nbpgr-senior-research-fellow-srf-research-associate-ra-",
@@ -5214,7 +5234,7 @@
     "applyOnlineLink": "https://nbpgr.org.in/nbpgr2023/wp-content/uploads/2026/12/1_Advertisement_RA-and-SRF_Nov-2026-website-1.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncrb-joint-assistant-director",
@@ -5231,7 +5251,7 @@
     "applyOnlineLink": "https://www.ncrb.mha.gov.in/uploads/files/1JAD-NCRB18112026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-icar-niap-multi-tasking-staff-upper-division-clerk-udc-",
@@ -5248,7 +5268,7 @@
     "applyOnlineLink": "https://ncap.res.in/pdf/announcement/vacancy/Advertisement-for-the-post-of-UDC-(On-Deputation)-and-MTS-(Inter-Institutional-Transfer)-at-ICAR-NIAP-New-Delhi.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-iiit delhi-assistant-professor",
@@ -5265,7 +5285,7 @@
     "applyOnlineLink": "https://www.iiitd.ac.in/sites/default/files/docs/positions/2026/Fac%20Rec%20Ad%20SSH(Eco)%20Nov%202026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-itpo-stenographer-assistant-amp-other-last-date-extende",
@@ -5282,7 +5302,7 @@
     "applyOnlineLink": "https://jobapply.in/itpo2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "General/OBC/EWS",
@@ -5363,70 +5383,6 @@
     ]
   },
   {
-    "id": "delhi-csir igib-technician-grade-ii",
-    "title": "CSIR IGIB Recruitment 2026 – Technician Grade II Posts",
-    "shortInfo": "CSIR IGIB has announced notification for Technician Grade II posts. Required qualification: SSC/10th Standard, ITI. Last date to apply: 20-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "08",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://www.igib.res.in",
-    "notificationLink": "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf",
-    "applyOnlineLink": "https://recruitment.igib.res.in/",
-    "state": "Delhi",
-    "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
-    "fees": [
-      {
-        "category": "General/OBC/EWS (Male)",
-        "fee": "Rs. 500/-"
-      },
-      {
-        "category": "SC/ST/PwBD/Women/Ex-Servicemen",
-        "fee": "Exempted"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Start Date for Online Application",
-        "date": "29/11/2026"
-      },
-      {
-        "event": "Last Date for Online Application & Fee Submission",
-        "date": "20/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Technician (1) [Gr. II (1)] – Refrigeration and Air Conditioning (RAC) [Post Code: T-0101]",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Technician (1) [Gr. II (1)] – Medical Lab Technician (MLT) [Post Code: T-0102]",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official website https://www.igib.res.in and navigate to “Opportunities → Permanent Position Open”.",
-      "Click on the “Apply Here” link provided under “Technician (1) [Gr. II (1)]-05/2026”.",
-      "Register online with your valid name, email address, and mobile number.",
-      "Log in using the User ID and Password received via email and fill out the application form completely.",
-      "Upload all required documents (photo, signature, educational certificates, caste/category certificates, experience certificates, NOC if applicable, etc.) as specified in the advertisement.",
-      "Pay the non-refundable application fee of Rs. 500/- (where applicable) through SBI Collect and upload the scanned e-receipt/challan with the application. SC/ST/PwBD/Women/Ex-Servicemen are exempted from fee payment.",
-      "Submit the application before 20-12-2026 at 05:00 PM. Ensure the application is not left in Draft Mode.",
-      "Take a printout of the submitted application for your records. Do NOT send a hard copy to CSIR-IGIB.",
-      "Candidates currently working in CSIR/Government Organisations/Autonomous Bodies/Statutory Bodies/Universities/PSUs must upload a No Objection Certificate (NOC) from their employer along with the online application."
-    ]
-  },
-  {
     "id": "delhi-drdo inmas-paid-internship",
     "title": "DRDO INMAS Recruitment 2026 – Paid Internship Posts",
     "shortInfo": "DRDO INMAS has announced notification for Paid Internship posts. Required qualification: Post-Graduate Internship (PI-PG), Under-Graduate Internship (PI-UG). Last date to apply: 30-12-26.",
@@ -5441,7 +5397,7 @@
     "applyOnlineLink": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtINMAS30112026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-tdsat-registrar-personal-assistant-or-stenographer-amp-m",
@@ -5458,7 +5414,7 @@
     "applyOnlineLink": "https://tdsat.gov.in/admin/news/uploads/vacancy%20circular30112026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-concor-general-manager-c-amp-o-e-6-senior-general-manager",
@@ -5475,7 +5431,7 @@
     "applyOnlineLink": "https://cms.concorindia.co.in:8000/uploads/cms/pdf/Ygoa5XCE1SRfmDi_CON_HR-eOF_062(14)_1_2019-CO_correspondence_1103994_2026_PA-AREA-II_30-11-2026_06-31-56pm.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aft-registrar",
@@ -5492,24 +5448,7 @@
     "applyOnlineLink": "https://aft.gov.in/public/upload_document/1796038442.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "delhi-trai-advisor-f-amp-ea-",
-    "title": "TRAI Recruitment 2026 – Advisor (F&amp;EA) Posts",
-    "shortInfo": "TRAI has announced notification for Advisor (F&amp;EA) posts. Required qualification: Any Bachelors Degree. Last date to apply: 20-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://trai.gov.in/sites/default/files/2026-11/Vacancy_30112026.pdf",
-    "notificationLink": "https://trai.gov.in/sites/default/files/2026-11/Vacancy_30112026.pdf",
-    "applyOnlineLink": "https://trai.gov.in/sites/default/files/2026-11/Vacancy_30112026.pdf",
-    "state": "Delhi",
-    "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cgpdtm-upper-division-clerk",
@@ -5526,7 +5465,7 @@
     "applyOnlineLink": "https://ipindia.gov.in/storage/uploads/others/2VQU1QIFO2Rk2fdTHOJsWdSoOlf8o6rdFXFpxA1H.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-npc-technical-assistant-technical-assistant-accounts-",
@@ -5543,7 +5482,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/npc-technical-assistant-recruitment-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "UR/OBC (NCL)/EWS (Male)",
@@ -5618,7 +5557,7 @@
     "applyOnlineLink": "https://www.meity.gov.in/static/uploads/2026/11/25f10c47770171bb6677b89ccc1eadf7.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-safema-inspector",
@@ -5635,7 +5574,7 @@
     "applyOnlineLink": "https://dor.gov.in/files/vacancy_documents/VC.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ggsgh-senior-resident",
@@ -5652,7 +5591,7 @@
     "applyOnlineLink": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wggsg_90.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncahp-consultant",
@@ -5669,7 +5608,7 @@
     "applyOnlineLink": "https://ncahp.abdm.gov.in/vacancy/Vacancy%20notice23-11-2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-tcil-data-scientist-cloud-solution-architect-amp-more",
@@ -5681,12 +5620,227 @@
     "district": "State Level",
     "vacancies": "27",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://www.tcil.net.in/docs/career/27112026.pdf",
-    "notificationLink": "https://www.tcil.net.in/docs/career/27112026.pdf",
-    "applyOnlineLink": "https://www.tcil.net.in/docs/career/27112026.pdf",
+    "officialWebsite": "https://tcil.net.in",
+    "notificationLink": "https://govtjobguru.in/jobs/tcil-vacancy-2026/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/tcil-vacancy-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "26/11/2026"
+      },
+      {
+        "event": "Last Date to Apply",
+        "date": "31/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "IT-01 – Cloud Services Implementation Engineer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-02 – Data Scientist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-03 – Senior Cloud Project and Services Consultant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-04 – Cloud Solution Architect",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-05 – Senior Technical Consultant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-06 – Cloud Security Consultant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-07 – AI Solutions Engineer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-08 – Cloud Services Implementation Engineer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-09 – BI Developer / Analyst",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-10 – Senior Engineer IT",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-11 – Cloud Integration Developer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-12 – System Administrator",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-13 – Cloud System Administrator",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-14 – Data Engineer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-15 – Enterprise Software Administrator",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-16 – Business Analyst",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-17 – Technical Analyst",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-18 – Cloud Services Implementation Engineer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-19 – BI Developer / Analyst",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-20 – Enterprise Software Administrator",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-21 – Data Engineer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-22 – Cloud System Administrator",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-23 – System Administrator",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-24 – Quality Control Analyst",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-25 – Business Analyst",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-26 – Quality Control Analyst",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "IT-27 – Quality Control Analyst",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Prepare your CV with particulars including marital status, availability, relevant qualifications, and work experience.",
+      "Gather supporting documents: letters of reference, academic certificates and diplomas, copy of passport (minimum 12 months validity from date of submission), and Kuwait Civil ID copy (if available).",
+      "Send your application to: kuwait.hr@tcil.net.in",
+      "Clearly mention the Job Code &amp; designation in the email subject line. Example: “IT-05 – Senior Technical Consultant”",
+      "Ensure all required documents are attached. Incomplete submissions will not be considered.",
+      "Last date to apply: 31st December 2026."
+    ]
   },
   {
     "id": "delhi-ugc-secretary",
@@ -5703,7 +5857,7 @@
     "applyOnlineLink": "https://www.ugc.gov.in/pdfnews/1954788_DETAILED-ADVT-SECRETARY_2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-i&amp;fc-assistant-engineer-mech-assistant-surveyor-of-work",
@@ -5720,7 +5874,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/ifc-assistant-engineer-recruitment-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "Fee",
@@ -5772,7 +5926,7 @@
     "applyOnlineLink": "https://recruitment.nhsrcindia.org/web/content/2991675?download=true",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-aiims delhi-project-research-scientist-ii",
@@ -5789,7 +5943,7 @@
     "applyOnlineLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/RPC-26-11-26.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-chti-administrative-officer",
@@ -5806,7 +5960,7 @@
     "applyOnlineLink": "https://chti.rajbhasha.gov.in/pdf/Admn-depu-Vacancy2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ddpmod-deputy-planning-officer",
@@ -5823,7 +5977,7 @@
     "applyOnlineLink": "https://www.ddpmod.gov.in/sites/default/files/d49112737c8d36b82aee9b3fe13758198d0b688597f7e5d5f117542443b1292e/f283344dcd603f038bf58e11efab44c9b1399af95f06ddb032f77c6f55cd0efd.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nada-executive-assistant",
@@ -5840,7 +5994,7 @@
     "applyOnlineLink": "https://nadaindia.yas.gov.in/api/media/serve/advt-ea-1795601966461-owr4i9.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncct-audit-officer-accounts-officer",
@@ -5857,7 +6011,7 @@
     "applyOnlineLink": "https://ncct.ac.in/images/newsletter/Advertisement%20for%20upload%20in%20the%20website%20211126.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dcpw-assistant-communication-officer-assistant-section-",
@@ -5874,7 +6028,7 @@
     "applyOnlineLink": "https://dcpw.mha.gov.in/public/upload/admin/cmsfiles/whatsnews/Circular_reg._filling_up_of_ASO_and_ACO_vacancies_in_DCPW_on_deputation_basis._whatsnews.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-bhel-supervisor-trainee",
@@ -5891,7 +6045,7 @@
     "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "UR/EWS/OBC",
@@ -5987,7 +6141,7 @@
     "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "UR/EWS/OBC",
@@ -6090,7 +6244,7 @@
     "applyOnlineLink": "https://ndfdc.nic.in/writereaddata/NHFDC/Advertisement%20of%20various%20posts%20of%20NDFDC.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncsk-assistant-ldc-amp-more",
@@ -6107,7 +6261,7 @@
     "applyOnlineLink": "https://ncsk.nic.in/sites/default/files/advirtisement-11202026173705.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-sfio-assistant-director-deputy-director-amp-other",
@@ -6124,7 +6278,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/sfio-director-recruitment-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "Fee",
@@ -6272,7 +6426,7 @@
     "applyOnlineLink": "https://cec.nic.in/cec/sites/default/information/vacancy/Various_Post_Deputation_Basis.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ddp-planning-officer-land-systems-",
@@ -6289,7 +6443,7 @@
     "applyOnlineLink": "https://www.ddpmod.gov.in/sites/default/files/279686d00fe9654705af699bec21ae6ae0f2218387f7213bb416d17e96e19e3a/ccc18862de67a13eb79d3143bfce9fad435e69045f9d9671f26c2a437a6d410e.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncct-accounts-officer-audit-officer",
@@ -6306,7 +6460,7 @@
     "applyOnlineLink": "https://ncct.ac.in/images/newsletter/Advertisement%20for%20upload%20in%20the%20website%20211126.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-csir-driver-mts-more",
@@ -6323,7 +6477,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/csir-mts-recruitment-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "General/OBC/EWS (Male Candidates)",
@@ -6414,7 +6568,7 @@
     "applyOnlineLink": "https://aft.gov.in/public/upload_document/1795152040.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cacp-member-secretary",
@@ -6431,7 +6585,7 @@
     "applyOnlineLink": "https://cacp.da.gov.in/Document/HindiReports/BP-50M45_20261119_182356_20261119160637810.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dgt-director-of-training-women-training-",
@@ -6448,7 +6602,7 @@
     "applyOnlineLink": "http://dgt.gov.in/sites/default/files/2026-11/advertisement_0.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dafw-member-secretary",
@@ -6465,7 +6619,7 @@
     "applyOnlineLink": "https://cacp.da.gov.in/Document/EnglishReports/BP-50M45_20261119_182309_20261119160637808.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cic-registrar",
@@ -6482,7 +6636,7 @@
     "applyOnlineLink": "https://cic.gov.in/sites/default/files/2026-06/AdvertCircular.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-dahd-senior-dairy-engineer",
@@ -6499,7 +6653,7 @@
     "applyOnlineLink": "https://www.dahd.gov.in/static/uploads/2026/11/fd6c4ffb5c61d985e414b6b88e9233f8.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-nada-administrative-assistant",
@@ -6516,7 +6670,7 @@
     "applyOnlineLink": "https://nadaindia.yas.gov.in/api/media/serve/image-218-1794998468126-3gjg6g.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-slusi-senior-system-analyst",
@@ -6533,7 +6687,7 @@
     "applyOnlineLink": "https://slusi.da.gov.in/vacancy/SystemAnalyst.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncb-assistant-director-cyber-",
@@ -6550,24 +6704,24 @@
     "applyOnlineLink": "https://csharyana.gov.in/wp-content/uploads/2026/11/Assistant-Director-Cyber.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ssc-grade-c-stenographer-last-date-extended-",
     "title": "SSC Recruitment 2026 – Grade C Stenographer (Last Date Extended) Posts",
-    "shortInfo": "SSC has announced notification for Grade C Stenographer (Last Date Extended) posts. Required qualification: Stenographer Grade 'D', Computer literacy. Last date to apply: 22-12-26.",
+    "shortInfo": "SSC has announced notification for Grade C Stenographer (Last Date Extended) posts. Required qualification: Stenographer Grade 'D', Computer literacy. Last date to apply: 31-12-26.",
     "category": "Others",
     "categoryIcon": "🏢",
     "categoryMarathi": "Others",
     "district": "State Level",
     "vacancies": "320",
-    "lastDate": "22-12-26",
+    "lastDate": "31-12-26",
     "officialWebsite": "https://ssc.gov.in",
     "notificationLink": "https://govtjobguru.in/jobs/ssc-stenographer-grade-c-recruitment-2026/",
     "applyOnlineLink": "https://ssc.gov.in/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "Fee",
@@ -6581,15 +6735,15 @@
       },
       {
         "event": "Last Date for Online Application Submission (Extended Upto)",
-        "date": "22/12/2026"
+        "date": "31/12/2026"
       },
       {
         "event": "Last Date for Receipt of Printed Application (General) (Extended Upto)",
-        "date": "05/01/2027"
+        "date": "14/01/2027"
       },
       {
         "event": "Last Date for Receipt of Printed Application (Abroad/A&N/Lakshadweep) (Extended Upto)",
-        "date": "12/01/2027"
+        "date": "21/01/2027"
       },
       {
         "event": "Computer Based Examination (Feb-Mar, 2027)",
@@ -6663,7 +6817,7 @@
     "applyOnlineLink": "https://ncdc.mohfw.gov.in/uploads/vacancies/1794981012_ilovepdf_merged%20(1).pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-sai-medical-officer",
@@ -6680,7 +6834,7 @@
     "applyOnlineLink": "https://sportsauthorityofindia.nic.in/sai_new/public/assets/uploads/jobs/aae81279-a8b5-4b78-9a8a-df55eabb0f53.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-depwd-director",
@@ -6697,7 +6851,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2026/08/20260825120249344.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-iit delhi-professor-associate-professor",
@@ -6714,7 +6868,7 @@
     "applyOnlineLink": "https://home.iitd.ac.in/jobs-iitd/uploads/Rolling-Advt.IITD-2026-PROF-2_w.e.f.%2016.11.2026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-uidai-accountant",
@@ -6731,7 +6885,7 @@
     "applyOnlineLink": "https://career.uidai.gov.in/en/opportunities",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-csir-npl-multi-tasking-staff",
@@ -6748,7 +6902,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/csir-npl-mts-recruitment-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "General/OBC",
@@ -6782,23 +6936,6 @@
     ]
   },
   {
-    "id": "delhi-central administrative tribunal-administrative-member",
-    "title": "Central Administrative Tribunal Recruitment 2026 – Administrative Member Posts",
-    "shortInfo": "Central Administrative Tribunal has announced notification for Administrative Member posts. Required qualification: . Last date to apply: 20-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "4",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://gad.cg.gov.in/statecirculars/Criculars/Scan-file-2000-2002/year2026/202600516_001.pdf",
-    "notificationLink": "https://gad.cg.gov.in/statecirculars/Criculars/Scan-file-2000-2002/year2026/202600516_001.pdf",
-    "applyOnlineLink": "https://gad.cg.gov.in/statecirculars/Criculars/Scan-file-2000-2002/year2026/202600516_001.pdf",
-    "state": "Delhi",
-    "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
-  },
-  {
     "id": "delhi-ncst-assistant-director",
     "title": "NCST Recruitment 2026 – Assistant Director Posts",
     "shortInfo": "NCST has announced notification for Assistant Director posts. Required qualification: M.Sc, B.Tech / B.E. Last date to apply: 11-01-27.",
@@ -6813,7 +6950,7 @@
     "applyOnlineLink": "https://gad.cg.gov.in/statecirculars/Criculars/Scan-file-2000-2002/year2026/202600515_001.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncst-deputy-director",
@@ -6830,7 +6967,7 @@
     "applyOnlineLink": "https://gad.cg.gov.in/statecirculars/Criculars/Scan-file-2000-2002/year2026/202600514_001.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncmei-mts-reader-upper-division-clerk",
@@ -6847,7 +6984,7 @@
     "applyOnlineLink": "https://csharyana.gov.in/wp-content/uploads/2026/11/NCMEI.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ministry of defence-foreign-language-examiner",
@@ -6864,7 +7001,7 @@
     "applyOnlineLink": "https://caomod.gov.in/storage/circulars/en/Ty3lI49YFqjippST4q3y.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-gstat-judicial-member-technical-member-centre-",
@@ -6881,7 +7018,7 @@
     "applyOnlineLink": "https://dor.gov.in/files/inline-documents/member.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-department of official language-administrative-officer",
@@ -6898,7 +7035,7 @@
     "applyOnlineLink": "https://csharyana.gov.in/wp-content/uploads/2026/11/Hindi-Trainig.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cdsco-joint-drugs-controller-more-additional-drugs-contr",
@@ -6915,7 +7052,7 @@
     "applyOnlineLink": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/vacancy-circular.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ccrh-director-general",
@@ -6932,58 +7069,7 @@
     "applyOnlineLink": "https://ayush.gov.in/assets/pdf/careers/document-07112026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "delhi-mohfw-deputy-director-administration-",
-    "title": "MoHFW Recruitment 2026 – Deputy Director (Administration) Posts",
-    "shortInfo": "MoHFW has announced notification for Deputy Director (Administration) posts. Required qualification: Other. Last date to apply: 20-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://drive.usercontent.google.com/download?id=17uhddTMbjD-H-K5giphHJVB2mRkj0gS3&#038;export=download",
-    "notificationLink": "https://drive.usercontent.google.com/download?id=17uhddTMbjD-H-K5giphHJVB2mRkj0gS3&#038;export=download",
-    "applyOnlineLink": "https://drive.usercontent.google.com/download?id=17uhddTMbjD-H-K5giphHJVB2mRkj0gS3&#038;export=download",
-    "state": "Delhi",
-    "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "delhi-dopt-administrative-member",
-    "title": "DoPT Recruitment 2026 – Administrative Member Posts",
-    "shortInfo": "DoPT has announced notification for Administrative Member posts. Required qualification: Graduate. Last date to apply: 20-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "4",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://documents.doptcirculars.nic.in/D2/D02adm/Vacancy_circular_AM_2026YGYvE.pdf",
-    "notificationLink": "https://documents.doptcirculars.nic.in/D2/D02adm/Vacancy_circular_AM_2026YGYvE.pdf",
-    "applyOnlineLink": "https://documents.doptcirculars.nic.in/D2/D02adm/Vacancy_circular_AM_2026YGYvE.pdf",
-    "state": "Delhi",
-    "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "delhi-ministry of culture-director-general",
-    "title": "Ministry of Culture Recruitment 2026 – Director General Posts",
-    "shortInfo": "Ministry of Culture has announced notification for Director General posts. Required qualification: Post Graduate. Last date to apply: 20-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "20-12-26",
-    "officialWebsite": "https://culture.gov.in/files/vacancies_documents/Filling_up_of_the_post_of_Director_General_in_NGMA.pdf",
-    "notificationLink": "https://culture.gov.in/files/vacancies_documents/Filling_up_of_the_post_of_Director_General_in_NGMA.pdf",
-    "applyOnlineLink": "https://culture.gov.in/files/vacancies_documents/Filling_up_of_the_post_of_Director_General_in_NGMA.pdf",
-    "state": "Delhi",
-    "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-intelligence bureau-foreign-language-advisor",
@@ -7000,24 +7086,7 @@
     "applyOnlineLink": "https://xn--i1b5bzbybhfo5c8b4bxh.xn--11b7cb3a6a.xn--h2brj9c/files/vacancies_documents/Vacancy_04112026.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
-  },
-  {
-    "id": "delhi-nwda-director-general",
-    "title": "NWDA Recruitment 2026 – Director General Posts",
-    "shortInfo": "NWDA has announced notification for Director General posts. Required qualification: B.Tech / B.E, Graduate. Last date to apply: 19-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "19-12-26",
-    "officialWebsite": "https://www.jalshakti-dowr.gov.in/static/uploads/2026/11/eaae9db68fe697eab65ade76e851fc92.pdf",
-    "notificationLink": "https://www.jalshakti-dowr.gov.in/static/uploads/2026/11/eaae9db68fe697eab65ade76e851fc92.pdf",
-    "applyOnlineLink": "https://www.jalshakti-dowr.gov.in/static/uploads/2026/11/eaae9db68fe697eab65ade76e851fc92.pdf",
-    "state": "Delhi",
-    "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cwc-chief-draughtsman",
@@ -7034,7 +7103,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/cwc-chief-draughtsman-recruitment-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [
       {
         "category": "Fee",
@@ -7200,7 +7269,7 @@
     "applyOnlineLink": "https://master-dopt.digifootprint.gov.in/static/uploads/2026/10/e11d93cecf8e43bb1008ee7df38252d1.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-ncm-principal-private-secretary",
@@ -7217,7 +7286,7 @@
     "applyOnlineLink": "https://seepz.gov.in/uploads/17931993556ae20cfb7497d_Circular%20Filling%20up%20of%20one%20(1)%20Post%20of%20Principal%20Private%20Secretary%20(PPS)%20in%20National%20Commission%20for%20Minitories%20on%20deputation%20basis%20-%20reg.pdf",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-wapcos-expert-engineer-and-more",
@@ -7234,7 +7303,7 @@
     "applyOnlineLink": "https://rep.wapcos.co.in/experts/invitations/e91da69a-0d80-443c-8136-41dbb037e882/notice/?view=1",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20"
+    "scrapedAt": "2026-12-21"
   },
   {
     "id": "delhi-cci-additional-director-general-office-manager-last-da",
@@ -7251,7 +7320,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/cci-director-general-recruitment-2026/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [],
     "dates": [
       {
@@ -7335,7 +7404,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/competition-commission-of-india-recruitment-2026-apply-for-12-director-office-manager-other-posts/",
     "state": "Delhi",
     "stateCode": "delhi",
-    "scrapedAt": "2026-12-20",
+    "scrapedAt": "2026-12-21",
     "fees": [],
     "dates": [
       {

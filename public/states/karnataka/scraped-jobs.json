@@ -145,12 +145,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-23"
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "karnataka-chikkaballapur district court-typist-peon-amp-more",
@@ -162,12 +207,91 @@
     "district": "State Level",
     "vacancies": "45",
     "lastDate": "19-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/chikkaballapur-district-court-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/chikkaballapur-district-court-recruitment-2026-27/",
+    "officialWebsite": "https://chikkaballapur.dcourts.gov.in",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec01e4a93f0332b2519177ed55741ea4/uploads/2026/12/2026121914.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/chikkaballapur-district-court-recruitment-2026-27/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-23"
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "General Category",
+        "fee": "Rs. 300"
+      },
+      {
+        "category": "Category-1, Category-2A, 2B, 3A, 3B, Scheduled Caste / Scheduled Tribe",
+        "fee": "Rs. 150"
+      },
+      {
+        "category": "Persons with Disabilities",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "09/12/2026"
+      },
+      {
+        "event": "Online Application Starts",
+        "date": "19/12/2026"
+      },
+      {
+        "event": "Last Date to Apply Online",
+        "date": "19/01/2027"
+      },
+      {
+        "event": "Last Date for Fee Payment",
+        "date": "22/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Stenographer Grade III",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Typist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Typist-Copyist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Process Server",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Peon",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Open the official recruitment link at https://chikkaballapur.dcourts.gov.in/online-recruitment/ and register or submit the application by 11:59 PM on 19 January 2027.",
+      "Submit one application for all categories and state in it the reservations you claim.",
+      "Enter a valid mobile number and email ID – both are mandatory.",
+      "Upload a recent colour photograph (5 cm height x 3.6 cm width, 50 kb, JPG format, white background, not signed on).",
+      "Upload your signature in black ballpoint pen on white paper (2.5 cm height x 7.5 cm width, 26 kb, JPG format).",
+      "Upload a clear scan of the SSLC (or equivalent) marks card issued by the Karnataka Secondary Education Examination Board in PDF format.",
+      "Fill in all required details accurately and pay the prescribed application fee through the court website via State Bank of India’s State Bank Collect (e-Payment, net banking, credit card, debit card, or UPI ID) by 22 January 2027.",
+      "Download the filled application and the fee payment copy, retain them until the recruitment process ends, and produce them at the qualifying test/interview."
+    ]
   },
   {
     "id": "karnataka-jncasr-summer-research-fellow",
@@ -196,12 +320,70 @@
     "district": "State Level",
     "vacancies": "194",
     "lastDate": "08-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/udupi-zilla-panchayat-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/udupi-zilla-panchayat-recruitment-2026/",
+    "officialWebsite": "https://udupi.nic.in",
+    "notificationLink": "https://drive.google.com/file/d/1NUDzFQWDbY4j78pjKs-OJAPFu1a5tu2v/view?pli=1",
     "applyOnlineLink": "https://govtjobguru.in/jobs/udupi-zilla-panchayat-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-23"
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "16/12/2026"
+      },
+      {
+        "event": "Start Date for Submitting Applications",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date to Apply",
+        "date": "08/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Bill Collector (Karavasuligara)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk cum Data Entry Operator",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Water Operator (Pump Operator)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Cleaner (Swachhata Kelasagara)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Read the instructions and eligibility conditions in the official notification carefully before filling in the application.",
+      "Find the Gram Panchayat where you reside and the post vacant there in Section 3 of the notice.",
+      "Obtain the residence certificate from the concerned Tahsildar by the last date for applications.",
+      "Fill in the application form as per the prescribed format.",
+      "Attach required documents: Residence certificate from Tahsildar, Pass certificate of PUC or SSLC (or equivalent), and Computer training certificate (3 months for Bill Collector; 6 months for Clerk cum Data Entry Operator).",
+      "Submit the filled application to the concerned Gram Panchayat office in person or by post between 21 December 2026 and 08 January 2027."
+    ]
   },
   {
     "id": "karnataka-kea-assistant-agriculture-officer-agriculture-officer",
@@ -213,12 +395,99 @@
     "district": "State Level",
     "vacancies": "1082",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kea-rpc-ao-aao-recruitment-2026kea-recruitment-2026-apply-online-for-1082-agriculture-officer-assistant-posts/",
-    "notificationLink": "https://govtjobguru.in/jobs/kea-rpc-ao-aao-recruitment-2026kea-recruitment-2026-apply-online-for-1082-agriculture-officer-assistant-posts/",
+    "officialWebsite": "https://cetonline.karnataka.gov.in/kea/",
+    "notificationLink": "https://cetonline.karnataka.gov.in/keawebentry456/agrirpc2026/RPCNotificatioAOAAO17122026kannada.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/kea-rpc-ao-aao-recruitment-2026kea-recruitment-2026-apply-online-for-1082-agriculture-officer-assistant-posts/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-23"
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "General Merit and other categories (Category 2A / 2B / 3A / 3B)",
+        "fee": "Rs. 750/- (Rs. 500 application fee + Rs. 250 processing fee)"
+      },
+      {
+        "category": "SC / ST / Category-1 / Ex-serviceman / Third gender",
+        "fee": "Rs. 500/- (Rs. 250 application fee + Rs. 250 processing fee)"
+      },
+      {
+        "category": "Persons with disabilities (more than 40% disability)",
+        "fee": "Rs. 250/- (processing fee only)"
+      },
+      {
+        "category": "Each additional post of the same exam and syllabus",
+        "fee": "Rs. 100/- per additional post"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Revised Notification Date",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Last Date for Online Application",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Last Date for Fee Payment",
+        "date": "01/01/2027"
+      },
+      {
+        "event": "Paper-1 Exam Date",
+        "date": "24/01/2027"
+      },
+      {
+        "event": "Paper-2 Exam Date",
+        "date": "24/01/2027"
+      },
+      {
+        "event": "Kannada Language Test Date",
+        "date": "25/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Agriculture Officer (85%)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Agriculture Officer (15%)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Agriculture Officer (85%)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Agriculture Officer (15%)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Open the KEA website https://cetonline.karnataka.gov.in/kea/ and select the link given for this recruitment.",
+      "Fill in the online application. Candidates for both 85% posts, or both 15% posts, use one application and select the posts.",
+      "Enter the correct RD number of each reservation certificate claimed.",
+      "Upload a recent photograph (JPEG, white background, 50KB to 200KB) and signature (JPEG).",
+      "Pay the fee online by 01.01.2027.",
+      "Keep a copy of the submitted application.",
+      "Note: No change or correction is allowed in any detail after the application is submitted."
+    ]
   },
   {
     "id": "karnataka-kea-assistant-agriculture-officer-agriculture-officer",
@@ -230,12 +499,95 @@
     "district": "State Level",
     "vacancies": "304",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kea-kk-ao-aao-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kea-kk-ao-aao-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/kea-kk-ao-aao-recruitment-2026/",
+    "officialWebsite": "https://cetonline.karnataka.gov.in/kea/",
+    "notificationLink": "https://cetonline.karnataka.gov.in/keawebentry456/agrikk2026/KKNotificatioAOAAO17122026kannada.pdf",
+    "applyOnlineLink": "https://cetonline.karnataka.gov.in/kea/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-23"
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "General Merit and other categories (Category-2A / 2B / 3A / 3B)",
+        "fee": "Rs. 750 (Rs. 500 application fee + Rs. 250 processing fee)"
+      },
+      {
+        "category": "SC / ST / Category-1 / Ex-servicemen / Third gender",
+        "fee": "Rs. 500 (Rs. 250 application fee + Rs. 250 processing fee)"
+      },
+      {
+        "category": "Persons with disabilities",
+        "fee": "Rs. 250 (processing fee only)"
+      },
+      {
+        "category": "Each additional post of the same examination and syllabus",
+        "fee": "Rs. 100"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Revised Notification Date",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Online Application Last Date",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Last Date for Fee Payment",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Paper-1 and Paper-2 Examination",
+        "date": "23/01/2027"
+      },
+      {
+        "event": "Kannada Language Test",
+        "date": "25/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Agriculture Officer (85% share)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Agriculture Officer (15% share)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Agriculture Officer (85% share)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Agriculture Officer (15% share)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Open the KEA website https://cetonline.karnataka.gov.in/kea/ and select the recruitment link.",
+      "Fill in the online application; one application covers the 85% and 15% posts of both cadres.",
+      "Enter the correct RD number of each reservation certificate claimed.",
+      "Upload a recent JPEG photograph with white background (50KB to 200KB) and a JPEG signature.",
+      "Pay the fee online only, by 01-01-2027.",
+      "Keep a copy of the submitted application; no change is allowed after submission.",
+      "Apply on or before 31 December 2026."
+    ]
   },
   {
     "id": "karnataka-raichur university-guest-lecturer",
@@ -247,12 +599,237 @@
     "district": "State Level",
     "vacancies": "76",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/raichur-university-guest-lecturer-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/raichur-university-guest-lecturer-recruitment-2026/",
+    "officialWebsite": "https://raichuruniversity.ac.in",
+    "notificationLink": "https://raichuruniversity.ac.in/wp-content/uploads/2026/12/Guest-Lecture-2026-27-2027-28.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/raichur-university-guest-lecturer-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-23"
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "SC/ST/Category-1 Candidates",
+        "fee": "Rs. 750"
+      },
+      {
+        "category": "General & Other Candidates",
+        "fee": "Rs. 1500"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Application Start Date",
+        "date": "16/12/2026"
+      },
+      {
+        "event": "Last Date to Apply",
+        "date": "31/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Kannada (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "English (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Economics (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Economics (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "History (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "History (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Political Science (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sociology (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sociology (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Social Work (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Social Work (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Women's Studies (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Journalism & Mass Communication (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Journalism & Mass Communication (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Library & Information Science (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Chemistry (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Chemistry (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Computer Science (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Computer Science (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Mathematics (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physics (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physics (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Botany (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Zoology (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Microbiology (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Commerce (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Urdu (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sports Department (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Download the prescribed application form from the university official website: https://raichuruniversity.ac.in",
+      "Fill in the application form completely.",
+      "Attach self-attested copies of caste certificate and all relevant documents.",
+      "Pay the application fee via the online payment link on the university website or by depositing in the State Bank of India account No: 39874172159 (IFSC Code: SBIN0064955) and attach the receipt copy.",
+      "Submit the filled application along with fee receipt and documents to the Heads of concerned Departments, Adikavi Maharshi Valmiki University, Krishna Tunga Campus, Mantralaya Road, Yaragera 584133, Raichur, Karnataka in person or by registered post (courier service not accepted) on or before 31.12.2026."
+    ]
   },
   {
     "id": "karnataka-district urban development cell, dakshina kannada-poura-karmika",

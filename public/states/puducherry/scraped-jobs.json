@@ -26,12 +26,346 @@
     "district": "State Level",
     "vacancies": "90",
     "lastDate": "04-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/jipmer-senior-resident-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/jipmer-senior-resident-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/jipmer-senior-resident-2026/",
+    "officialWebsite": "https://jipmer.edu.in/",
+    "notificationLink": "https://jipmer.edu.in/sites/default/files/Rolling%20Advertisement%20DECEMBER%20-%202026.pdf",
+    "applyOnlineLink": "https://jipmer.edu.in/announcement/rolling-advertisement-recruitment-senior-resident-regular-basis-tenure-december-2026",
     "state": "Puducherry",
     "stateCode": "puducherry",
-    "scrapedAt": "2026-12-23"
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "General (UR) / OBC (NCL) / EWS",
+        "fee": "Rs. 500"
+      },
+      {
+        "category": "SC / ST",
+        "fee": "Rs. 250"
+      },
+      {
+        "category": "Persons with Disabilities (PwDs)",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Registration Opens",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Online Registration Closes",
+        "date": "04/01/2027"
+      },
+      {
+        "event": "Written Test (Day 1)",
+        "date": "06/01/2027"
+      },
+      {
+        "event": "Written Test (Day 2)",
+        "date": "07/01/2027"
+      },
+      {
+        "event": "Written Test (Day 3)",
+        "date": "08/01/2027"
+      },
+      {
+        "event": "Interview (Day 1)",
+        "date": "06/01/2027"
+      },
+      {
+        "event": "Interview (Day 2)",
+        "date": "07/01/2027"
+      },
+      {
+        "event": "Interview (Day 3)",
+        "date": "08/01/2027"
+      },
+      {
+        "event": "Crucial Date for Eligibility",
+        "date": "28/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Senior Resident – Anaesthesiology & Critical Care (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Anaesthesiology & Critical Care (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Anatomy (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Anatomy (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Biochemistry (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – CTVS (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Dentistry – Oral Maxillofacial & Surgery (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Dermatology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Emergency Medicine (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – ENT (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Forensic Medicine & Toxicology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – General Medicine (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – General Medicine (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – General Surgery (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – General Surgery (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Geriatric Medicine (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Hospital Administration (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Microbiology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Microbiology (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Nuclear Medicine (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Obstetrics & Gynaecology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Obstetrics & Gynaecology (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Ophthalmology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Orthopaedics (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Pathology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Physical Medicine & Rehabilitation (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Paediatrics (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Paediatrics (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Pharmacology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Pharmacology (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Physiology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Physiology (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Psychiatry (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Pulmonary Medicine (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Preventive and Social Medicine (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Radiation Oncology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Radiodiagnosis (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Radiodiagnosis (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the JIPMER website: www.jipmer.edu.in",
+      "Navigate to the link “RECRUITMENT TO THE POST OF SENIOR RESIDENT ON REGULAR (TENURE) BASIS AT JIPMER, PUDUCHERRY &amp; JIPMER, KARAIKAL – DECEMBER 2026”.",
+      "Read the Advertisement in detail and instructions carefully.",
+      "Click the Google Form link and start the registration process.",
+      "Fill in all candidate details accurately. Ensure FULL NAME matches Govt. Photo ID and undergraduate Degree Certificate.",
+      "Upload required documents (photograph, signature, certificates) in JPEG/JPG/PDF format, each within 1 MB.",
+      "Photograph specifications: 30mm width × 45mm height, with placard showing candidate name and date of photograph.",
+      "Signature specifications: 80mm width × 35mm height on plain white sheet with black ball point pen.",
+      "Make online payment through SBI Collect: Go to www.jipmer.edu.in → Click Online Payment → SBI Collect Page → Select RESIDENT RECRUITMENT FEE → Fill details → Submit and pay.",
+      "Save the payment receipt and upload it along with required documents in the Google Form.",
+      "Applicants wishing to apply for both JIPMER Puducherry and JIPMER Karaikal must fill separate Google Forms with separate application fees.",
+      "Submit the application on or before 04/01/2027, 04:30 PM."
+    ]
   },
   {
     "id": "puducherry-pondicherry university-project-associate-i",

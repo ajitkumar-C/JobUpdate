@@ -886,12 +886,225 @@
     "district": "State Level",
     "vacancies": "1181",
     "lastDate": "22-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/ccl-apprentice-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/ccl-apprentice-recruitment-2026/",
+    "officialWebsite": "https://www.centralcoalfields.in",
+    "notificationLink": "https://www.centralcoalfields.in/ccl/dp_val.php?file=MTQwMzE1MzUzMC5wZGY=&token=afa6847eeb6c97a7a28dc2119710edc0c01795e4f238cf4e6ec94835996f8336&yer=MjAyNi0yMDI3",
     "applyOnlineLink": "https://govtjobguru.in/jobs/ccl-apprentice-recruitment-2026/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-23"
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "30/11/2026"
+      },
+      {
+        "event": "Vacancy Upload on NAPS Portal",
+        "date": "02/12/2026"
+      },
+      {
+        "event": "Last Date to Apply",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Selection Process Start Date",
+        "date": "23/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Electrician (Trade Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Fitter (Trade Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Mechanic Diesel (Trade Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Welder (Trade Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Computer Operator & Programming Assistant - COPA (Trade Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Legal Analyst (Trade Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Health Sanitary Inspector (Trade Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Plumber (Trade Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Medical Laboratory Technician - Pathology (Fresher Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Medical Laboratory Technician - Radiology (Fresher Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Medical Laboratory Technician - Cardiology (Fresher Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Medical Laboratory Technician - Physiotherapy (Fresher Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pre Hospital Trauma Assistant (Fresher Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Surveyor (Fresher Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Wireman (Fresher Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Multimedia & Webpage Designer (Fresher Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Mechanic Repair & Maintenance of Vehicle (Fresher Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Mechanic Earth Moving Machinery (Fresher Apprentice - NAPS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician Apprentice Diploma - Mining Engineering (NATS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician Apprentice Diploma - Non-Mining Engineering (NATS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentice - Mining Engineering (NATS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentice - Non-Mining Engineering (NATS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentice - Non-Mining Non-Engineering B.Com. (NATS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentice - Non-Mining Non-Engineering BBA/BCA (NATS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentice - Non-Mining Non-Engineering Medical Nursing (NATS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Interested NAPS candidates should apply through the NAPS portal at www.apprenticeshipindia.gov.in and NATS candidates through https://nats.education.gov.in/.",
+      "Click on the ‘Register’ tab on the website to register as an apprentice. After online registration, the applicant will receive a registration number via automated email.",
+      "For NAPS: After online registration, go to the ‘Apprentice Opportunity’ tab section and select Central Coalfields Limited (E02182000001) before 22.12.2026 and apply for the relevant trade.",
+      "For NATS: After online registration, select CENTRAL COALFIELDS LIMITED establishment and apply.",
+      "Vacancies for various trades will be uploaded by CCL on the NAPS portal (https://www.apprenticeshipindia.gov.in/) on 02.12.2026.",
+      "Only applications submitted on the NAPS portal before 22.12.2026 will be considered.",
+      "Applications received after the last date will not be considered.",
+      "Please complete your KYC (E-KYC, Bank details, PAN, Aadhar Verification) on the NAPS portal before applying.",
+      "If you have already applied for CCL vacancies before the advertisement, those applications will not be considered.",
+      "Please check your application before final submission."
+    ]
   },
   {
     "id": "jharkhand-atma latehar-assistant-technical-manager-atm-block-technical-ma",
@@ -937,12 +1150,141 @@
     "district": "State Level",
     "vacancies": "75",
     "lastDate": "30-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/svnirtar-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/svnirtar-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/svnirtar-recruitment-2026/",
+    "officialWebsite": "https://svnirtar.nic.in",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ee8fe9093fbbb687bef15a38facc44d2/uploads/2026/11/202611301356947385.pdf",
+    "applyOnlineLink": "https://recruitment.svnirtar.in/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-23"
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "General/OBC/EWS",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "SC/ST",
+        "fee": "Rs. 250/-"
+      },
+      {
+        "category": "PwD",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "30/11/2026"
+      },
+      {
+        "event": "Online Application Link Activation",
+        "date": "01/12/2026"
+      },
+      {
+        "event": "Last Date for Online Application",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Last Date for Receipt of Hard Copy",
+        "date": "14/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Clinical Psychologist / Rehabilitation Psychologist (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Occupational Therapist (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Audiologist and Speech Language Pathologist - ASLP (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Early Interventionist (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Special Educator (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physiotherapist (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Nurse (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Social Worker (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Activity Teacher (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Trained Caregivers (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Data Entry Operator (Consultant)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Aya/Cleaner (Outsourced)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website https://svnirtar.nic.in or https://recruitment.svnirtar.in.",
+      "The online application link will be activated on 01.12.2026 after 05:00 PM.",
+      "Fill in the online application form with all required details.",
+      "Pay the application fee online through the payment gateway available on the portal (General/OBC/EWS: Rs.500/-; SC/ST: Rs.250/-; PwD: Exempted).",
+      "Upload all required documents.",
+      "Submit the online application before 30.12.2026.",
+      "Take a printout of the online generated application and send the hard copy along with self-attested copies of relevant documents to: The Director, SVNIRTAR, Olatpur, Post: Bairoi, Dist.: Cuttack, Odisha, PIN: 754010 on or before 14.01.2027.",
+      "The envelope should be superscribed with “Application for the post of ………………………”.",
+      "Candidates applying for multiple posts must submit separate applications with separate fees for each post."
+    ]
   },
   {
     "id": "jharkhand-jharkhand finance department-additional-program-director-program-director",
@@ -971,12 +1313,91 @@
     "district": "State Level",
     "vacancies": "215",
     "lastDate": "28-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
+    "officialWebsite": "https://careers.bhel.in",
+    "notificationLink": "https://careers.bhel.in/et_st_2027/ST%20Detailed%20AD%202026.pdf",
+    "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-23"
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "UR/EWS/OBC",
+        "fee": "Rs. 600 (Exam Fee) + Rs. 400 + GST (Processing Fee) = Rs. 1072 Total"
+      },
+      {
+        "category": "SC/ST/PWD/Ex-Servicemen",
+        "fee": "NIL (Exam Fee) + Rs. 400 + GST (Processing Fee) = Rs. 472 Total"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening of Online Application",
+        "date": "25/11/2026"
+      },
+      {
+        "event": "Closing of Online Application",
+        "date": "28/12/2026"
+      },
+      {
+        "event": "Date of Examination",
+        "date": "27/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Supervisor Trainee (Mechanical)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (Electrical)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (Electronics)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (Civil)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (HR)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (Finance)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official BHEL Careers website at https://careers.bhel.in",
+      "Read the detailed instructions and eligibility criteria carefully before applying.",
+      "Register and fill in the Online Application Form with accurate personal, educational, and category details as per SSC/Matriculation Certificate.",
+      "Indicate preferences for Manufacturing Units or Power Sector Sites as applicable against vacancies in respective disciplines.",
+      "Upload required documents/photographs as specified.",
+      "Pay the applicable non-refundable Application Fee and Processing Fee online via Internet Banking/Debit Card/Credit Card.",
+      "Submit the application successfully and note the transaction/reference number for payment.",
+      "Candidates are advised to retain a valid e-mail ID active for at least one year for all future communications from BHEL.",
+      "No other mode of application will be entertained."
+    ]
   },
   {
     "id": "jharkhand-bhel-engineer-executive-trainee-2027",
@@ -988,12 +1409,98 @@
     "district": "State Level",
     "vacancies": "200",
     "lastDate": "28-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
+    "officialWebsite": "https://careers.bhel.in",
+    "notificationLink": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
+    "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-23"
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "UR/EWS/OBC",
+        "fee": "Rs. 1072 (Examination Fee Rs. 600 + Processing Fee Rs. 400 + GST)"
+      },
+      {
+        "category": "SC/ST/PWD/Ex-Servicemen",
+        "fee": "Rs. 472 (Processing Fee Rs. 400 + GST; Examination Fee NIL)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening of Online Application",
+        "date": "25/11/2026"
+      },
+      {
+        "event": "Closing of Online Application",
+        "date": "28/12/2026"
+      },
+      {
+        "event": "Date of Examination",
+        "date": "27/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Engineer Trainee – Mechanical",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer Trainee – Electrical",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer Trainee – Electronics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer Trainee – Civil",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Executive Trainee – HR",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Executive Trainee – Finance",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer Trainee – IT/CS",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official BHEL careers website: https://careers.bhel.in",
+      "Read the detailed instructions and eligibility criteria carefully before applying.",
+      "Register and fill in the Online Application Form with accurate personal, educational, and category details.",
+      "Indicate preferences for Manufacturing Units or Power Sector Sites as applicable against vacancies in respective disciplines.",
+      "Upload required documents as specified.",
+      "Pay the applicable non-refundable Application Fee and Processing Fee online via Internet Banking/Debit Card/Credit Card.",
+      "Submit the application form online. In case of multiple submissions, only the last submitted application will be considered.",
+      "Retain a copy of the submitted application and payment receipt for future reference.",
+      "Candidates are advised to keep their registered e-mail ID active for at least one year for important communications from BHEL."
+    ]
   },
   {
     "id": "jharkhand-jhalsa-permanent-lok-adalat-chairman",

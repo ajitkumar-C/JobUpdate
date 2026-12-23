@@ -145,12 +145,41 @@
     "district": "State Level",
     "vacancies": "44",
     "lastDate": "31-2-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kudumbashree-buds-teacher-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kudumbashree-buds-teacher-recruitment-2026/",
+    "officialWebsite": "https://kudumbashree.org",
+    "notificationLink": "https://www.kudumbashree.org/storage//files/djxqe_kudumbashree-buds-vacancy-notification.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/kudumbashree-buds-teacher-recruitment-2026/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-23"
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Last Date to Submit Application",
+        "date": "31/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Buds Teacher",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Obtain the prescribed application form (nishchitha form) from the concerned Kudumbashree District Mission office or official website.",
+      "Fill in the application form along with your biodata.",
+      "Attach copies of certificates proving your qualification and other required documents.",
+      "At the time of applying, choose the block where you want to be appointed. You will be considered only for the rank list of the block you choose.",
+      "Submit the completed application with all enclosures at the respective Kudumbashree District Mission office before 31 December 2026.",
+      "For further details regarding the prescribed form and submission mode (post or by hand), contact the concerned Kudumbashree District Mission office."
+    ]
   },
   {
     "id": "kerala-icar-cift-young-professional-ii",
@@ -230,12 +259,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-23"
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "kerala-kannur university-assistant-engineer-civil-",

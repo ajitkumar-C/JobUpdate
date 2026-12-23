@@ -1,5 +1,286 @@
 [
   {
+    "id": "bihar-aiims patna-senior-resident",
+    "title": "AIIMS Patna Recruitment 2026 – Senior Resident Posts",
+    "shortInfo": "AIIMS Patna has announced notification for Senior Resident posts. Required qualification: Postgraduate degree i.e. MD/MS/DNB/DM/M.Ch or equivalent. Last date to apply: 20-01-27.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "128",
+    "lastDate": "20-01-27",
+    "officialWebsite": "https://aiimspatna.org",
+    "notificationLink": "https://api.aiimspatna.edu.in/advertisement/SR-Non-Acad-Advt-2026_AIIMS%20Patna_11zon-21122026.pdf",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/aiims-patna-senior-resident-recruitment-2026-27/",
+    "state": "Bihar",
+    "stateCode": "bihar",
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "General/OBC Category",
+        "fee": "Rs. 1,500/- + transaction charges as applicable."
+      },
+      {
+        "category": "SC/ST/EWS Category",
+        "fee": "Rs. 1,200/- + transaction charges as applicable."
+      },
+      {
+        "category": "Ex-servicemen/Women/PwBD candidates",
+        "fee": "No Fee"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening of Online Form Filling",
+        "date": "26/12/2026"
+      },
+      {
+        "event": "Closing of Online Form Filling",
+        "date": "20/01/2027"
+      },
+      {
+        "event": "Cut-off Date for Eligibility",
+        "date": "28/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Senior Resident (Non-Academic) - Anaesthesiology, Pain Medicine & Critical Care",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Anatomy",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Biochemistry",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - C&FM",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Clinical Haematology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Dentistry",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Dermatology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Emergency Medicine",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - FMT",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - General Medicine",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - General Surgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Hospital Administration",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Microbiology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Nuclear Medicine",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Obstetrics & Gynaecology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Ophthalmology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Orthopaedics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Paediatrics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Pathology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Pharmacology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - PMR",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Psychiatry",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Radiodiagnosis",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Radiation Oncology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident (Non-Academic) - Transfusion Medicine and Blood Centre",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website of AIIMS Patna: https://aiimspatna.org",
+      "Find the Rolling Advertisement/2026/Phase-I notification for Senior Residents (Non-Academic).",
+      "Fill in the online application form with all required details.",
+      "Upload necessary documents including NOC certificate (if currently employed in Govt./Private institution).",
+      "Submit the online application form before 20/01/2027.",
+      "Applicants must fill in the online form to appear in the written test."
+    ]
+  },
+  {
+    "id": "bihar-aiims patna-associate-professor-professor-amp-more",
+    "title": "AIIMS Patna Recruitment 2026 – Associate Professor, Professor &amp; More Posts",
+    "shortInfo": "AIIMS Patna has announced notification for Associate Professor, Professor &amp; More posts. Required qualification: MS / MD, M.Ch, DM. Last date to apply: 05-02-27.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "42",
+    "lastDate": "05-02-27",
+    "officialWebsite": "https://api.aiimspatna.edu.in/advertisement/Medical%20Faculty%20Recruitment%20Advertisement%20Dated%2022122026.pdf",
+    "notificationLink": "https://api.aiimspatna.edu.in/advertisement/Medical%20Faculty%20Recruitment%20Advertisement%20Dated%2022122026.pdf",
+    "applyOnlineLink": "https://api.aiimspatna.edu.in/advertisement/Medical%20Faculty%20Recruitment%20Advertisement%20Dated%2022122026.pdf",
+    "state": "Bihar",
+    "stateCode": "bihar",
+    "scrapedAt": "2026-12-23"
+  },
+  {
+    "id": "bihar-bihar vidhan sabha secretariat-junior-secretariat-assistant",
+    "title": "Bihar Vidhan Sabha Secretariat Recruitment 2026 – Junior Secretariat Assistant Posts",
+    "shortInfo": "Bihar Vidhan Sabha Secretariat has announced notification for Junior Secretariat Assistant posts. Required qualification: 12th Pass. Last date to apply: 06-01-27.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "5",
+    "lastDate": "06-01-27",
+    "officialWebsite": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/limited%20exam/limit%20exam%20(2).pdf",
+    "notificationLink": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/limited%20exam/limit%20exam%20(2).pdf",
+    "applyOnlineLink": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/limited%20exam/limit%20exam%20(2).pdf",
+    "state": "Bihar",
+    "stateCode": "bihar",
+    "scrapedAt": "2026-12-23"
+  },
+  {
+    "id": "bihar-jamui district court-clerk-stenographer-peon",
+    "title": "Jamui District Court Recruitment 2026 – Clerk / Stenographer / Peon Posts",
+    "shortInfo": "Jamui District Court has announced notification for Clerk / Stenographer / Peon posts. Required qualification: Retired Staff. Last date to apply: 05-01-27.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "3",
+    "lastDate": "05-01-27",
+    "officialWebsite": "https://cdnbbsr.s3waas.gov.in/s3ec04de7f47e09c8e05e6021ababdf6bc/uploads/2026/11/2026112727.pdf",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec04de7f47e09c8e05e6021ababdf6bc/uploads/2026/11/2026112727.pdf",
+    "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec04de7f47e09c8e05e6021ababdf6bc/uploads/2026/11/2026112727.pdf",
+    "state": "Bihar",
+    "stateCode": "bihar",
+    "scrapedAt": "2026-12-23"
+  },
+  {
     "id": "bihar-sainik school nalanda-band-master-udc",
     "title": "Sainik School Nalanda Recruitment 2026 – Band Master, UDC Posts",
     "shortInfo": "Sainik School Nalanda has announced notification for Band Master, UDC posts. Required qualification: Graduate. Last date to apply: 09-01-27.",
@@ -14,7 +295,7 @@
     "applyOnlineLink": "http://www.sainikschoolnalanda.edu.in/wp-content/uploads/2025/vac/Notification.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-sheohar district court-clerk-stenographer-peon",
@@ -31,7 +312,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec0407211688a0869d995947a8fb11b2/uploads/2026/11/2026112895.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-bseidc-assistant-engineer-junior-engineer",
@@ -48,7 +329,7 @@
     "applyOnlineLink": "https://bseidc.bihar.gov.in/career-notices",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22",
+    "scrapedAt": "2026-12-23",
     "fees": [
       {
         "category": "All Candidates",
@@ -106,7 +387,7 @@
     "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22",
+    "scrapedAt": "2026-12-23",
     "fees": [
       {
         "category": "All Candidates",
@@ -168,7 +449,7 @@
     "applyOnlineLink": "https://biharscb.bank.in/public/uploads/careers/1797573910_0.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-bsbb-project-associate",
@@ -185,7 +466,7 @@
     "applyOnlineLink": "https://bsbb.bihar.gov.in/view/01MA4C7M8XYGDD6EY5T17XEMRK.01MA4C7MCET0T8JM3XJQ4XVV1E.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-district court, lakhisarai-clerk-stenographer-peon",
@@ -202,24 +483,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec05d8c9d05ec6e86d5bbad7a2f88a17/uploads/2026/12/2026120151.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
-  },
-  {
-    "id": "bihar-hbch&amp;rc muzaffarpur-medical-officer",
-    "title": "HBCH&amp;RC Muzaffarpur Recruitment 2026 – Medical Officer Posts",
-    "shortInfo": "HBCH&amp;RC Muzaffarpur has announced notification for Medical Officer posts. Required qualification: MBBS. Last date to apply: 21-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "21-12-26",
-    "officialWebsite": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2805",
-    "notificationLink": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2805",
-    "applyOnlineLink": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2805",
-    "state": "Bihar",
-    "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-hbch&amp;rc muzaffarpur-pantry-boy-butler",
@@ -236,7 +500,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2807",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-igims-senior-resident",
@@ -253,7 +517,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/igims-senior-resident-recruitment-2026-27/",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22",
+    "scrapedAt": "2026-12-23",
     "fees": [
       {
         "category": "UR / EWS / BC Candidates",
@@ -590,7 +854,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2808",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-supaul civil court-clerk-stenographer-amp-more",
@@ -607,7 +871,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec0551da85a3c3dfa1f360b48852b642/uploads/2026/11/2026112510.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-rites-site-engineer-individual-consultant",
@@ -624,7 +888,7 @@
     "applyOnlineLink": "https://www.rites.com/Upload/Career/Final_Advertiesment_(3)_pdf-2026-Dec-16-15-35-59.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-begusarai collectorate-creche-worker",
@@ -641,7 +905,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3f4be00279ee2e0a53eafdaa94a151e2c/uploads/2026/12/17974216309699.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-basu-young-professional-i",
@@ -658,7 +922,7 @@
     "applyOnlineLink": "https://basu.org.in/wp-content/uploads/2026/12/Advertisement-for-the-Post-of-Young-Professional.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-bsfcl-company-secretary",
@@ -675,7 +939,7 @@
     "applyOnlineLink": "http://sfc.bihar.gov.in/official/7317_12122_05_12_2026.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-igims-senior-resident",
@@ -692,7 +956,7 @@
     "applyOnlineLink": "https://www.igims.org/resources/uploads/TenderManagement/179731590963.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-rpcau-young-professional-ii-yp-ii-research-associate-ra-",
@@ -709,7 +973,7 @@
     "applyOnlineLink": "https://rpcau.ac.in/wp-content/uploads/2026/12/Advertisement-RA-YP-II.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-nit patna-temporary-faculty",
@@ -726,7 +990,7 @@
     "applyOnlineLink": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1796979371042-af9dbd97c08622f2.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-collectorate west champaran-gender-specialist",
@@ -743,7 +1007,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3c6e19e830859f2cb9f7c8f8cacb8d2a6/uploads/2026/12/17968967987533.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-patna high court-assistant-supervisor",
@@ -760,7 +1024,7 @@
     "applyOnlineLink": "https://patnahighcourt.gov.in/getfile/MTEzNDI=-ara--ak1--XWgWgPg=",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-biada-manager-draftsman-amp-more",
@@ -777,7 +1041,7 @@
     "applyOnlineLink": "https://biada1.bihar.gov.in/Recruitment.aspx",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22",
+    "scrapedAt": "2026-12-23",
     "fees": [
       {
         "category": "All Candidates",
@@ -918,7 +1182,7 @@
     "applyOnlineLink": "https://niperhajipur.ac.in/wp-content/uploads/2026/12/Recruitment_HTAIn-Hajipur-1.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-dcpu katihar-support-person",
@@ -935,7 +1199,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/dcpu-katihar-support-person-recruitment-2026/",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22",
+    "scrapedAt": "2026-12-23",
     "fees": [
       {
         "category": "Fee",
@@ -981,7 +1245,7 @@
     "applyOnlineLink": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-1oeckq.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-bpsc-culture-officer-bihar-art-district-art-amp-more",
@@ -998,7 +1262,7 @@
     "applyOnlineLink": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-262026-District-Art-Culture-Officer-Art-Culture-Dept_BPSC-20261207-h4xzt0.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-wcdc lakhisarai-office-assistant",
@@ -1015,7 +1279,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3d64a340bcb633f536d56e51874281454/uploads/2026/12/17966300253989.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-icar-iari-young-professional-1",
@@ -1032,24 +1296,7 @@
     "applyOnlineLink": "https://iari.res.in/files/jobs/Walk_in_Interview_yp_I_07122026.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
-  },
-  {
-    "id": "bihar-nalanda university-partnership-officer-administrative-assistant-amp-m",
-    "title": "Nalanda University Recruitment 2026 – Partnership Officer, Administrative Assistant &amp; More Posts",
-    "shortInfo": "Nalanda University has announced notification for Partnership Officer, Administrative Assistant &amp; More posts. Required qualification: PG, Graduate. Last date to apply: 21-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "4",
-    "lastDate": "21-12-26",
-    "officialWebsite": "https://nalandauniv.edu.in/wp-content/uploads/2026/12/Recruitment_Notice_Kautilya_Centre_Secretariat_Various_NT_Post-04.12.2026.pdf",
-    "notificationLink": "https://nalandauniv.edu.in/wp-content/uploads/2026/12/Recruitment_Notice_Kautilya_Centre_Secretariat_Various_NT_Post-04.12.2026.pdf",
-    "applyOnlineLink": "https://nalandauniv.edu.in/wp-content/uploads/2026/12/Recruitment_Notice_Kautilya_Centre_Secretariat_Various_NT_Post-04.12.2026.pdf",
-    "state": "Bihar",
-    "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-biada-executive-director-operations-executive-director-i",
@@ -1066,7 +1313,7 @@
     "applyOnlineLink": "https://biada1.bihar.gov.in/UploadFile/LatestNews/2026/Dec/05-Dec-2026/IMG_705aa1ae-b91e-4b74-9b5f-2904d71d044c.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-dm khagaria-public-distribution-system-dealer",
@@ -1083,7 +1330,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/dm-khagaria-public-distribution-system-dealer-recruitment-2026/",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22",
+    "scrapedAt": "2026-12-23",
     "fees": [
       {
         "category": "General/OBC/EWS",
@@ -1137,7 +1384,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/collectorate-khagaria-pds-dealer-recruitment-2026/",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22",
+    "scrapedAt": "2026-12-23",
     "fees": [
       {
         "category": "General/OBC/EWS",
@@ -1191,7 +1438,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s368ce199ec2c5517597ce0a4d89620f55/uploads/2026/12/17963772547098.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-sbc exports-scientific-officer",
@@ -1208,7 +1455,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=1BusUkQmEF2apFCDKOPekQ==",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-hbch&amp;rc-various-posts",
@@ -1225,7 +1472,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=XUeW/0KKBaneBXssMsE6Bw==",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-collectorate, sheikhpura-vikas-mitra",
@@ -1242,24 +1489,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s30bb4aec1710521c12ee76289d9440817/uploads/2026/11/17960211614653.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
-  },
-  {
-    "id": "bihar-bau-junior-research-fellow",
-    "title": "BAU Recruitment 2026 – Junior Research Fellow Posts",
-    "shortInfo": "BAU has announced notification for Junior Research Fellow posts. Required qualification: MS / MD. Last date to apply: 21-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "21-12-26",
-    "officialWebsite": "https://bausabour.ac.in/album/File128_11_202606_11_47PIMG1.pdf",
-    "notificationLink": "https://bausabour.ac.in/album/File128_11_202606_11_47PIMG1.pdf",
-    "applyOnlineLink": "https://bausabour.ac.in/album/File128_11_202606_11_47PIMG1.pdf",
-    "state": "Bihar",
-    "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-bpsc-assistant-professor",
@@ -1271,12 +1501,75 @@
     "district": "State Level",
     "vacancies": "12",
     "lastDate": "21-01-27",
-    "officialWebsite": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-23-252026-Associate-Professor-Phy-Math-Chem-in-EC_BPSC-20261127-8o94lb.pdf",
+    "officialWebsite": "https://www.bpsc.bihar.gov.in",
     "notificationLink": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-23-252026-Associate-Professor-Phy-Math-Chem-in-EC_BPSC-20261127-8o94lb.pdf",
-    "applyOnlineLink": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-23-252026-Associate-Professor-Phy-Math-Chem-in-EC_BPSC-20261127-8o94lb.pdf",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/bpsc-associate-professor-recruitment-2026/",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "Rs. 100/-"
+      },
+      {
+        "category": "Candidates without Aadhaar Number (Additional Biometric Fee)",
+        "fee": "Rs. 200/- (additional)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Payment Start Date",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Payment Last Date",
+        "date": "21/01/2027"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Online Application Last Date",
+        "date": "22/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Associate Professor - Physics (Advt. No. 23/2026)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Chemistry (Advt. No. 24/2026)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Mathematics (Advt. No. 25/2026)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official BPSC website: https://bpsconline.bihar.gov.in",
+      "Complete One Time Registration (OTR) if not already done by clicking ‘New User Registration’.",
+      "Login using your mobile number/email ID and password at https://bpsconline.bihar.gov.in/candidate/login",
+      "Complete Profile Creation in 6 steps: Personal Information, Address Information, Other Information, Qualification Information, Experience Information, and Upload Photo/Signature &amp; Profile Lock.",
+      "After profile lock, go to ‘New Application’ tab and select the relevant advertisement.",
+      "Pay the examination fee of Rs. 100/- (plus bank charges) online via SBI Payment Gateway. Candidates without Aadhaar number must pay an additional Rs. 200/- as Biometric fee.",
+      "After successful payment, click ‘Apply’ button for the advertisement and fill in the application form.",
+      "Submit the application form by clicking ‘Submit Application’ button.",
+      "Download and print two copies of the filled application from ‘My Account’ tab.",
+      "Keep all relevant certificates/documents safely for document verification/interview."
+    ]
   },
   {
     "id": "bihar-bpsc-assistant-state-architectural-auditor",
@@ -1293,7 +1586,7 @@
     "applyOnlineLink": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-5vos9t.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   },
   {
     "id": "bihar-bpsc-assistant-education-development-officer-aedo",
@@ -1310,7 +1603,7 @@
     "applyOnlineLink": "https://bpsconline.bihar.gov.in/candidate/login",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22",
+    "scrapedAt": "2026-12-23",
     "fees": [
       {
         "category": "All Candidates",
@@ -1376,7 +1669,7 @@
     "applyOnlineLink": "https://bpsconline.bihar.gov.in/candidate/login",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22",
+    "scrapedAt": "2026-12-23",
     "fees": [
       {
         "category": "All Candidates",
@@ -1475,7 +1768,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/dcpu-rohtas-support-person-recruitment-2026/",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22",
+    "scrapedAt": "2026-12-23",
     "fees": [
       {
         "category": "Fee",
@@ -1521,40 +1814,6 @@
     "applyOnlineLink": "https://www.ssgopalganj.in/Documents/vacancy/2027/Notifications.pdf",
     "state": "Bihar",
     "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
-  },
-  {
-    "id": "bihar-kaimur civil court-clerk-stenographer-amp-more",
-    "title": "Kaimur Civil Court Recruitment 2026 – Clerk, Stenographer &amp; More Posts",
-    "shortInfo": "Kaimur Civil Court has announced notification for Clerk, Stenographer &amp; More posts. Required qualification: Retired Staff. Last date to apply: 21-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "3",
-    "lastDate": "21-12-26",
-    "officialWebsite": "https://cdnbbsr.s3waas.gov.in/s3ec044fa91c19016cb1f807ea47b5a959/uploads/2026/11/2026112197.pdf",
-    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec044fa91c19016cb1f807ea47b5a959/uploads/2026/11/2026112197.pdf",
-    "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec044fa91c19016cb1f807ea47b5a959/uploads/2026/11/2026112197.pdf",
-    "state": "Bihar",
-    "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
-  },
-  {
-    "id": "bihar-civil court, sheikhpura-clerk-stenographer-amp-more",
-    "title": "Civil Court, Sheikhpura Recruitment 2026 – Clerk, Stenographer &amp; More Posts",
-    "shortInfo": "Civil Court, Sheikhpura has announced notification for Clerk, Stenographer &amp; More posts. Required qualification: Graduate. Last date to apply: 21-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "3",
-    "lastDate": "21-12-26",
-    "officialWebsite": "https://cdnbbsr.s3waas.gov.in/s3ec045421e013565f7f1afa0cfe8ad87a/uploads/2026/11/2026112118.pdf",
-    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec045421e013565f7f1afa0cfe8ad87a/uploads/2026/11/2026112118.pdf",
-    "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec045421e013565f7f1afa0cfe8ad87a/uploads/2026/11/2026112118.pdf",
-    "state": "Bihar",
-    "stateCode": "bihar",
-    "scrapedAt": "2026-12-22"
+    "scrapedAt": "2026-12-23"
   }
 ]

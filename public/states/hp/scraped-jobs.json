@@ -638,69 +638,12 @@
     "district": "State Level",
     "vacancies": "17",
     "lastDate": "15-01-27",
-    "officialWebsite": "https://hprca.hp.gov.in",
-    "notificationLink": "https://govtjobguru.in/wp-content/uploads/2026/12/HPRCA-Clerk-Recruitment-2026-27.pdf",
-    "applyOnlineLink": "https://hprca.hp.gov.in/login",
+    "officialWebsite": "https://govtjobguru.in/jobs/hprca-clerk-recruitment-2026-27/",
+    "notificationLink": "https://govtjobguru.in/jobs/hprca-clerk-recruitment-2026-27/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/hprca-clerk-recruitment-2026-27/",
     "state": "Himachal Pradesh",
     "stateCode": "hp",
-    "scrapedAt": "2026-12-24",
-    "fees": [
-      {
-        "category": "All Categories (Examination Fee + Processing Fee)",
-        "fee": "₹800/- (₹100/- Examination Fee + ₹700/- Processing Fee)"
-      },
-      {
-        "category": "Correction Fee",
-        "fee": "₹100/-"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Advertisement Date",
-        "date": "16/12/2026"
-      },
-      {
-        "event": "Opening Date for ORA Submission",
-        "date": "21/12/2026"
-      },
-      {
-        "event": "Closing Date for ORA Submission",
-        "date": "15/01/2027"
-      },
-      {
-        "event": "Correction Window Opens (approx.)",
-        "date": "19/01/2027"
-      },
-      {
-        "event": "Correction Window Closes (approx.)",
-        "date": "22/01/2027"
-      },
-      {
-        "event": "Last Date for Fresh Requisitions",
-        "date": "31/03/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Clerk LDR (Limited Direct Recruitment) - Secretariat Administration Department (Post Code: 26062)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Candidates must register on the One Time Registration (OTR) portal before filling the Online Recruitment Application (ORA).",
-      "Visit the official website of HPRCA at https://hprca.hp.gov.in.",
-      "Read all instructions carefully before filling up the ORA form.",
-      "Fill in all mandatory fields including Name, Father’s Name, Mother’s Name, and Date of Birth as per Matric Certificate.",
-      "Upload scanned passport size photograph (not older than 1 month) in JPG/JPEG/PNG format (Max 1 MB).",
-      "Upload scanned signature in JPG/JPEG/PNG format (Max 1 MB).",
-      "Pay the examination fee of ₹100/- and processing fee of ₹700/- (Total ₹800/-) through Online Payment Gateway using Credit Card/Debit Card/Net Banking.",
-      "Submit the ORA form before the closing date of 15.01.2027 till 11:59 PM.",
-      "A correction window shall be opened for 4 days after the closing date (correction fee: ₹100/-).",
-      "Download and print the application form and keep it for future reference along with original certificates and self-attested photocopies for document verification."
-    ]
+    "scrapedAt": "2026-12-24"
   },
   {
     "id": "hp-iit mandi-associate-professor-professor",

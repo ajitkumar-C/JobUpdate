@@ -1419,12 +1419,79 @@
     "district": "State Level",
     "vacancies": "29",
     "lastDate": "28-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/mcc-bank-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/mcc-bank-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/mcc-bank-recruitment-2026/",
+    "officialWebsite": "https://www.mcc.bank.in",
+    "notificationLink": "https://www.mcc.bank.in/forms/recruitment-rules.pdf",
+    "applyOnlineLink": "https://www.mcc.bank.in/career",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "SC/ST/Category-1 Candidates",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "General/Other Candidates",
+        "fee": "Rs. 1000/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Application Start Date",
+        "date": "11/12/2026"
+      },
+      {
+        "event": "Application Last Date",
+        "date": "28/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Senior Manager",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Manager",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Manager",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Download the application form from the bank’s official website: https://www.mcc.bank.in/career",
+      "Fill in the form completely with accurate details including date of birth, qualification, experience, and age relaxation information.",
+      "Attach self-attested copies of all required documents (passport-size photos, mark sheets, degree certificates, SSLC marks card, caste certificate if applicable, experience certificate).",
+      "Pay the application fee via Demand Draft (DD) drawn in favour of ‘Mangalore Catholic Co-operative Bank Ltd.’ from any commercial or cooperative bank.",
+      "Mention the name of the post applied for on the sealed envelope.",
+      "Submit the application in person or send by post/courier to: The General Manager, Mangalore Catholic Co-operative Bank Ltd., Administrative Office, 1st Floor, Hampankatta, Mangalore – 575001.",
+      "Applications must be submitted during banking hours (10:00 AM to 4:30 PM) excluding public bank holidays, from 11.12.2026 to 28.12.2026.",
+      "Candidates wishing to apply for more than one post must submit separate applications with separate fees for each post."
+    ]
   },
   {
     "id": "karnataka-aps belagavi-school-bus-driver",
@@ -1487,12 +1554,65 @@
     "district": "State Level",
     "vacancies": "28",
     "lastDate": "23-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/esic-kalaburagi-faculty-recruitment-2026/",
+    "officialWebsite": "https://www.esic.gov.in/recruitments",
     "notificationLink": "https://govtjobguru.in/jobs/esic-kalaburagi-faculty-recruitment-2026/",
     "applyOnlineLink": "https://govtjobguru.in/jobs/esic-kalaburagi-faculty-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "SC/ST/Female candidates",
+        "fee": "Nil"
+      },
+      {
+        "category": "All other categories",
+        "fee": "Rs. 300/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Document Verification (Registration)",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Personal Interview",
+        "date": "23/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidate can walk-in and register for document verification from 09:00 AM to 11:00 AM on 22-12-2026.",
+      "Fill the application form enclosed with the advertisement before the registration process.",
+      "Produce all original documents in respect of all parameters filled in the form during scrutiny on the day of Walk-in-Interview.",
+      "Bring all relevant original certificates and their self-attested photocopies (1 set), 2 copies of passport size photographs, and relevant certificates issued by the competent authority.",
+      "Submit a Demand Draft of Rs. 300/- (if applicable) in favour of ‘ESI Corporation’ payable at ‘Kalaburagi’ drawn on any scheduled bank along with the Application Form.",
+      "Candidates applying in OBC/SC/ST/EWS/PWD category must possess the certificate issued by competent authority, valid for appointment in Central Govt. Institutions, issued before the date of document verification.",
+      "On the day of Walk-in-Interview, candidates should produce No Objection Certificate (NOC) from present employer.",
+      "Report by 9 AM at the venue on scheduled dates."
+    ]
   },
   {
     "id": "karnataka-esic kalaburagi-senior-resident",
@@ -1607,11 +1727,48 @@
     "vacancies": "57",
     "lastDate": "30-12-26",
     "officialWebsite": "https://govtjobguru.in/jobs/kea-sericulture-group-c-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kea-sericulture-group-c-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/kea-sericulture-group-c-recruitment-2026/",
+    "notificationLink": "https://cetonline.karnataka.gov.in",
+    "applyOnlineLink": "https://cetonline.karnataka.gov.in",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "General / OBC / Category-2A / 2B / 3A / 3B",
+        "fee": "Rs. 750/-"
+      },
+      {
+        "category": "SC / ST / Category-1 / Ex-Servicemen / PH (Differently Abled)",
+        "fee": "Rs. 100/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Application Start Date",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Last Date for Online Application",
+        "date": "31/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Sericulture Group C (Various Posts)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official KEA website: https://cetonline.karnataka.gov.in/kea/",
+      "Register and fill in the online application form with accurate personal and educational details.",
+      "Upload recent photograph (JPEG, white background, 50KB–200KB) and signature (JPEG, 50KB–70KB).",
+      "Pay the application fee online through the prescribed payment mode.",
+      "Submit the application before 31.12.2026 (last date for online application).",
+      "Take a printout of the submitted application for future reference."
+    ]
   },
   {
     "id": "karnataka-bel-senior-assistant-engineer",
@@ -1623,12 +1780,65 @@
     "district": "State Level",
     "vacancies": "33",
     "lastDate": "29-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/bel-sr-assistant-engineer-jobs-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/bel-sr-assistant-engineer-jobs-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/bel-sr-assistant-engineer-jobs-2026/",
+    "officialWebsite": "https://bel-india.in",
+    "notificationLink": "https://bel-india.in/wp-content/uploads/2026/12/CS-FTE-Web-Advt-Final.pdf",
+    "applyOnlineLink": "https://jobapply.in/bel2026milcomsae/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "GEN/OBC(NCL)/EWS",
+        "fee": "Rs. 472/- (Rs. 400 + 18% GST)"
+      },
+      {
+        "category": "SC/ST/PwBD/Ex-Servicemen",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Commencement of Online Registration",
+        "date": "09/12/2026"
+      },
+      {
+        "event": "Last Date for Online Registration & Submission of Application",
+        "date": "29/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Senior Assistant Engineer (FT) - E-I Grade [IND01]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Engineer (FT) - E-I Grade [PBL01]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Engineer (FT) - E-I Grade [LKS01]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official BEL website at https://bel-india.in and click on the relevant advertisement link.",
+      "Register online and fill in all necessary fields in the online application form carefully.",
+      "Upload all required documents including SSLC/Matriculation Certificate, PUC/12th Marks Card, Degree Marks Cards, Provisional/Final Degree Certificate, Experience Certificates, Category/Disability/EWS certificates (if applicable), and SBI Fee Payment Receipt.",
+      "Pay the application fee of Rs. 472/- (Rs. 400 + 18% GST) through SBI Collect online mode (SC/ST/PwBD/Ex-servicemen are exempted).",
+      "Enter the SBI Collect Reference Number in the online application form.",
+      "Click ‘Submit’ to submit the application form. A filled-in copy will be sent to your registered email ID.",
+      "Print the application form and carry it along with 2 recent passport size colour photographs and all relevant original documents to the selection centre on the day of selection (date to be intimated later).",
+      "Last date for online registration and submission: 29.12.2026."
+    ]
   },
   {
     "id": "karnataka-iit dharwad-jr-project-assistant-project-engineer",
@@ -1657,12 +1867,58 @@
     "district": "State Level",
     "vacancies": "85",
     "lastDate": "24-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/gsvm-faculty-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/gsvm-faculty-recruitment-2026/",
+    "officialWebsite": "https://gsvmmedicalcollege.com/",
+    "notificationLink": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/Notice-no-294.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/gsvm-faculty-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notice Date",
+        "date": "08/12/2026"
+      },
+      {
+        "event": "Walk-in Interview",
+        "date": "11/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Appear for the walk-in interview on Friday, 11-12-2026 at Examination Hall-3, Medical College, Kanpur between 10:00 AM and 04:00 PM.",
+      "Bring all original certificates.",
+      "Bring one set of self-attested photocopies of educational/experience certificates, research papers, and Senior Residency or MET/BCBR certificate, along with biodata.",
+      "Bring a declaration that no criminal case is pending in any court.",
+      "EWS candidates must bring an EWS certificate issued/certified by an officer not below Tehsildar."
+    ]
   },
   {
     "id": "karnataka-sjmu-associate-professor-assistant-professor-amp-more",
@@ -1878,12 +2134,105 @@
     "district": "State Level",
     "vacancies": "33",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/bhel-gdom-sr-medical-officer-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/bhel-gdom-sr-medical-officer-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-gdom-sr-medical-officer-recruitment-2026/",
+    "officialWebsite": "https://bpl.bhel.com/bplweb_new/careers/index1.html",
+    "notificationLink": "https://bpl.bhel.com/bplweb_new/careers/recruitment/Advertisement_Revised.pdf",
+    "applyOnlineLink": "https://bpl.bhel.com/bplweb_new/careers/recruitment/recruitment.html",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "General/OBC/EWS",
+        "fee": "Rs. 472/- (Rs. 400/- + 18% GST)"
+      },
+      {
+        "category": "SC/ST/PwD/Ex-Servicemen",
+        "fee": "Nil (Exempted)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening of Online Submission of Application",
+        "date": "01/12/2026"
+      },
+      {
+        "event": "Closing of Online Submission of Application",
+        "date": "31/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "General Duty Medical Officer (GDMO) - E1 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - Medicine/Physician - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - Orthopedician - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - Pediatrician - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - General Surgery - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - Radiologist - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - Obst. and Gynae. - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - Ophthalmologist - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - Anaesthetist - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official BHEL careers website at https://careers.bhel.in and fill up the Online Application Form with all required details (Personal details, Education Qualification details, etc.).",
+      "Click on the SUBMIT button after completing the form. An APPLICATION NUMBER will be generated upon successful submission.",
+      "Upload all applicable scanned documents including Photograph (max 500KB, .jpg), Signature (max 250KB, .jpg), Date of Birth proof, Caste Certificate (if applicable), Medical Certificate (PwD), Discharge Certificate (Ex-Servicemen), Domicile Certificate (J&amp;K), e-Receipt of SBI Collect payment, MBBS Degree Certificate, PG Degree Certificate (for Sr. Medical Officer), Medical Council Registration Certificate, and Experience Certificates.",
+      "Pay the non-refundable processing fee of Rs. 400/- + GST (18%) = Rs. 472/- online through SBI Collect (search: ‘Bharat Heavy Electricals Limited Bhopal’, Payment Category: ‘Deposit of Security Deposit (SD)’). SC/ST, PwD, and Ex-Servicemen candidates are exempted from fee.",
+      "Note down the SBI Collect Reference Number (UTR Number) and upload the PDF copy of the e-Receipt to complete the submission process.",
+      "Candidates presently employed with Govt. Deptt., PSUs and Autonomous Bodies must apply through proper channel and produce a ‘No Objection Certificate’ at the time of interview."
+    ]
   },
   {
     "id": "karnataka-kea-kannada-lecturer-lecturer-amp-more",
@@ -1895,12 +2244,103 @@
     "district": "State Level",
     "vacancies": "36",
     "lastDate": "25-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kea-lecturer-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kea-lecturer-2026/",
+    "officialWebsite": "https://cetonline.karnataka.gov.in/kea/",
+    "notificationLink": "https://cetonline.karnataka.gov.in/keawebentry456/dsepuehk2026/PU_KK_NOTI_26112026kannada.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/kea-lecturer-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "General / OBC / Category-1 / 2A / 2B / 3A / 3B",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "SC / ST / Category-A / Category-B / Ex-Servicemen",
+        "fee": "Rs. 250/-"
+      },
+      {
+        "category": "Differently Abled (PH)",
+        "fee": "Rs. 250/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "26/11/2026"
+      },
+      {
+        "event": "Last Date to Apply Online",
+        "date": "25/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Kannada Lecturer (PU)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "English Lecturer (PU)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "History Lecturer (PU)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Economics Lecturer (PU)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Political Science Lecturer (PU)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sociology Lecturer (PU)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Commerce Lecturer (PU)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Computer Science Lecturer (PU)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official KEA website: https://cetonline.karnataka.gov.in/kea/",
+      "Click on the relevant recruitment notification for PU Lecturer posts.",
+      "Register and fill in the online application form with accurate personal, educational, and other details.",
+      "Upload recent passport-size photograph (JPEG, white background, 50KB–200KB) and signature (JPEG, 50KB–70KB).",
+      "Pay the application fee online as applicable to your category.",
+      "Submit the application before the last date: 25.12.2026.",
+      "Take a printout of the submitted application for future reference."
+    ]
   },
   {
     "id": "karnataka-kea-lecturer",
@@ -1912,12 +2352,141 @@
     "district": "State Level",
     "vacancies": "778",
     "lastDate": "25-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kea-lecturer-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kea-lecturer-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/kea-lecturer-recruitment-2026/",
+    "officialWebsite": "https://cetonline.karnataka.gov.in/kea/",
+    "notificationLink": "https://cetonline.karnataka.gov.in/keawebentry456/dsepuerpc2026/PU_RPC_NOTI_26112026kannada.pdf",
+    "applyOnlineLink": "https://cetonline.karnataka.gov.in/kea/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "General / OBC / Category-1 / Category-2A / 2B / 3A / 3B (UR)",
+        "fee": "Rs. 750/-"
+      },
+      {
+        "category": "SC / ST / Category-1 (if applicable lower fee)",
+        "fee": "Rs. 500/- (concessional)"
+      },
+      {
+        "category": "Persons with Disability (PWD) / Ex-Servicemen / Rural Candidates",
+        "fee": "Rs. 250/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "26/11/2026"
+      },
+      {
+        "event": "Last Date to Apply Online",
+        "date": "25/12/2026"
+      },
+      {
+        "event": "Exam Date (Tentative) (February 2027)",
+        "date": ""
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Kannada",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "English",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "History",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Economics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Political Science",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sociology / Social Work / Anthropology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Geography / Applied Geography",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Commerce",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Chemistry (and related branches)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Mathematics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Botany / Zoology / Life Science / Bio Science",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Computer Science / MCA / M.Sc (Comp.Sc) / M.Tech / BE",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official KEA website: https://cetonline.karnataka.gov.in/kea/",
+      "Register and fill in the online application form before the last date (25.12.2026).",
+      "Upload recent photograph (JPEG, white background, 50KB–200KB) and signature (JPEG, 50KB–70KB).",
+      "Pay the application fee online as applicable to your category.",
+      "Submit the application and take a printout for future reference.",
+      "Keep all required documents ready for verification at the time of document verification/interview."
+    ]
   },
   {
     "id": "karnataka-ncrl-srf",
@@ -1946,12 +2515,77 @@
     "district": "State Level",
     "vacancies": "91",
     "lastDate": "25-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/karnataka-high-court-civil-judge-recruitment-2026-2/",
-    "notificationLink": "https://govtjobguru.in/jobs/karnataka-high-court-civil-judge-recruitment-2026-2/",
+    "officialWebsite": "https://judiciary.karnataka.gov.in/",
+    "notificationLink": "https://judiciary.karnataka.gov.in/common_folder/notification//HCRB_9_2026_SUP_SUPPLEMENTARY_NOTIFICATION_23112026.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/karnataka-high-court-civil-judge-recruitment-2026-2/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "General Merit and Category II(A)/II(B)/III(A)/III(B) – Preliminary Examination Fee",
+        "fee": "₹1,000/-"
+      },
+      {
+        "category": "Scheduled Castes / Scheduled Tribes / Category-I / Persons with Benchmark Disability – Preliminary Examination Fee",
+        "fee": "₹500/-"
+      },
+      {
+        "category": "General Merit and Category II(A)/II(B)/III(A)/III(B) – Main Written Examination Fee",
+        "fee": "₹1,500/-"
+      },
+      {
+        "category": "Scheduled Castes / Scheduled Tribes / Category-I / Persons with Benchmark Disability – Main Written Examination Fee",
+        "fee": "₹750/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Original Recruitment Notification",
+        "date": "16/04/2026"
+      },
+      {
+        "event": "Supplementary Notification Release Date",
+        "date": "23/11/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "26/11/2026"
+      },
+      {
+        "event": "Last Date to Apply Online",
+        "date": "25/12/2026"
+      },
+      {
+        "event": "Last Date to Upload Documents",
+        "date": "25/12/2026"
+      },
+      {
+        "event": "Last Date for Application Fee Payment",
+        "date": "26/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Civil Judge",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website of High Court of Karnataka at https://judiciary.karnataka.gov.in/",
+      "Read the notification and instructions carefully before submitting the online application.",
+      "Ensure eligibility criteria and other norms are fulfilled and all particulars furnished are correct.",
+      "Upload all required documents relating to Educational Qualification and Reservation Claimed.",
+      "Pay the prescribed application fee through State Bank of India (SBI) e-Pay payment gateway via Net Banking / Debit Card / Credit Card / UPI ID.",
+      "After successful submission and payment, note down the application number generated and take a printout for future reference.",
+      "Candidates who applied under the earlier Notification No. HCRB/CJR-9/2026 dated 16.04.2026 need not apply afresh; their earlier application will be considered under this notification.",
+      "Last date for submission of online application and uploading of documents: 25.12.2026",
+      "Last date for payment of application fee: 26.12.2026",
+      ""
+    ]
   },
   {
     "id": "karnataka-bhel-supervisor-trainee",
@@ -1963,12 +2597,91 @@
     "district": "State Level",
     "vacancies": "215",
     "lastDate": "28-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
+    "officialWebsite": "https://careers.bhel.in",
+    "notificationLink": "https://careers.bhel.in/et_st_2027/ST%20Detailed%20AD%202026.pdf",
+    "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "UR/EWS/OBC",
+        "fee": "Rs. 600 (Exam Fee) + Rs. 400 + GST (Processing Fee) = Rs. 1072 Total"
+      },
+      {
+        "category": "SC/ST/PWD/Ex-Servicemen",
+        "fee": "NIL (Exam Fee) + Rs. 400 + GST (Processing Fee) = Rs. 472 Total"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening of Online Application",
+        "date": "25/11/2026"
+      },
+      {
+        "event": "Closing of Online Application",
+        "date": "28/12/2026"
+      },
+      {
+        "event": "Date of Examination",
+        "date": "27/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Supervisor Trainee (Mechanical)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (Electrical)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (Electronics)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (Civil)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (HR)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (Finance)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official BHEL Careers website at https://careers.bhel.in",
+      "Read the detailed instructions and eligibility criteria carefully before applying.",
+      "Register and fill in the Online Application Form with accurate personal, educational, and category details as per SSC/Matriculation Certificate.",
+      "Indicate preferences for Manufacturing Units or Power Sector Sites as applicable against vacancies in respective disciplines.",
+      "Upload required documents/photographs as specified.",
+      "Pay the applicable non-refundable Application Fee and Processing Fee online via Internet Banking/Debit Card/Credit Card.",
+      "Submit the application successfully and note the transaction/reference number for payment.",
+      "Candidates are advised to retain a valid e-mail ID active for at least one year for all future communications from BHEL.",
+      "No other mode of application will be entertained."
+    ]
   },
   {
     "id": "karnataka-bhel-engineer-executive-trainee-2027",
@@ -1980,12 +2693,98 @@
     "district": "State Level",
     "vacancies": "200",
     "lastDate": "28-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
+    "officialWebsite": "https://careers.bhel.in",
+    "notificationLink": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
+    "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "UR/EWS/OBC",
+        "fee": "Rs. 1072 (Examination Fee Rs. 600 + Processing Fee Rs. 400 + GST)"
+      },
+      {
+        "category": "SC/ST/PWD/Ex-Servicemen",
+        "fee": "Rs. 472 (Processing Fee Rs. 400 + GST; Examination Fee NIL)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening of Online Application",
+        "date": "25/11/2026"
+      },
+      {
+        "event": "Closing of Online Application",
+        "date": "28/12/2026"
+      },
+      {
+        "event": "Date of Examination",
+        "date": "27/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Engineer Trainee – Mechanical",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer Trainee – Electrical",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer Trainee – Electronics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer Trainee – Civil",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Executive Trainee – HR",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Executive Trainee – Finance",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer Trainee – IT/CS",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official BHEL careers website: https://careers.bhel.in",
+      "Read the detailed instructions and eligibility criteria carefully before applying.",
+      "Register and fill in the Online Application Form with accurate personal, educational, and category details.",
+      "Indicate preferences for Manufacturing Units or Power Sector Sites as applicable against vacancies in respective disciplines.",
+      "Upload required documents as specified.",
+      "Pay the applicable non-refundable Application Fee and Processing Fee online via Internet Banking/Debit Card/Credit Card.",
+      "Submit the application form online. In case of multiple submissions, only the last submitted application will be considered.",
+      "Retain a copy of the submitted application and payment receipt for future reference.",
+      "Candidates are advised to keep their registered e-mail ID active for at least one year for important communications from BHEL."
+    ]
   },
   {
     "id": "karnataka-ksfes-fire-fighter",
@@ -1997,12 +2796,62 @@
     "district": "State Level",
     "vacancies": "460",
     "lastDate": "22-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/ksfes-fire-fighter-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/ksfes-fire-fighter-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ksfes-fire-fighter-recruitment-2026/",
+    "officialWebsite": "https://ksfes.karnataka.gov.in/en",
+    "notificationLink": "https://cetonline.karnataka.gov.in/keawebentry456/ksfedrpc2026/FF_NHKkannada.pdf",
+    "applyOnlineLink": "https://cetonline.karnataka.gov.in/KFS_2026/Account/Login",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "General Merit and other categories (Category-2A / 2B / 3A / 3B)",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "Scheduled Caste / Scheduled Tribe / Category-1 / Ex-servicemen",
+        "fee": "Rs. 300/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "19/11/2026"
+      },
+      {
+        "event": "Online Application Starts",
+        "date": "23/11/2026"
+      },
+      {
+        "event": "Last Date for Online Application",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Last Date for Fee Payment",
+        "date": "23/12/2026"
+      },
+      {
+        "event": "Compulsory Kannada Language Test",
+        "date": "08/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Fire Fighter (Agnishamaka), Group-C",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Open the Karnataka Examinations Authority (KEA) website at https://cetonline.karnataka.gov.in/kea/ or the department website at https://ksfes.karnataka.gov.in/en.",
+      "Read all the instructions on eligibility before filling in the online application.",
+      "Fill in the online application between 23.11.2026 and 22.12.2026.",
+      "If claiming reservation, enter the correct RD number of the caste or reservation certificate in the online application.",
+      "Upload a recent photograph (JPEG, white background, 50 KB to 200 KB) and signature (JPEG, 50 KB to 70 KB).",
+      "Pay the application fee online by 23.12.2026.",
+      "Submit the application. No change or correction is allowed after submission."
+    ]
   },
   {
     "id": "karnataka-ksfes-fire-station-officer",
@@ -2031,12 +2880,69 @@
     "district": "State Level",
     "vacancies": "355",
     "lastDate": "22-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kfd-beat-forest-guard-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kfd-beat-forest-guard-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/kfd-beat-forest-guard-recruitment-2026/",
+    "officialWebsite": "https://aranya.gov.in/",
+    "notificationLink": "https://aranya.gov.in/aranyacms/(S(fuq4sbdyd2z1xwcp0pabanin))/downloads/Recruitment/beat%20forester%20rpc%20355.pdf",
+    "applyOnlineLink": "https://cetonline.karnataka.gov.in/kfd_2026/Account/Login",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "General Merit and Other Categories (Category IIA/IIB/IIIA and IIIB)",
+        "fee": "Rs. 750/- (Rs. 500 Application Fee + Rs. 250 Processing Fee)"
+      },
+      {
+        "category": "SC/ST/Category-1/Ex-Serviceman/Transgender Candidates",
+        "fee": "Rs. 500/- (Rs. 250 Application Fee + Rs. 250 Processing Fee)"
+      },
+      {
+        "category": "Persons with Disabilities (PwD) Candidates",
+        "fee": "Rs. 250/- (Rs. 250 Processing Fee only)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "23/11/2026"
+      },
+      {
+        "event": "Last Date for Online Application",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Last Date for Fee Payment",
+        "date": "23/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Beat Forest Guard / Aranya Rakshaka (Group C) - Regular Posts (Circle-wise)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Aranya Rakshaka (Group C) - Backlog Posts",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "This direct recruitment notification is published on the official website of Karnataka Forest Department: https://aranya.gov.in/ under the ‘Recruitment’ heading.",
+      "An Objective Type Aptitude Test will be conducted by Karnataka Examinations Authority (KEA) for these posts.",
+      "Online applications must be submitted ONLY through the link provided on the Karnataka Examinations Authority website: https://cetonline.karnataka.gov.in/kea/",
+      "No other mode of application (direct/courier/post/email etc.) will be accepted.",
+      "Before filling the application, candidates must carefully read all instructions, directions, and conditions mentioned in this notification as well as the Karnataka Forest Department Services (Recruitment) (Amendment) Rules, 2019.",
+      "Candidates must print and retain a copy of the submitted online application for their reference.",
+      "Once submitted, no corrections/additions to the application details will be permitted.",
+      "Candidates must obtain and keep valid all required certificates (date of birth, educational qualification, caste/category, rural candidate, Kannada medium, project displaced, ex-serviceman, transgender, disabled, local forest tribal ST, sports achiever, etc.) before the last date of application.",
+      "Application fee and processing fee must be paid online only through UPI/NEFT/Credit Card/Debit Card/Internet Banking.",
+      "Fee once paid will not be refunded under any circumstances.",
+      "Applications without fee payment within the stipulated period will be treated as incomplete and rejected."
+    ]
   },
   {
     "id": "karnataka-karnataka forest department-forest-guard",
@@ -2048,12 +2954,181 @@
     "district": "State Level",
     "vacancies": "95",
     "lastDate": "22-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/karnataka-beat-forest-guard-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/karnataka-beat-forest-guard-recruitment-2026/",
+    "officialWebsite": "https://aranya.gov.in/",
+    "notificationLink": "https://aranya.gov.in/aranyacms/(S(4pgvmnpk5cra0jfprzkuosta))/downloads/Recruitment/beat%20forester%2095%20HK.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/karnataka-beat-forest-guard-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "General Merit and Other Categories (Category IIA/IIB/IIIA/IIIB)",
+        "fee": "Rs. 750/- (Rs. 500 Application Fee + Rs. 250 Processing Fee)"
+      },
+      {
+        "category": "Scheduled Caste / Scheduled Tribe / Category-1 / Ex-Servicemen / Transgender Candidates",
+        "fee": "Rs. 500/- (Rs. 250 Application Fee + Rs. 250 Processing Fee)"
+      },
+      {
+        "category": "Persons with Disabilities (Differently Abled) Candidates",
+        "fee": "Rs. 250/- (Rs. 250 Processing Fee only)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "23/11/2026"
+      },
+      {
+        "event": "Last Date for Online Application",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Last Date for Fee Payment",
+        "date": "23/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Ballari Circle - Ballari Regional Division (KK Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Ballari Circle - Ballari Social Forestry Division (KK Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Ballari Circle - Ballari Forest Mobile Squad (KK Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Ballari Circle - Ballari Research Division (KK Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Ballari Circle - Koppal Social Forestry Division (KK Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Ballari Circle - Koppal Regional Division (KK Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Ballari Circle - Vijayanagara Regional Division (KK Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Kalaburagi Circle - Bidar Regional Division (KK Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Kalaburagi Circle - Bidar Social Forestry Division (KK Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Kalaburagi Circle - Kalaburagi Regional Division (KK Regional Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Kalaburagi Circle - Kalaburagi Social Forestry Division (KK Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Kalaburagi Circle - Kalaburagi Forest Mobile Squad (KK Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Kalaburagi Circle - Raichur Regional Division (KK Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Kalaburagi Circle - Raichur Social Forestry Division (KK Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Kalaburagi Circle - Yadgiri Regional Division (KK Local Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Kalaburagi Circle - Yadgiri Social Forestry Division (KK Local Cadre - Residual Parent Cadre)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Backlog Posts - Bidar Regional Division (KK Local Cadre) - General Merit]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Beat Forest Guard / Forest Guard (as per C&R Rules) - Group C [Backlog Posts - Kalaburagi Regional Division (KK Local Cadre) - Differently Abled GM-PH (LC/AAV/MI)]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "The recruitment notification is published on the official website of Karnataka Forest Department: https://aranya.gov.in/ under the ‘Recruitment’ heading.",
+      "An Objective Type Aptitude Test will be conducted by Karnataka Examinations Authority (KEA).",
+      "Online applications must be submitted ONLY through the Karnataka Examinations Authority (KEA) website: https://cetonline.karnataka.gov.in/kea/ by selecting the provided link.",
+      "No other mode of application (direct/courier/ordinary post/speed post/e-mail etc.) will be accepted.",
+      "Before filling the application, candidates must thoroughly read all instructions, conditions, and the Karnataka Forest Department Services (Recruitment) (Amendment) Rules, 2019.",
+      "Candidates must print a copy of the submitted online application for their reference.",
+      "Once submitted, no changes/additions to the application details will be permitted.",
+      "All required certificates (date of birth, educational qualification, caste/category, rural candidate, Kannada medium, project displaced, ex-serviceman, transgender, differently-abled, local forest tribal ST candidate, sports achiever, etc.) must be obtained and kept valid before the last date of application.",
+      "Application fee must be paid online only through UPI/NEFT/Credit Card/Debit Card/Internet Banking.",
+      "Fee once paid will not be refunded under any circumstances.",
+      "Applications without fee payment within the stipulated period will be treated as incomplete and rejected."
+    ]
   },
   {
     "id": "karnataka-kea-assistant-public-prosecutor-cum-assistant-governme",
@@ -2065,12 +3140,66 @@
     "district": "State Level",
     "vacancies": "268",
     "lastDate": "30-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kea-assistant-public-prosecutor-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kea-assistant-public-prosecutor-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/kea-assistant-public-prosecutor-recruitment-2026/",
+    "officialWebsite": "https://cetonline.karnataka.gov.in/kea/",
+    "notificationLink": "https://cetonline.karnataka.gov.in/keawebentry456/lawrpc2026/lawrpckannada.pdf",
+    "applyOnlineLink": "https://cetonline.karnataka.gov.in/kea/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "General Merit and other categories (Category-2A / 2B / 3A / 3B)",
+        "fee": "Rs. 750/-"
+      },
+      {
+        "category": "Scheduled Caste / Scheduled Tribe / Category-1 / Ex-servicemen / Third gender candidates",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "Persons with disabilities",
+        "fee": "Rs. 250/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "17/11/2026"
+      },
+      {
+        "event": "Online Application Starts",
+        "date": "18/11/2026"
+      },
+      {
+        "event": "Last Date for Online Application (Extended upto)",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Last Date for Online Fee Payment (Extended upto)",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Preliminary Examination (Paper-1 and Paper-2) (February 2027)",
+        "date": ""
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Public Prosecutor-cum-Assistant Government Pleader (Group-B)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Open the KEA website at https://cetonline.karnataka.gov.in/kea/ between 18 November 2026 and 15 December 2026.",
+      "Fill in the online application for the Assistant Public Prosecutor-cum-Assistant Government Pleader post.",
+      "Enter the correct RD number of your caste/reservation certificate where reservation is claimed.",
+      "Upload a recent passport-size photograph in JPEG format with a white background, between 50KB and 200KB.",
+      "Upload your signature (made with black ink on white paper, scanned in JPEG format between 50KB and 70KB). Applications without a photograph and signature will be rejected.",
+      "Pay the application fee online by 16 December 2026.",
+      "Submit the application. No information can be changed or corrected at any stage after submission."
+    ]
   },
   {
     "id": "karnataka-kea-assistant-public-prosecutor-cum-assistant-governme",
@@ -2082,12 +3211,65 @@
     "district": "State Level",
     "vacancies": "52",
     "lastDate": "30-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kea-app-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kea-app-recruitment-2026/",
+    "officialWebsite": "https://cetonline.karnataka.gov.in/kea/",
+    "notificationLink": "https://cetonline.karnataka.gov.in/keawebentry456/lawkk2026/lawkkkannada.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/kea-app-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "General Merit and other categories (Category-2A / 2B / 3A / 3B)",
+        "fee": "Rs. 750/-"
+      },
+      {
+        "category": "Scheduled Caste / Scheduled Tribe / Category-1 / Ex-servicemen / Third gender candidates",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "Persons with disabilities",
+        "fee": "Rs. 250/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "17/11/2026"
+      },
+      {
+        "event": "Online Application Starts",
+        "date": "18/11/2026"
+      },
+      {
+        "event": "Last Date to Apply Online (Extended Upto)",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Last Date for Online Fee Payment (Extended Upto)",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Preliminary Examination",
+        "date": "01/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Public Prosecutor-cum-Assistant Government Pleader (Group-B)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Open the link given on the KEA website https://cetonline.karnataka.gov.in/kea/ between 18.11.2026 and 15.12.2026.",
+      "Read the instructions on eligibility and fill the online application according to them.",
+      "Enter the correct RD number of each reservation certificate (caste, rural, Kalyana-Karnataka and others) obtained by the last date.",
+      "Upload a recent photograph in JPEG format with a white background, of 50 KB to 200 KB, and your signature in JPEG format.",
+      "Pay the fee online by 16.12.2026.",
+      "Check the details before submitting: no information in the submitted application can be changed or corrected at any stage."
+    ]
   },
   {
     "id": "karnataka-rri-assistant-administrative-officer-i",

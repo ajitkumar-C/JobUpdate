@@ -401,11 +401,39 @@
     "vacancies": "120",
     "lastDate": "15-01-27",
     "officialWebsite": "https://govtjobguru.in/jobs/samagra-shiksha-kalahandi-srp-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/samagra-shiksha-kalahandi-srp-recruitment-2026-27/",
+    "notificationLink": "https://kalahandi.odisha.gov.in/sites/default/files/2026-12/3347%20Notification.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/samagra-shiksha-kalahandi-srp-recruitment-2026-27/",
     "state": "Odisha",
     "stateCode": "odisha",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Last date for submission of application",
+        "date": "15/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Secondary Stage Resource Person (SRP)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Interested and eligible candidates should submit their application in the prescribed format",
+      "Application should be submitted to District Project Office, Samagra Siksha, Kalahandi, Bhabanipatana through Speed Post/Registered Post only",
+      "Envelope must be superscribed as ‘Application for Engagement of SRP’",
+      "Applications received after the due date will not be considered",
+      "Incomplete applications or applications without required documents will not be considered"
+    ]
   },
   {
     "id": "odisha-echs-deo-clerk-amp-more",
@@ -536,12 +564,276 @@
     "district": "State Level",
     "vacancies": "87",
     "lastDate": "04-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/aiims-bhubaneswar-senior-resident-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/aiims-bhubaneswar-senior-resident-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/aiims-bhubaneswar-senior-resident-2026-27/",
+    "officialWebsite": "https://aiimsbhubaneswar.nic.in",
+    "notificationLink": "https://aiimsbhubaneswar.nic.in/wp-content/uploads/2026/12/SR-NON-ACAD-JANUARY-2027-ADVERTISMENT_0001.pdf",
+    "applyOnlineLink": "https://recruitment.aiimsbhubaneswar.edu.in/login",
     "state": "Odisha",
     "stateCode": "odisha",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "General/OBC Category",
+        "fee": "Rs. 1770/- (Rs. 1500/- + 18% GST) + transaction charges"
+      },
+      {
+        "category": "SC/ST/EWS Category",
+        "fee": "Rs. 1416/- (Rs. 1200/- + 18% GST) + transaction charges"
+      },
+      {
+        "category": "PWBD Category",
+        "fee": "No Application Fee"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Application",
+        "date": "04/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Anaesthesiology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anatomy",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Biochemistry",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Cardiology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Community Medicine/Family Medicine",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Dermatology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Endocrinology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "FMT",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "General Medicine",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "General Surgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Hospital Administration",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Microbiology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Neonatology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Neurology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Neurosurgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "OBG",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Ophthalmology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Orthopaedics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Paediatric Surgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Paediatrics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pathology/Lab Medicine",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physical Medicine & Rehabilitation",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physiology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Psychiatry",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Radiation Oncology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Radiodiagnosis",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Surgical Gastroenterology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Surgical Oncology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Transfusion Medicine & Blood Bank",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Trauma and Emergency - Anaesthesiology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Trauma and Emergency - Emergency Medicine",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Burn Centre - Anaesthesiology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Burn & Plastic Surgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates fulfilling the eligibility criteria must apply through online mode only by visiting the website: aiimsbhubaneswar.nic.in (under Recruitment &gt; Recruitment Notice &gt; Online Recruitment).",
+      "Upload scanned copies of required original certificates including Date of Birth Certificate, MBBS degree certificate, Internship Completion Certificate, Qualifying degree, Valid Medical Registration Certificate, Category Certificate (if any), Tenure completion certificate, Experience Certificates, and No Objection Certificate.",
+      "Candidates can apply for a maximum of 03 departments separately and must deposit application fee separately for each post.",
+      "Download the filled application form along with the fee receipt after submission and submit the same at the time of document verification/Interview.",
+      "Candidates working in Govt./Semi-Govt./PSU should apply through proper channel with No Objection Certificate."
+    ]
   },
   {
     "id": "odisha-bric-ils-junior-research-fellow-research-associate-i",

@@ -9,12 +9,144 @@
     "district": "State Level",
     "vacancies": "162",
     "lastDate": "05-02-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/kerala-high-court-technical-person-for-e-sewa-kendra-recruitment-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/kerala-high-court-technical-person-for-e-sewa-kendra-recruitment-2027/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/kerala-high-court-technical-person-for-e-sewa-kendra-recruitment-2027/",
+    "officialWebsite": "https://highcourt.kerala.gov.in",
+    "notificationLink": "https://hckrecruitment.keralacourts.in/hckrecruitment/Recruitment/viewFile?token=NDIz",
+    "applyOnlineLink": "https://hckrecruitment.keralacourts.in",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "No Fee"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Commencement of Online Application",
+        "date": "15/01/2027"
+      },
+      {
+        "event": "Last Date for Submitting Online Applications",
+        "date": "05/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Technical Person for e-Sewa Kendra – High Court",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Thiruvananthapuram",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Kollam",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Pathanamthitta",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Alappuzha",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Kottayam",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Idukki",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Ernakulam",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Thrissur",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Palakkad",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Malappuram",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Kozhikode",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Wayanad",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Kannur",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Kasaragod",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Complete One-Time Registration through the ‘One Time Registration Login’ link on the official recruitment portal at https://hckrecruitment.keralacourts.in.",
+      "Keep scanned copies of photograph and signature ready, along with educational qualification and other relevant documents.",
+      "Log in to your profile and select ‘Apply Now’ from the Dashboard.",
+      "Fill in all required particulars under ‘My Profile’ and follow the on-screen instructions.",
+      "Carefully verify all particulars in the preview before final submission. No corrections shall be permitted after submission.",
+      "Take a printout of the submitted online application and retain it for future reference. No need to send the printout to the High Court.",
+      "No application fee is required."
+    ]
   },
   {
     "id": "kerala-fsi-various-posts",
@@ -264,12 +396,41 @@
     "district": "State Level",
     "vacancies": "44",
     "lastDate": "31-2-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kudumbashree-buds-teacher-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kudumbashree-buds-teacher-recruitment-2026/",
+    "officialWebsite": "https://kudumbashree.org",
+    "notificationLink": "https://www.kudumbashree.org/storage//files/djxqe_kudumbashree-buds-vacancy-notification.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/kudumbashree-buds-teacher-recruitment-2026/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Last Date to Submit Application",
+        "date": "31/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Buds Teacher",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Obtain the prescribed application form (nishchitha form) from the concerned Kudumbashree District Mission office or official website.",
+      "Fill in the application form along with your biodata.",
+      "Attach copies of certificates proving your qualification and other required documents.",
+      "At the time of applying, choose the block where you want to be appointed. You will be considered only for the rank list of the block you choose.",
+      "Submit the completed application with all enclosures at the respective Kudumbashree District Mission office before 31 December 2026.",
+      "For further details regarding the prescribed form and submission mode (post or by hand), contact the concerned Kudumbashree District Mission office."
+    ]
   },
   {
     "id": "kerala-icar-cift-young-professional-ii",
@@ -349,12 +510,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "kerala-kannur university-assistant-engineer-civil-",
@@ -553,12 +759,141 @@
     "district": "State Level",
     "vacancies": "90",
     "lastDate": "29-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kerala-high-court-recruitment-2026-apply-online-for-90-system-assistant-posts/",
-    "notificationLink": "https://govtjobguru.in/jobs/kerala-high-court-recruitment-2026-apply-online-for-90-system-assistant-posts/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/kerala-high-court-recruitment-2026-apply-online-for-90-system-assistant-posts/",
+    "officialWebsite": "https://hckrecruitment.keralacourts.in",
+    "notificationLink": "https://hckrecruitment.keralacourts.in/hckrecruitment/Recruitment/viewFile?token=Mzk5",
+    "applyOnlineLink": "https://hckrecruitment.keralacourts.in/hckrecruitment/Login/Register",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "No Application Fee"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Date of Notification",
+        "date": "10/11/2026"
+      },
+      {
+        "event": "Date of Commencement of Filing of Online Application",
+        "date": "20/12/2026"
+      },
+      {
+        "event": "Date of Closure of Filing of Online Application",
+        "date": "29/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "System Assistant – Thiruvananthapuram",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "System Assistant – Kollam",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "System Assistant – Pathanamthitta",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "System Assistant – Alappuzha",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "System Assistant – Kottayam",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "System Assistant – Thodupuzha",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "System Assistant – Ernakulam",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "System Assistant – Thrissur",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "System Assistant – Palakkad",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "System Assistant – Manjeri",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "System Assistant – Kozhikode",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "System Assistant – Kalpetta",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "System Assistant – Thalassery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "System Assistant – Kasargod",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Complete the One Time Registration using the One Time Registration Login link at hckrecruitment.keralacourts.in, if not already done.",
+      "Keep scanned images of your photograph and signature, and your qualification details, ready.",
+      "Enter the required details in My Profile.",
+      "Apply for the post from Apply Now in Dashboard and follow the instructions on the screen.",
+      "Upload the required documents and check the preview of the application. No changes, editing or modification can be made after submission, and uploaded documents cannot be re-uploaded or deleted.",
+      "Take a printout of the application and keep it for future reference. The printout and documents need not be sent to the High Court.",
+      "Candidates applying from abroad must send an email giving their location with public IP address to recruitment.hckerala@nic.in to get access to the recruitment portal. They must also inform the High Court by email after completing the online application."
+    ]
   },
   {
     "id": "kerala-iiit kottayam-junior-research-fellow-jrf-senior-research-fellow-",
@@ -689,12 +1024,45 @@
     "district": "State Level",
     "vacancies": "40",
     "lastDate": "24-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kudumbashree-office-secretarial-staff-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kudumbashree-office-secretarial-staff-recruitment-2026/",
+    "officialWebsite": "https://www.kudumbashree.org",
+    "notificationLink": "https://www.kudumbashree.org/storage//files/xdwfn_kudumbashree-oss-deputation-vacancies-notification.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/kudumbashree-office-secretarial-staff-recruitment-2026/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Date of Notice",
+        "date": "08/12/2026"
+      },
+      {
+        "event": "Last Date for Receipt of Application (5.00 PM)",
+        "date": "24/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Office Secretarial Staff",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Only eligible State Government / Semi-Government employees may apply, on deputation basis.",
+      "Apply in Form 144 along with the proforma, including phone number and e-mail ID.",
+      "Enclose the NOC from the parent department as per rules.",
+      "Enclose a certificate from the parent department that no disciplinary action or vigilance case is pending.",
+      "Send the application to: Executive Director, Kudumbashree, TRIDA Building, Chalakkuzhi Lane, Medical College, Thiruvananthapuram-695011.",
+      "Application must be received by 24-12-2026, 5.00 PM."
+    ]
   },
   {
     "id": "kerala-cmd-accounts-assistant",
@@ -825,12 +1193,243 @@
     "district": "State Level",
     "vacancies": "108",
     "lastDate": "22-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kmscl-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kmscl-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/kmscl-recruitment-2026/",
+    "officialWebsite": "https://www.cmd.kerala.gov.in",
+    "notificationLink": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/KMSCL-Recruitment-Notification-Final.pdf",
+    "applyOnlineLink": "https://recruitopen.com/cmd/kmscl4.html",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start date for submitting online application",
+        "date": "15/12/2026"
+      },
+      {
+        "event": "Last date for submitting online application",
+        "date": "22/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Deputy General Manager (HO-001)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Manager Finance & Accounts (HO-002)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Manager IT (HO-003)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Manager HR (HO-004)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Manager ED (HO-005)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Manager EP (HO-006)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Manager Projects (HO-007)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Manager KCP Purchase & Sales (HO-008)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Manager Finance (HO-009)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Manager IT (HO-010)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Manager Civil (HO-011)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Manager Electrical (HO-012)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Manager Mechanical (HO-013)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Manager Equipment (HO-014)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Manager Essential Drugs (HO-015)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Manager QC (HO-016)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Manager KCP Purchase & Sales (HO-017)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Manager Logistics & Supply Chain Management (HO-018)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Bio-Medical Engineer Equipment (HO-019)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Accountant (HO-020)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Front Office Executive (HO-021)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Data Entry Operator – Head Office (HO-022)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Office Attendant (HO-023)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Warehouse Manager PTA KKD & KSGD (WH-001)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pharmacist – Warehouse (WH-002)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Data Entry Operator – Warehouse (WH-003)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Depot in Charge KCP Depots (DO-001)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pharmacist – KCP Depots/Outlets (DO-002)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Data Entry Operator – KCP Depots/Outlets (DO-003)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website of Centre for Management Development (CMD), Thiruvananthapuram at www.cmd.kerala.gov.in.",
+      "Read the detailed notification carefully and ensure eligibility before applying.",
+      "Fill up all relevant fields of the online application form completely and accurately.",
+      "Scan and upload the latest photograph (less than 200 kB in *.JPG format) and signature (less than 50 kB in *.JPG format) in the spaces provided.",
+      "Upload original or provisional educational qualification certificates (mark sheets/consolidated mark sheets will not be accepted).",
+      "Upload experience certificates with specific details including date of joining, relieving, duties and responsibilities, and signature/seal of authorised person.",
+      "Ensure a valid personal email ID and mobile number are provided and kept active throughout the recruitment process.",
+      "Submit the online application before December 22, 2026 by 05:00 P.M."
+    ]
   },
   {
     "id": "kerala-gmctvm-anesthesiologist",
@@ -1692,12 +2291,41 @@
     "district": "State Level",
     "vacancies": "11",
     "lastDate": "30-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/cdb-driver-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/cdb-driver-recruitment-2026/",
+    "officialWebsite": "https://www.coconutboard.gov.in",
+    "notificationLink": "https://coconutboard.gov.in/docs/vacancycirculardriver.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/cdb-driver-recruitment-2026/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-24",
+    "fees": [],
+    "dates": [
+      {
+        "event": "Last ate for receipt of application",
+        "date": "30/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Driver Grade I",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Driver Grade II",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Send application in triplicate.",
+      "Include attested copies of APAR for last 5 years.",
+      "Include Integrity and Vigilance Clearance Certificates.",
+      "Ensure application reaches within 60 days."
+    ]
   },
   {
     "id": "kerala-amrita vishwa vidyapeetham-research-assistant",

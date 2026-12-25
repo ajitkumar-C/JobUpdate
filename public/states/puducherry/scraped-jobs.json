@@ -1,5 +1,39 @@
 [
   {
+    "id": "puducherry-pu-wellness-guest-faculty-health",
+    "title": "PU Recruitment 2026 – Wellness), Guest Faculty (Health Posts",
+    "shortInfo": "PU has announced notification for Wellness), Guest Faculty (Health posts. Required qualification: M.Phil / Ph.D, PG. Last date to apply: 30-12-26.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "30-12-26",
+    "officialWebsite": "https://www.pondiuni.edu.in/wp-content/uploads/2026/12/NEP-UG-HealthandWellnessrenotification24122026.pdf",
+    "notificationLink": "https://www.pondiuni.edu.in/wp-content/uploads/2026/12/NEP-UG-HealthandWellnessrenotification24122026.pdf",
+    "applyOnlineLink": "https://www.pondiuni.edu.in/wp-content/uploads/2026/12/NEP-UG-HealthandWellnessrenotification24122026.pdf",
+    "state": "Puducherry",
+    "stateCode": "puducherry",
+    "scrapedAt": "2026-12-25"
+  },
+  {
+    "id": "puducherry-acic-push-chief-executive-officer-mts-amp-more",
+    "title": "ACIC-PUSH Recruitment 2026 – Chief Executive Officer, MTS &amp; More Posts",
+    "shortInfo": "ACIC-PUSH has announced notification for Chief Executive Officer, MTS &amp; More posts. Required qualification: PGDM, B.Tech / B.E, MBA / PGDM, M.Com, Diploma, Chartered Accountant, ICWA. Last date to apply: 11-01-27.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "6",
+    "lastDate": "11-01-27",
+    "officialWebsite": "https://www.pondiuni.edu.in/wp-content/uploads/2026/12/ACIC-PUSH-Recruitment2026-27-24122026.pdf",
+    "notificationLink": "https://www.pondiuni.edu.in/wp-content/uploads/2026/12/ACIC-PUSH-Recruitment2026-27-24122026.pdf",
+    "applyOnlineLink": "https://www.pondiuni.edu.in/wp-content/uploads/2026/12/ACIC-PUSH-Recruitment2026-27-24122026.pdf",
+    "state": "Puducherry",
+    "stateCode": "puducherry",
+    "scrapedAt": "2026-12-25"
+  },
+  {
     "id": "puducherry-jipmer-project-technical-support-project-nurse-amp-more",
     "title": "JIPMER Recruitment 2026 – Project Technical Support, Project Nurse &amp; More Posts",
     "shortInfo": "JIPMER has announced notification for Project Technical Support, Project Nurse &amp; More posts. Required qualification: MLT, PG, B.Sc, Company Secretary. Last date to apply: 10-01-27.",
@@ -14,7 +48,7 @@
     "applyOnlineLink": "https://jipmer.edu.in/sites/default/files/advertisement%20Dec%202026%20for%20manpower%20recruitment%20PDF.pdf",
     "state": "Puducherry",
     "stateCode": "puducherry",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "puducherry-jipmer-senior-resident",
@@ -26,12 +60,346 @@
     "district": "State Level",
     "vacancies": "90",
     "lastDate": "04-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/jipmer-senior-resident-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/jipmer-senior-resident-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/jipmer-senior-resident-2026/",
+    "officialWebsite": "https://jipmer.edu.in/",
+    "notificationLink": "https://jipmer.edu.in/sites/default/files/Rolling%20Advertisement%20DECEMBER%20-%202026.pdf",
+    "applyOnlineLink": "https://jipmer.edu.in/announcement/rolling-advertisement-recruitment-senior-resident-regular-basis-tenure-december-2026",
     "state": "Puducherry",
     "stateCode": "puducherry",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-25",
+    "fees": [
+      {
+        "category": "General (UR) / OBC (NCL) / EWS",
+        "fee": "Rs. 500"
+      },
+      {
+        "category": "SC / ST",
+        "fee": "Rs. 250"
+      },
+      {
+        "category": "Persons with Disabilities (PwDs)",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Registration Opens",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Online Registration Closes",
+        "date": "04/01/2027"
+      },
+      {
+        "event": "Written Test (Day 1)",
+        "date": "06/01/2027"
+      },
+      {
+        "event": "Written Test (Day 2)",
+        "date": "07/01/2027"
+      },
+      {
+        "event": "Written Test (Day 3)",
+        "date": "08/01/2027"
+      },
+      {
+        "event": "Interview (Day 1)",
+        "date": "06/01/2027"
+      },
+      {
+        "event": "Interview (Day 2)",
+        "date": "07/01/2027"
+      },
+      {
+        "event": "Interview (Day 3)",
+        "date": "08/01/2027"
+      },
+      {
+        "event": "Crucial Date for Eligibility",
+        "date": "28/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Senior Resident – Anaesthesiology & Critical Care (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Anaesthesiology & Critical Care (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Anatomy (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Anatomy (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Biochemistry (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – CTVS (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Dentistry – Oral Maxillofacial & Surgery (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Dermatology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Emergency Medicine (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – ENT (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Forensic Medicine & Toxicology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – General Medicine (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – General Medicine (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – General Surgery (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – General Surgery (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Geriatric Medicine (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Hospital Administration (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Microbiology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Microbiology (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Nuclear Medicine (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Obstetrics & Gynaecology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Obstetrics & Gynaecology (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Ophthalmology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Orthopaedics (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Pathology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Physical Medicine & Rehabilitation (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Paediatrics (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Paediatrics (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Pharmacology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Pharmacology (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Physiology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Physiology (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Psychiatry (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Pulmonary Medicine (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Preventive and Social Medicine (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Radiation Oncology (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Radiodiagnosis (Puducherry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident – Radiodiagnosis (Karaikal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the JIPMER website: www.jipmer.edu.in",
+      "Navigate to the link “RECRUITMENT TO THE POST OF SENIOR RESIDENT ON REGULAR (TENURE) BASIS AT JIPMER, PUDUCHERRY &amp; JIPMER, KARAIKAL – DECEMBER 2026”.",
+      "Read the Advertisement in detail and instructions carefully.",
+      "Click the Google Form link and start the registration process.",
+      "Fill in all candidate details accurately. Ensure FULL NAME matches Govt. Photo ID and undergraduate Degree Certificate.",
+      "Upload required documents (photograph, signature, certificates) in JPEG/JPG/PDF format, each within 1 MB.",
+      "Photograph specifications: 30mm width × 45mm height, with placard showing candidate name and date of photograph.",
+      "Signature specifications: 80mm width × 35mm height on plain white sheet with black ball point pen.",
+      "Make online payment through SBI Collect: Go to www.jipmer.edu.in → Click Online Payment → SBI Collect Page → Select RESIDENT RECRUITMENT FEE → Fill details → Submit and pay.",
+      "Save the payment receipt and upload it along with required documents in the Google Form.",
+      "Applicants wishing to apply for both JIPMER Puducherry and JIPMER Karaikal must fill separate Google Forms with separate application fees.",
+      "Submit the application on or before 04/01/2027, 04:30 PM."
+    ]
   },
   {
     "id": "puducherry-pondicherry university-project-associate-i",
@@ -48,7 +416,7 @@
     "applyOnlineLink": "https://www.pondiuni.edu.in/wp-content/uploads/2026/12/Walkinterview-ANRFPAIR20122026.pdf",
     "state": "Puducherry",
     "stateCode": "puducherry",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "puducherry-jipmer-project-nurse-ii",
@@ -65,24 +433,7 @@
     "applyOnlineLink": "https://jipmer.edu.in/sites/default/files/Recruitment%20for%20the%20Post%20of%20Project%20Nurse-II%20for%20the%20NECOL%20Project,%20Department%20of%20Neonatology.pdf",
     "state": "Puducherry",
     "stateCode": "puducherry",
-    "scrapedAt": "2026-12-24"
-  },
-  {
-    "id": "puducherry-pondicherry university-guest-faculty",
-    "title": "Pondicherry University Recruitment 2026 – Guest Faculty Posts",
-    "shortInfo": "Pondicherry University has announced notification for Guest Faculty posts. Required qualification: PG. Last date to apply: 23-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "2",
-    "lastDate": "23-12-26",
-    "officialWebsite": "https://www.pondiuni.edu.in/wp-content/uploads/2026/12/GFRecruitmentReadvertisement-Philosophy.pdf",
-    "notificationLink": "https://www.pondiuni.edu.in/wp-content/uploads/2026/12/GFRecruitmentReadvertisement-Philosophy.pdf",
-    "applyOnlineLink": "https://www.pondiuni.edu.in/wp-content/uploads/2026/12/GFRecruitmentReadvertisement-Philosophy.pdf",
-    "state": "Puducherry",
-    "stateCode": "puducherry",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "puducherry-jipmer-data-entry-operator",
@@ -99,24 +450,7 @@
     "applyOnlineLink": "https://jipmer.edu.in/sites/default/files/DEO_DIAMONDS_Pathology_Dec%202026.pdf",
     "state": "Puducherry",
     "stateCode": "puducherry",
-    "scrapedAt": "2026-12-24"
-  },
-  {
-    "id": "puducherry-jipmer-various-posts",
-    "title": "JIPMER Recruitment 2026 – Various Posts Posts",
-    "shortInfo": "JIPMER has announced notification for Various Posts posts. Required qualification: Project Research Scientist II (Medical) and More, Project Research Scientist III (Medical). Last date to apply: 23-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "8",
-    "lastDate": "23-12-26",
-    "officialWebsite": "https://jipmer.edu.in/sites/default/files/Advertisement%20Document%20-%20Humane%20Study_0.pdf",
-    "notificationLink": "https://jipmer.edu.in/sites/default/files/Advertisement%20Document%20-%20Humane%20Study_0.pdf",
-    "applyOnlineLink": "https://jipmer.edu.in/sites/default/files/Advertisement%20Document%20-%20Humane%20Study_0.pdf",
-    "state": "Puducherry",
-    "stateCode": "puducherry",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "puducherry-nit puducherry-project-associate-i",
@@ -133,7 +467,7 @@
     "applyOnlineLink": "https://www.nitpy.ac.in/assets/docs/opportunities/2026/PAISRO2026/48_ISRO_RESPOND%20(2).pdf",
     "state": "Puducherry",
     "stateCode": "puducherry",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "puducherry-ppcl-stenographer-gr-ii-stenographer-gr-i",
@@ -150,7 +484,7 @@
     "applyOnlineLink": "https://dpar.py.gov.in/SS2/Deputation/DepuCirPPCL14Dec26.pdf",
     "state": "Puducherry",
     "stateCode": "puducherry",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "puducherry-dwbcm puducherry-consultant",
@@ -167,7 +501,7 @@
     "applyOnlineLink": "https://py.gov.in/sites/default/files/dswbc14122026rect.pdf",
     "state": "Puducherry",
     "stateCode": "puducherry",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "puducherry-pondicherry university-various-posts",
@@ -184,7 +518,7 @@
     "applyOnlineLink": "https://www.pondiuni.edu.in/wp-content/uploads/2026/12/AdvtofJRF-DepartmentofCoastalDisasterManagement11122026.pdf",
     "state": "Puducherry",
     "stateCode": "puducherry",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "puducherry-pwd-superintending-engineer",
@@ -201,6 +535,6 @@
     "applyOnlineLink": "https://pwd.py.gov.in/sites/default/files/se-deputation.pdf",
     "state": "Puducherry",
     "stateCode": "puducherry",
-    "scrapedAt": "2026-12-24"
+    "scrapedAt": "2026-12-25"
   }
 ]

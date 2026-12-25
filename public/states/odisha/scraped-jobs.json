@@ -9,12 +9,85 @@
     "district": "State Level",
     "vacancies": "294",
     "lastDate": "04-02-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ossc-je-civil-recruitment-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/ossc-je-civil-recruitment-2027/",
+    "officialWebsite": "https://www.ossc.gov.in",
+    "notificationLink": "https://www.ossc.gov.in/Public/OSSC/Default.aspx",
     "applyOnlineLink": "https://govtjobguru.in/jobs/ossc-je-civil-recruitment-2027/",
     "state": "Odisha",
     "stateCode": "odisha",
-    "scrapedAt": "2026-12-25"
+    "scrapedAt": "2026-12-25",
+    "fees": [
+      {
+        "category": "General/OBC/SEBC/Others (excluding SC, ST, PwD)",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "SC/ST/PwD",
+        "fee": "Nil (Exempted)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Registration and Payment of Examination Fees Start Date",
+        "date": "02/01/2027"
+      },
+      {
+        "event": "Online Registration and Payment of Examination Fees End Date",
+        "date": "01/02/2027"
+      },
+      {
+        "event": "Submission of Online Application Form Start Date",
+        "date": "02/01/2027"
+      },
+      {
+        "event": "Submission of Online Application Form End Date",
+        "date": "04/02/2027"
+      },
+      {
+        "event": "Editing of Online Application Form Start Date",
+        "date": "02/01/2027"
+      },
+      {
+        "event": "Editing of Online Application Form End Date",
+        "date": "07/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Junior Engineer (Civil) – Engineer-in-Chief, Water Resources, Odisha, Bhubaneswar",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer (Civil) – Engineer-in-Chief, Civil, Odisha, Bhubaneswar",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Architectural Assistant – Chief Architect, Odisha, Bhubaneswar",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website of OSSC at www.ossc.gov.in.",
+      "Click on the “APPLY ONLINE” button on the home page.",
+      "New users must click on “NEW USER” to register. A User ID and Password will be generated upon successful registration.",
+      "Log in using the generated credentials and fill in the Online Application Form carefully.",
+      "Upload scanned copies of required documents including educational qualification certificates, mark sheets, caste certificate, PwD certificate (if applicable), Ex-Servicemen documents (if applicable), Sports Identity Card (if applicable), and NOC (if applicable).",
+      "Upload recent passport-size colour photograph (jpg/jpeg, 20kb–100kb) and full specimen signature &amp; left/right thumb impression (jpg/jpeg, up to 20kb).",
+      "Pay the examination fee of Rs. 500/- online through the Odisha Treasury portal (not applicable for SC/ST/PwD candidates).",
+      "Provide valid bank account details (Account Number, IFSC Code, Account Holder Name, Bank Branch Name) for fee refund.",
+      "Submit the Online Application Form before the closing date of 04.02.2027.",
+      "Candidates may edit/rectify the application within the stipulated editing period (up to 07.02.2027), but only once.",
+      "Take a printout of the submitted Online Application Form for future reference.",
+      "No physical/hard copy of the application needs to be submitted."
+    ]
   },
   {
     "id": "odisha-ossc-junior-assistant-inspector-of-supplies-amp-other",
@@ -26,12 +99,225 @@
     "district": "State Level",
     "vacancies": "1144",
     "lastDate": "",
-    "officialWebsite": "https://govtjobguru.in/jobs/ossc-cgl-notification-2026/",
+    "officialWebsite": "https://ossc.gov.in",
     "notificationLink": "https://govtjobguru.in/jobs/ossc-cgl-notification-2026/",
     "applyOnlineLink": "https://govtjobguru.in/jobs/ossc-cgl-notification-2026/",
     "state": "Odisha",
     "stateCode": "odisha",
-    "scrapedAt": "2026-12-25"
+    "scrapedAt": "2026-12-25",
+    "fees": [],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "23/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Auditor (DTET under Skill Development and Technical Education Department)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Auditor (Directorate of Handicrafts)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Inspector of Textiles (Directorate of Textiles and Handlooms)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Employment Officer (JEO)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sub-Divisional Financial Service and Savings Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Gram Panchayat Development Officer (GPDO)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Inspector of Supplies",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Welfare Extension Officer (WEO)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - HOD (Board of Revenue, Odisha)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - HOD (Directorate of Museum, OLL & Culture)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - HOD (Directorate of Archaeology, OLL & Culture)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - HOD (STA, Commerce & Transport - Sl.12)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - State Cadre/Field Office (STA, Commerce & Transport - Sl.13)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - DGPO cadre/HoD cadre (DG & IG of Police/State Police HQ)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - HOD (Revenue Divisional Commissioner, Central Division)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - HOD (Revenue Divisional Commissioner, Northern Division)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - HOD (Revenue Divisional Commissioner, Southern Division)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - HOD (Directorate of Animal Husbandry & Veterinary Services - Sl.18)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Under Sub-ordinate Offices of ARD Sector (Directorate of Animal Husbandry & Veterinary Services - Sl.19)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - HOD (Engineer-in-Chief, Water Resources)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - HOD (Chief Engineer and Director, Ground Water Development)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - HOD (Chief Engineer, Minor Irrigation - Sl.22)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - State Cadre (Chief Engineer, Minor Irrigation - Sl.23)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - HOD (Directorate of Mines & Geology)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Auditor (Director, Municipal Administration, H&UD Department)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Odisha Municipal Ministerial Cadre (Director, Municipal Administration, H&UD Department)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Inspector of Cooperative Society (Directorate of Handicrafts) [Note-1]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - HOD (Odisha Staff Selection Commission) [Note-1]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website of OSSC at www.ossc.gov.in.",
+      "Look for the detailed advertisement and Online Application link once activated.",
+      "Register and fill in the Online Application Form with required details.",
+      "Upload necessary documents as specified in the detailed advertisement.",
+      "Pay the application fee (if applicable) as per the detailed advertisement.",
+      "Submit the application form and take a printout for future reference."
+    ]
   },
   {
     "id": "odisha-optcl-chief-general-manager-it-e-10-grade-",
@@ -128,131 +414,12 @@
     "district": "State Level",
     "vacancies": "18",
     "lastDate": "07-02-27",
-    "officialWebsite": "https://ossc.gov.in",
-    "notificationLink": "https://govtjobguru.in/wp-content/uploads/2026/12/Culture_advt-20261.pdf",
+    "officialWebsite": "https://govtjobguru.in/jobs/ossc-assistant-lecturer-and-instructor-recruitment-2026-27/",
+    "notificationLink": "https://govtjobguru.in/jobs/ossc-assistant-lecturer-and-instructor-recruitment-2026-27/",
     "applyOnlineLink": "https://govtjobguru.in/jobs/ossc-assistant-lecturer-and-instructor-recruitment-2026-27/",
     "state": "Odisha",
     "stateCode": "odisha",
-    "scrapedAt": "2026-12-25",
-    "fees": [
-      {
-        "category": "General/OBC/SEBC (Non-SC/ST/PwD)",
-        "fee": "₹500/-"
-      },
-      {
-        "category": "SC/ST/PwD",
-        "fee": "Nil (Exempted)"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Online Registration Start Date",
-        "date": "05/01/2027"
-      },
-      {
-        "event": "Online Registration End Date",
-        "date": "04/02/2027"
-      },
-      {
-        "event": "Payment of Examination Fees Start Date",
-        "date": "05/01/2027"
-      },
-      {
-        "event": "Payment of Examination Fees End Date",
-        "date": "04/02/2027"
-      },
-      {
-        "event": "Submission of Online Application Form Start Date",
-        "date": "05/01/2027"
-      },
-      {
-        "event": "Submission of Online Application Form End Date",
-        "date": "07/02/2027"
-      },
-      {
-        "event": "Editing of Online Application Form Start Date",
-        "date": "05/01/2027"
-      },
-      {
-        "event": "Editing of Online Application Form End Date",
-        "date": "10/02/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Assistant Lecturer in Tabla",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Assistant Lecturer in Odissi Vocal",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Assistant Lecturer in Odissi Pakhwaj",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Instructor in Oil Painting",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Instructor in Painting",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Instructor in Indian Painting",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Instructor in Applied Art",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Instructor in Graphic Art",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Instructor in Modelling & Sculpture",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official OSSC website: www.ossc.gov.in",
-      "Click on the relevant recruitment advertisement link.",
-      "Register online and fill in the Online Application Form with correct details.",
-      "Upload scanned copies of required documents (photograph, signature, certificates, etc.).",
-      "Pay the examination fee of ₹500/- (if applicable) through the Odisha Treasury portal linked with the online application form.",
-      "Submit the Online Application Form before 23:59 hours of 07.02.2027.",
-      "Edit/rectify the application (if needed) before 10.02.2027 (only once within the stipulated date).",
-      "Take a printout of the submitted Online Application Form for future reference."
-    ]
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "odisha-kv hinjilicut-regional-language-teacher-odia-",
@@ -859,39 +1026,11 @@
     "vacancies": "120",
     "lastDate": "15-01-27",
     "officialWebsite": "https://govtjobguru.in/jobs/samagra-shiksha-kalahandi-srp-recruitment-2026-27/",
-    "notificationLink": "https://kalahandi.odisha.gov.in/sites/default/files/2026-12/3347%20Notification.pdf",
+    "notificationLink": "https://govtjobguru.in/jobs/samagra-shiksha-kalahandi-srp-recruitment-2026-27/",
     "applyOnlineLink": "https://govtjobguru.in/jobs/samagra-shiksha-kalahandi-srp-recruitment-2026-27/",
     "state": "Odisha",
     "stateCode": "odisha",
-    "scrapedAt": "2026-12-25",
-    "fees": [
-      {
-        "category": "Fee",
-        "fee": "Not Mentioned"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Last date for submission of application",
-        "date": "15/01/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Secondary Stage Resource Person (SRP)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Interested and eligible candidates should submit their application in the prescribed format",
-      "Application should be submitted to District Project Office, Samagra Siksha, Kalahandi, Bhabanipatana through Speed Post/Registered Post only",
-      "Envelope must be superscribed as ‘Application for Engagement of SRP’",
-      "Applications received after the due date will not be considered",
-      "Incomplete applications or applications without required documents will not be considered"
-    ]
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "odisha-echs-deo-clerk-amp-more",
@@ -971,276 +1110,12 @@
     "district": "State Level",
     "vacancies": "87",
     "lastDate": "04-01-27",
-    "officialWebsite": "https://aiimsbhubaneswar.nic.in",
-    "notificationLink": "https://aiimsbhubaneswar.nic.in/wp-content/uploads/2026/12/SR-NON-ACAD-JANUARY-2027-ADVERTISMENT_0001.pdf",
-    "applyOnlineLink": "https://recruitment.aiimsbhubaneswar.edu.in/login",
+    "officialWebsite": "https://govtjobguru.in/jobs/aiims-bhubaneswar-senior-resident-2026-27/",
+    "notificationLink": "https://govtjobguru.in/jobs/aiims-bhubaneswar-senior-resident-2026-27/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/aiims-bhubaneswar-senior-resident-2026-27/",
     "state": "Odisha",
     "stateCode": "odisha",
-    "scrapedAt": "2026-12-25",
-    "fees": [
-      {
-        "category": "General/OBC Category",
-        "fee": "Rs. 1770/- (Rs. 1500/- + 18% GST) + transaction charges"
-      },
-      {
-        "category": "SC/ST/EWS Category",
-        "fee": "Rs. 1416/- (Rs. 1200/- + 18% GST) + transaction charges"
-      },
-      {
-        "category": "PWBD Category",
-        "fee": "No Application Fee"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Start Date for Application",
-        "date": "21/12/2026"
-      },
-      {
-        "event": "Last Date for Application",
-        "date": "04/01/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Anaesthesiology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Anatomy",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Biochemistry",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Cardiology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Community Medicine/Family Medicine",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Dermatology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Endocrinology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "FMT",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "General Medicine",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "General Surgery",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Hospital Administration",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Microbiology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Neonatology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Neurology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Neurosurgery",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "OBG",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Ophthalmology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Orthopaedics",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Paediatric Surgery",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Paediatrics",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Pathology/Lab Medicine",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Physical Medicine & Rehabilitation",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Physiology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Psychiatry",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Radiation Oncology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Radiodiagnosis",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Surgical Gastroenterology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Surgical Oncology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Transfusion Medicine & Blood Bank",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Trauma and Emergency - Anaesthesiology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Trauma and Emergency - Emergency Medicine",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Burn Centre - Anaesthesiology",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Burn & Plastic Surgery",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Candidates fulfilling the eligibility criteria must apply through online mode only by visiting the website: aiimsbhubaneswar.nic.in (under Recruitment &gt; Recruitment Notice &gt; Online Recruitment).",
-      "Upload scanned copies of required original certificates including Date of Birth Certificate, MBBS degree certificate, Internship Completion Certificate, Qualifying degree, Valid Medical Registration Certificate, Category Certificate (if any), Tenure completion certificate, Experience Certificates, and No Objection Certificate.",
-      "Candidates can apply for a maximum of 03 departments separately and must deposit application fee separately for each post.",
-      "Download the filled application form along with the fee receipt after submission and submit the same at the time of document verification/Interview.",
-      "Candidates working in Govt./Semi-Govt./PSU should apply through proper channel with No Objection Certificate."
-    ]
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "odisha-bric-ils-junior-research-fellow-research-associate-i",
@@ -1354,77 +1229,12 @@
     "district": "State Level",
     "vacancies": "58",
     "lastDate": "24-12-26",
-    "officialWebsite": "https://opsc.gov.in",
-    "notificationLink": "https://govtjobguru.in/wp-content/uploads/2026/12/OPSC-IMO-Recruitment-2026.pdf",
-    "applyOnlineLink": "https://opscechayan.in/#/auth/landing",
+    "officialWebsite": "https://govtjobguru.in/jobs/opsc-imo-recruitment-2026-27/",
+    "notificationLink": "https://govtjobguru.in/jobs/opsc-imo-recruitment-2026-27/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/opsc-imo-recruitment-2026-27/",
     "state": "Odisha",
     "stateCode": "odisha",
-    "scrapedAt": "2026-12-25",
-    "fees": [
-      {
-        "category": "General/OBC/SEBC/Others",
-        "fee": "Rs. 700/-"
-      },
-      {
-        "category": "SC/ST/PWD",
-        "fee": "Nil"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Start Date for Online Application & Fee Payment",
-        "date": "09/12/2026"
-      },
-      {
-        "event": "Last Date for Online Application & Fee Payment",
-        "date": "24/12/2026"
-      },
-      {
-        "event": "Date of Written Examination",
-        "date": "21/02/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Insurance Medical Officer (Group-A, Junior Branch) – Unreserved",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Insurance Medical Officer (Group-A, Junior Branch) – SEBC",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Insurance Medical Officer (Group-A, Junior Branch) – Scheduled Caste",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Insurance Medical Officer (Group-A, Junior Branch) – Scheduled Tribe",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official OPSC website at https://www.opsc.gov.in.",
-      "Register and create a PPSAN (Permanent Public Service Account Number) account on the portal.",
-      "Fill up the online application form carefully with accurate information.",
-      "Upload scanned images of passport size photograph, full signature, and Left-hand Thumb Impression (LTI).",
-      "Upload all required documents merged into a single PDF file (maximum 10 MB).",
-      "Pay the examination fee of Rs. 700/- online (not applicable for SC/ST/PWD candidates).",
-      "Submit the online application form before 24.12.2026 (05:00 PM).",
-      "Take a printout of the finally submitted online application form for future reference.",
-      "Do not submit more than one online application form through multiple PPSAN accounts."
-    ]
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "odisha-svnirtar-deo-nurse-special-educator-social-worker-amp-other",
@@ -1436,141 +1246,12 @@
     "district": "State Level",
     "vacancies": "75",
     "lastDate": "30-12-26",
-    "officialWebsite": "https://svnirtar.nic.in",
-    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ee8fe9093fbbb687bef15a38facc44d2/uploads/2026/11/202611301356947385.pdf",
-    "applyOnlineLink": "https://recruitment.svnirtar.in/",
+    "officialWebsite": "https://govtjobguru.in/jobs/svnirtar-recruitment-2026/",
+    "notificationLink": "https://govtjobguru.in/jobs/svnirtar-recruitment-2026/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/svnirtar-recruitment-2026/",
     "state": "Odisha",
     "stateCode": "odisha",
-    "scrapedAt": "2026-12-25",
-    "fees": [
-      {
-        "category": "General/OBC/EWS",
-        "fee": "Rs. 500/-"
-      },
-      {
-        "category": "SC/ST",
-        "fee": "Rs. 250/-"
-      },
-      {
-        "category": "PwD",
-        "fee": "Exempted"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Notification Date",
-        "date": "30/11/2026"
-      },
-      {
-        "event": "Online Application Link Activation",
-        "date": "01/12/2026"
-      },
-      {
-        "event": "Last Date for Online Application",
-        "date": "30/12/2026"
-      },
-      {
-        "event": "Last Date for Receipt of Hard Copy",
-        "date": "14/01/2027"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Clinical Psychologist / Rehabilitation Psychologist (Consultant)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Occupational Therapist (Consultant)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Audiologist and Speech Language Pathologist - ASLP (Consultant)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Early Interventionist (Consultant)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Special Educator (Consultant)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Physiotherapist (Consultant)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Nurse (Consultant)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Social Worker (Consultant)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Activity Teacher (Consultant)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Trained Caregivers (Consultant)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Data Entry Operator (Consultant)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Aya/Cleaner (Outsourced)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official website https://svnirtar.nic.in or https://recruitment.svnirtar.in.",
-      "The online application link will be activated on 01.12.2026 after 05:00 PM.",
-      "Fill in the online application form with all required details.",
-      "Pay the application fee online through the payment gateway available on the portal (General/OBC/EWS: Rs.500/-; SC/ST: Rs.250/-; PwD: Exempted).",
-      "Upload all required documents.",
-      "Submit the online application before 30.12.2026.",
-      "Take a printout of the online generated application and send the hard copy along with self-attested copies of relevant documents to: The Director, SVNIRTAR, Olatpur, Post: Bairoi, Dist.: Cuttack, Odisha, PIN: 754010 on or before 14.01.2027.",
-      "The envelope should be superscribed with “Application for the post of ………………………”.",
-      "Candidates applying for multiple posts must submit separate applications with separate fees for each post."
-    ]
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "odisha-iiser berhampur-associate-professor-assistant-professor-amp-more",
@@ -1599,97 +1280,12 @@
     "district": "State Level",
     "vacancies": "132",
     "lastDate": "28-12-26",
-    "officialWebsite": "https://www.ossc.gov.in",
-    "notificationLink": "https://govtjobguru.in/wp-content/uploads/2026/11/OSSC-CHSL-Recruitment-2026.pdf",
-    "applyOnlineLink": "https://www.ossc.gov.in/Public/Pages/Post_detail_information.aspx",
+    "officialWebsite": "https://govtjobguru.in/jobs/ossc-chsl-2026/",
+    "notificationLink": "https://govtjobguru.in/jobs/ossc-chsl-2026/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/ossc-chsl-2026/",
     "state": "Odisha",
     "stateCode": "odisha",
-    "scrapedAt": "2026-12-25",
-    "fees": [
-      {
-        "category": "General/SEBC/Other Candidates",
-        "fee": "₹500/-"
-      },
-      {
-        "category": "SC/ST/PwD Candidates",
-        "fee": "Nil (Exempted)"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Online Registration and Payment of Examination Fees Start Date",
-        "date": "25/11/2026"
-      },
-      {
-        "event": "Online Registration and Payment of Examination Fees End Date",
-        "date": "24/12/2026"
-      },
-      {
-        "event": "Submission of Online Application Form Start Date",
-        "date": "25/11/2026"
-      },
-      {
-        "event": "Submission of Online Application Form End Date",
-        "date": "28/12/2026"
-      },
-      {
-        "event": "Editing of Online Application Form Start Date",
-        "date": "25/11/2026"
-      },
-      {
-        "event": "Editing of Online Application Form End Date",
-        "date": "30/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Caretaker (State Cadre)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Weaving Supervisor (State Cadre)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Primary Investigator (State Cadre)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Technical Assistant (State Cadre)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Tax and Fees Collector (Special drive for ST & SC Category)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official OSSC website: www.ossc.gov.in",
-      "Click on the ‘APPLY ONLINE’ button on the home page.",
-      "New users must click on ‘NEW USER’ to register. A User ID and Password will be generated upon successful registration.",
-      "Log in using the generated credentials and fill in the Online Application Form carefully.",
-      "Upload scanned passport-size colour photograph (jpg/jpeg, 20kb–100kb), full specimen signature and left/right thumb impression (jpg/jpeg, up to 20kb), and other required documents in PDF format (100kb–500kb).",
-      "Pay the examination fee of ₹500/- (if applicable) through online mode via the Odisha Treasury portal linked with the online application form. SC/ST/PwD candidates are exempted from fee payment.",
-      "Provide valid bank account details (Account Number, IFSC code, Account holder name, Bank Branch name) for fee refund.",
-      "Submit the Online Application Form before the closing date (28.12.2026). Editing is allowed till 30.12.2026.",
-      "Take a printout of the submitted Online Application Form for future reference.",
-      "No physical/hard copy of the application needs to be submitted."
-    ]
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "odisha-icar crri-senior-medical-officer",
@@ -1718,66 +1314,12 @@
     "district": "State Level",
     "vacancies": "380",
     "lastDate": "27-12-26",
-    "officialWebsite": "https://www.osssc.gov.in",
-    "notificationLink": "https://govtjobguru.in/wp-content/uploads/2026/11/OSSSC-Laboratory-Technician-recruitment-2026.pdf",
-    "applyOnlineLink": "https://www.osssc.gov.in/Public/Pages/Post_detail_information.aspx",
+    "officialWebsite": "https://govtjobguru.in/jobs/osssc-laboratory-technician-recruitment-2026/",
+    "notificationLink": "https://govtjobguru.in/jobs/osssc-laboratory-technician-recruitment-2026/",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/osssc-laboratory-technician-recruitment-2026/",
     "state": "Odisha",
     "stateCode": "odisha",
-    "scrapedAt": "2026-12-25",
-    "fees": [
-      {
-        "category": "General/OBC/EWS/Other Categories",
-        "fee": "₹500/-"
-      },
-      {
-        "category": "SC/ST/PwD Candidates",
-        "fee": "Nil (Exempted)"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Online Registration Start Date (New User)",
-        "date": "17/11/2026"
-      },
-      {
-        "event": "Online Registration End Date (New User) (Extended Upto)",
-        "date": "22/12/2026"
-      },
-      {
-        "event": "Re-registration Start Date (Registered User)",
-        "date": "17/11/2026"
-      },
-      {
-        "event": "Re-registration End Date (Registered User) (Extended Upto)",
-        "date": "22/12/2026"
-      },
-      {
-        "event": "Online Application Submission Start Date",
-        "date": "17/11/2026"
-      },
-      {
-        "event": "Online Application Submission Last Date (Extended Upto)",
-        "date": "27/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Medical Laboratory Technician (District Cadre Group-C)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the official website www.osssc.gov.in and click on ‘Apply Online’ on the Home page.",
-      "Fresh candidates (New User) must register by clicking ‘Apply Online’. Registered Users must re-register by selecting the ‘Re-registration’ option under the Applicant Menu.",
-      "After Registration/Re-registration, login and fill up the online application form with all required details and documents.",
-      "Upload scanned passport size photograph (jpg/jpeg/png, 20kb–100kb) and full specimen signature (jpg/jpeg/png, 20kb–50kb).",
-      "Pay the examination fee of ₹500/- (if applicable) via Net Banking/Credit Card/Debit Card/UPI through the Payment Gateway. SC, ST, and PwD candidates are exempted.",
-      "Submit the online application before 17.12.2026. Print the Confirmation Page after successful payment.",
-      "Keep all original certificates and documents ready for Document Verification at a later stage."
-    ]
+    "scrapedAt": "2026-12-25"
   },
   {
     "id": "odisha-cpdo (er)-office-superintendent",

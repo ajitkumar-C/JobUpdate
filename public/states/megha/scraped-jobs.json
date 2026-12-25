@@ -60,12 +60,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-25"
+    "scrapedAt": "2026-12-25",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "megha-nit meghalaya-guest-faculty",
@@ -111,12 +156,76 @@
     "district": "State Level",
     "vacancies": "20",
     "lastDate": "12-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/meghalaya-psc-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/meghalaya-psc-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/meghalaya-psc-recruitment-2026-27/",
+    "officialWebsite": "https://mpsc.meghalaya.gov.in",
+    "notificationLink": "https://mpsc.meghalaya.gov.in/advt/Advt12Nov2026.pdf",
+    "applyOnlineLink": "https://rpa.meghalaya.gov.in/rpaonline/login",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-25"
+    "scrapedAt": "2026-12-25",
+    "fees": [
+      {
+        "category": "General/OBC",
+        "fee": "Rs. 460 (for posts 01, 02)"
+      },
+      {
+        "category": "SC/ST (Permanent residents of Meghalaya)",
+        "fee": "Rs. 350 (for posts 03, 04)"
+      },
+      {
+        "category": "Persons with Benchmark Disabilities (PWDs)",
+        "fee": "Rs. 320 (for post 05)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Application Submission Deadline (Extended Upto)",
+        "date": "12/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Engineer (Mechanical) under P.W.D (R&B), Meghalaya",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Research Officer in Finance (Economic Affairs) Department",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Athletic Coach under Directorate of Sports & Youth Affairs, Meghalaya",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Archery Coach under Directorate of Sports & Youth Affairs, Meghalaya",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Journalist under Directorate of Information and Public Relations",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates must register on the MPSC website for the first time",
+      "Fill in the required details in the online application form",
+      "Pay the application fee through e-Challan or online payment gateway",
+      "Submit the application before 17:00 hrs on 12th December, 2026",
+      "Candidates who have already registered may log in and apply directly"
+    ]
   },
   {
     "id": "megha-merb-garo-assistant-professor-lecturer-in-khasi",

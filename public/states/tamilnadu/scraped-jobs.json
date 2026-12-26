@@ -859,12 +859,60 @@
     "district": "State Level",
     "vacancies": "67",
     "lastDate": "26-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kanchipuram-district-village-panchayat-secretary-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kanchipuram-district-village-panchayat-secretary-recruitment-2026/",
+    "officialWebsite": "https://www.tnrd.tn.gov.in",
+    "notificationLink": "https://cdn.s3waas.gov.in/s31543843a4723ed2ab08e18053ae6dc5b/uploads/2026/12/17973990737137.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/kanchipuram-district-village-panchayat-secretary-recruitment-2026/",
     "state": "Tamil Nadu",
     "stateCode": "tamilnadu",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "General / Backward Classes / Most Backward Classes",
+        "fee": "Rs. 100/-"
+      },
+      {
+        "category": "Scheduled Castes / Scheduled Tribes / Differently Abled",
+        "fee": "Rs. 50/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "11/12/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "12/12/2026"
+      },
+      {
+        "event": "Last Date to Apply Online",
+        "date": "26/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Village Panchayat Secretary (Previously Announced Vacancies)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (New Vacancies of 2026)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website: www.tnrd.tn.gov.in",
+      "Find and open the application form for Village Panchayat Secretary vacancies in Kanchipuram District.",
+      "Fill in all required details including personal information, educational qualifications, caste details, and other relevant information.",
+      "Upload required documents: Educational qualification certificates, Caste certificate, Residence/Address proof, Priority certificates (if applicable), Computer knowledge certificates (if any).",
+      "Pay the application fee online: Rs. 100/- for General/BC/MBC categories; Rs. 50/- for SC/ST and Differently Abled candidates.",
+      "Submit the application online before 26.12.2026 by 11:59 PM."
+    ]
   },
   {
     "id": "tamilnadu-alagappa university-controller-of-examinations-registrar-amp-more",
@@ -978,12 +1026,435 @@
     "district": "State Level",
     "vacancies": "73",
     "lastDate": "26-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/tnrd-chengalpattu-village-panchayat-secretary-recruitment-2026-apply-online-for-73-posts/",
-    "notificationLink": "https://govtjobguru.in/jobs/tnrd-chengalpattu-village-panchayat-secretary-recruitment-2026-apply-online-for-73-posts/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/tnrd-chengalpattu-village-panchayat-secretary-recruitment-2026-apply-online-for-73-posts/",
+    "officialWebsite": "https://www.tnrd.tn.gov.in",
+    "notificationLink": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17972437119124.pdf",
+    "applyOnlineLink": "https://www.tnrd.tn.gov.in",
     "state": "Tamil Nadu",
     "stateCode": "tamilnadu",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "General / BC / MBC / OBC (Non-Priority)",
+        "fee": "Rs. 100/-"
+      },
+      {
+        "category": "SC / ST / Differently Abled",
+        "fee": "Rs. 50/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Application Start Date",
+        "date": "12/12/2026"
+      },
+      {
+        "event": "Last Date to Submit Online Application",
+        "date": "26/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Village Panchayat Secretary (General - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (General - Non Priority PSTM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (General - Non Priority, Ex-Servicemen)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (General Priority - Inter Caste Married Couple)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (General Priority - Legal Heirs of Freedom Fighters and Tamil Savants PSTM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (General Priority - Discharged Government Employees State)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (General Non-Priority - Differently Abled Blind and Low Vision)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (General Priority - Heirs who lost both parents due to Covid-19 or other reasons)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (General W - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (General W - Non Priority PSTM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (General W - Non Priority Destitute Widow)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (BC G - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (BC G - Non Priority PSTM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (BC G Priority - Studied at Govt Schools in Tamil Medium)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (BC G Priority - Destitute Widow)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (BC G - Non Priority Exservicemen)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (BC G Priority - Members of family whose lands acquired for Govt Purposes)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (BC W - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (BC W - Non Priority Destitute Widow)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (BC W - Non Priority PSTM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (BC Muslim G Priority - Members of family killed or disabled in war)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (BC Muslim W - Non Priority Destitute Widow)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (MBC & DNC G - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (MBC & DNC G - Non Priority PSTM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (MBC & DNC G - Non Priority Differently Abled Locomotor Disability)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (MBC & DNC G - Non Priority Exservicemen)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (MBC & DNC G Priority - First Generation Graduate)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (MBC & DNC G Priority - Dependant of Ex-Servicemen / Serving Personnel)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (MBC & DNC W - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (MBC & DNC W - Non Priority Destitute Widow)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (SC G - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (SC G - Non Priority PSTM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (SC G Priority - Disabled Ex-Servicemen)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (SC G Priority - Indian Nationals Returning from Burma/Sri Lanka/Kenya/Uganda/Tanzania)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (SC W - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (SC W - Non Priority Destitute Widow)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (SCA G - Non Priority PSTM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (SCA W Priority - PSTM Destitute Widow)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary (ST G Priority - PSTM Differently Abled)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (General - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (General - Non Priority PSTM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (General Priority - Hindi Pandits and other language Pandits ousted due to two Language Formula)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (General W - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (General W - Non Priority Differently Abled Deaf & Hearing Impaired)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (BC G - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (BC G Priority - Inmates and Ex-inmates of Approved Schools and Vigilance Institutions)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (BC W - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (MBC & DNC G - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (MBC & DNC G - Non Priority PSTM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (MBC & DNC G Priority - Persons freed from bonded Labour System)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (MBC & DNC W - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (MBC & DNC W - Non Priority PSTM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (SC G - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (SC G - Non Priority Ex-Servicemen)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (SC G Priority - Persons served in Territorial Army for more than six months)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Village Panchayat Secretary - Newly Added (SCA G - Non Priority)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website: www.tnrd.tn.gov.in",
+      "Click on the application link for Chengalpattu District Village Panchayat Secretary Recruitment.",
+      "Fill in the online application form with required personal, educational, and community details.",
+      "Upload necessary certificates including educational qualification, community certificate, nativity certificate, and priority certificates as applicable.",
+      "Pay the application fee online (Rs. 100/- for General/BC/MBC or Rs. 50/- for SC/ST/Differently Abled).",
+      "Submit the application before 26.12.2026 at 11:59 PM.",
+      "Take a printout of the submitted application for future reference."
+    ]
   },
   {
     "id": "tamilnadu-thoothukudi dcpu-social-worker",
@@ -1420,12 +1891,116 @@
     "district": "State Level",
     "vacancies": "56",
     "lastDate": "04-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/nlc-nurse-paramedics-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/nlc-nurse-paramedics-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/nlc-nurse-paramedics-recruitment-2026-27/",
+    "officialWebsite": "https://www.nlcindia.in",
+    "notificationLink": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/99399",
+    "applyOnlineLink": "https://web.nlcindia.in/rec092026/index.php",
     "state": "Tamil Nadu",
     "stateCode": "tamilnadu",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "UR / EWS / OBC (NCL) candidates",
+        "fee": "INR 486/- (Application Fee: INR 250/- + Processing Fee: INR 236/- inclusive of 18% GST)"
+      },
+      {
+        "category": "SC / ST / PwBD / Ex-Servicemen candidates",
+        "fee": "INR 236/- (Processing Fee only, inclusive of 18% GST; Application Fee exempted)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening of Online Registration",
+        "date": "05/12/2026"
+      },
+      {
+        "event": "Closing of Online Registration",
+        "date": "04/01/2027"
+      },
+      {
+        "event": "Last Date for Online Payment of Fees",
+        "date": "04/01/2027"
+      },
+      {
+        "event": "Last Date for Online Submission of Application (for candidates who have already registered and paid fees)",
+        "date": "06/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Nurse",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Male Nursing Assistant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Female Nursing Assistant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Maternity Assistant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Radiographer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Lab Technician",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Dialysis Technician",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Emergency Care Technician",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physiotherapist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official NLCIL website at www.nlcindia.in.",
+      "Navigate to the Online Application Portal available on the NLCIL Careers page.",
+      "Ensure you have a valid mobile number and active personal email ID before registering.",
+      "Register and fill in the online application form with accurate details.",
+      "Upload all required scanned self-attested documents/certificates in the prescribed format and file size.",
+      "Pay the non-refundable application fee and processing fee through e-payment (State Bank Collect).",
+      "Submit the application online before the closing date and time (04/01/2027 at 17:00 hrs).",
+      "Take a printout of the registration cum application form for future reference and produce it at the time of Document/Certificate verification.",
+      "No manual/paper applications will be entertained."
+    ]
   },
   {
     "id": "tamilnadu-chennai port authority-chief-engineer-hod-",
@@ -1454,12 +2029,182 @@
     "district": "State Level",
     "vacancies": "1166",
     "lastDate": "06-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/tnpsc-ctse-non-interview-ii-notification-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/tnpsc-ctse-non-interview-ii-notification-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/tnpsc-ctse-non-interview-ii-notification-2026/",
+    "officialWebsite": "https://tnpsc.gov.in/",
+    "notificationLink": "https://tnpsc.gov.in/document/english/CTS%20-Non%20Interview-II%20English.pdf",
+    "applyOnlineLink": "https://apply.tnpscexams.in/secure?app_id=UElZMDAwMDAwMQ==",
     "state": "Tamil Nadu",
     "stateCode": "tamilnadu",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "General/Others (per subject paper)",
+        "fee": "Rs.100/-"
+      },
+      {
+        "category": "Additional subject paper (each)",
+        "fee": "Rs.100/- additional"
+      },
+      {
+        "category": "Ex-Servicemen (Free Chances)",
+        "fee": "2 Free Chances"
+      },
+      {
+        "category": "Backward Classes (Free Chances)",
+        "fee": "3 Free Chances"
+      },
+      {
+        "category": "SCs/SC(A)s/STs/Persons with Benchmark Disability/Destitute Widow",
+        "fee": "Full Exemption"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Date of Notification",
+        "date": "04/12/2026"
+      },
+      {
+        "event": "Commencement of Online Application",
+        "date": "08/12/2026"
+      },
+      {
+        "event": "Last Date for Online Application Submission",
+        "date": "06/01/2027"
+      },
+      {
+        "event": "Application Correction Window Start",
+        "date": "10/01/2027"
+      },
+      {
+        "event": "Application Correction Window End",
+        "date": "12/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Accounts Officer (Post Code: 3740) - Tamil Nadu Power Distribution Corporation Limited",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Engineer (Civil) (Post Code: 3270) - Tamil Nadu Water Supply and Drainage Board",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Engineer (Mechanical) (Post Code: 3275) - Tamil Nadu Water Supply and Drainage Board",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Hydro Geologist (Post Code: 3857) - Tamil Nadu Water Supply and Drainage Board",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Engineer (Civil) (Post Code: 3859) - Greater Chennai Corporation",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Engineer (Electrical) (Post Code: 3861) - Greater Chennai Corporation",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Engineer (Mechanical) (Post Code: 3860) - Greater Chennai Corporation",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Engineer (Mechanical) (Post Code: 3268) - Tamil Nadu Power Distribution Corporation Limited",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Engineer (Civil) (Post Code: 3267) - Tamil Nadu Power Distribution Corporation Limited",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Engineer (Electrical) (Post Code: 3266) - Tamil Nadu Power Distribution Corporation Limited",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Manager (Fisheries) (Post Code: 3797) - Tamil Nadu Fisheries Development Corporation Limited",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Engineer (Electrical) (Post Code: 3855) - Tamil Nadu Small Industries Development Corporation",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Engineer (Civil) (Post Code: 3273) - Tamil Nadu Adi Dravidar Housing and Development Corporation Limited",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Executive (Mechanical) (Post Code: 3383) - Tamil Nadu Cements Corporation Limited",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Executive (P&A) (Post Code: 3604) - Tamil Nadu Cements Corporation Limited",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Tester Chemical (Post Code: 3849) - Tamil Nadu Power Distribution Corporation Limited",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Commission’s official website: www.tnpscexams.in",
+      "Complete One Time Registration (OTR) by paying Rs.150/- as registration fee (valid for 5 years). Link Aadhaar number with OTR (mandatory).",
+      "Log in using your User ID and Password created during OTR.",
+      "Click ‘APPLY’ against the notified post and fill in the online application form.",
+      "Upload a recent passport-size photograph (taken on or after the date of notification), signature, and all required supporting documents.",
+      "Choose subject paper(s) for which you are eligible and select two preferred examination centre districts.",
+      "Pay the examination fee of Rs.100/- (plus Rs.100/- for each additional subject paper) through Net Banking / Credit Card / Debit Card / UPI.",
+      "Preview the application carefully before final submission and click ‘SUBMIT’.",
+      "Note the Application Number/ID generated after successful payment for future reference.",
+      "If corrections are needed, use the Application Correction Window from 10.01.2027 to 12.01.2027."
+    ]
   },
   {
     "id": "tamilnadu-balmer lawrie-assistant-manager-deputy-manager-amp-more",
@@ -1522,12 +2267,91 @@
     "district": "State Level",
     "vacancies": "215",
     "lastDate": "28-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-supervisor-trainee-recruitment-2026/",
+    "officialWebsite": "https://careers.bhel.in",
+    "notificationLink": "https://careers.bhel.in/et_st_2027/ST%20Detailed%20AD%202026.pdf",
+    "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
     "state": "Tamil Nadu",
     "stateCode": "tamilnadu",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "UR/EWS/OBC",
+        "fee": "Rs. 600 (Exam Fee) + Rs. 400 + GST (Processing Fee) = Rs. 1072 Total"
+      },
+      {
+        "category": "SC/ST/PWD/Ex-Servicemen",
+        "fee": "NIL (Exam Fee) + Rs. 400 + GST (Processing Fee) = Rs. 472 Total"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening of Online Application",
+        "date": "25/11/2026"
+      },
+      {
+        "event": "Closing of Online Application",
+        "date": "28/12/2026"
+      },
+      {
+        "event": "Date of Examination",
+        "date": "27/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Supervisor Trainee (Mechanical)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (Electrical)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (Electronics)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (Civil)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (HR)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor Trainee (Finance)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official BHEL Careers website at https://careers.bhel.in",
+      "Read the detailed instructions and eligibility criteria carefully before applying.",
+      "Register and fill in the Online Application Form with accurate personal, educational, and category details as per SSC/Matriculation Certificate.",
+      "Indicate preferences for Manufacturing Units or Power Sector Sites as applicable against vacancies in respective disciplines.",
+      "Upload required documents/photographs as specified.",
+      "Pay the applicable non-refundable Application Fee and Processing Fee online via Internet Banking/Debit Card/Credit Card.",
+      "Submit the application successfully and note the transaction/reference number for payment.",
+      "Candidates are advised to retain a valid e-mail ID active for at least one year for all future communications from BHEL.",
+      "No other mode of application will be entertained."
+    ]
   },
   {
     "id": "tamilnadu-bhel-engineer-executive-trainee-2027",
@@ -1539,12 +2363,98 @@
     "district": "State Level",
     "vacancies": "200",
     "lastDate": "28-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-engineer-trainee-recruitment-2026-27/",
+    "officialWebsite": "https://careers.bhel.in",
+    "notificationLink": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
+    "applyOnlineLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html",
     "state": "Tamil Nadu",
     "stateCode": "tamilnadu",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "UR/EWS/OBC",
+        "fee": "Rs. 1072 (Examination Fee Rs. 600 + Processing Fee Rs. 400 + GST)"
+      },
+      {
+        "category": "SC/ST/PWD/Ex-Servicemen",
+        "fee": "Rs. 472 (Processing Fee Rs. 400 + GST; Examination Fee NIL)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening of Online Application",
+        "date": "25/11/2026"
+      },
+      {
+        "event": "Closing of Online Application",
+        "date": "28/12/2026"
+      },
+      {
+        "event": "Date of Examination",
+        "date": "27/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Engineer Trainee – Mechanical",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer Trainee – Electrical",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer Trainee – Electronics",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer Trainee – Civil",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Executive Trainee – HR",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Executive Trainee – Finance",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Engineer Trainee – IT/CS",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official BHEL careers website: https://careers.bhel.in",
+      "Read the detailed instructions and eligibility criteria carefully before applying.",
+      "Register and fill in the Online Application Form with accurate personal, educational, and category details.",
+      "Indicate preferences for Manufacturing Units or Power Sector Sites as applicable against vacancies in respective disciplines.",
+      "Upload required documents as specified.",
+      "Pay the applicable non-refundable Application Fee and Processing Fee online via Internet Banking/Debit Card/Credit Card.",
+      "Submit the application form online. In case of multiple submissions, only the last submitted application will be considered.",
+      "Retain a copy of the submitted application and payment receipt for future reference.",
+      "Candidates are advised to keep their registered e-mail ID active for at least one year for important communications from BHEL."
+    ]
   },
   {
     "id": "tamilnadu-sfio-assistant-director-deputy-director-amp-other",
@@ -1556,12 +2466,143 @@
     "district": "State Level",
     "vacancies": "42",
     "lastDate": "Within",
-    "officialWebsite": "https://govtjobguru.in/jobs/sfio-director-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/sfio-director-recruitment-2026/",
+    "officialWebsite": "https://sfio.gov.in/",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202611181705251613.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/sfio-director-recruitment-2026/",
     "state": "Tamil Nadu",
     "stateCode": "tamilnadu",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Last Date to Apply (within 60 days from the date of publication of this advertisement in the Employment News)",
+        "date": ""
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Joint Director (Capital Market)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Joint Director (Forensic Audit)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Director (Corporate Law)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Director (Forensic Audit)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Director (Investigation)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Principal Private Secretary",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Director (Banking)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Director (Capital Market)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Director (Corporate Law)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Director (Customs & Central Excise)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Director (Forensic Audit)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Director (Investigation)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Director (Taxation)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Prosecutor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director (Investigation)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates must be willing and eligible government servants (private candidates need not apply).",
+      "Separate applications must be forwarded for each post as per the prescribed proforma.",
+      "Applications must be forwarded through proper channel to: The Director, Serious Fraud Investigation Office, Pt. Deendayal Antyodaya Bhawan, CGO Complex, Lodhi Road, New Delhi-110003.",
+      "Applications must be sent by Speed Post within 60 days from the date of publication of this advertisement in the Employment News.",
+      "Attach photocopies of self-attested copies of educational qualifications.",
+      "Attach up-to-date ACRs/APARs for the last 5 years, duly attested (on each page) by an officer of the level of Under Secretary or above.",
+      "Attach Vigilance Clearance Certificate and Integrity Certificate.",
+      "Attach Certificate of major/minor penalty imposed on the officer during the last 10 years.",
+      "The Cadre Controlling Authority must certify that the particulars furnished by the officer have been verified and found correct.",
+      "Applications received without ACRs/APARs, Vigilance Clearance, self-attested copies of Educational Qualification, or otherwise found incomplete will not be considered."
+    ]
   },
   {
     "id": "tamilnadu-chennai port authority-pilot-class-i-",

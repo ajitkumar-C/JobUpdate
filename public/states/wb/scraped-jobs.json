@@ -145,12 +145,128 @@
     "district": "State Level",
     "vacancies": "184",
     "lastDate": "16-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/cmoh-murshidabad-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/cmoh-murshidabad-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/cmoh-murshidabad-recruitment-2026-27/",
+    "officialWebsite": "https://wbhealth.gov.in",
+    "notificationLink": "https://cdn.s3waas.gov.in/s3c9f0f895fb98ab9159f51fd0297e236d/uploads/2026/12/17979385953271.pdf",
+    "applyOnlineLink": "https://cdn.s3waas.gov.in/s3c9f0f895fb98ab9159f51fd0297e236d/uploads/2026/12/17979385953271.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Application Start Date",
+        "date": "24/12/2026"
+      },
+      {
+        "event": "Last Date of Online Registration",
+        "date": "14/01/2027"
+      },
+      {
+        "event": "Last Date of Final Submission",
+        "date": "16/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Block Data Manager (BDM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "CHA-U for Urban Health & Wellness Centre (UHWC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "CHA-U for UPHC under NUHM",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "District PPM Coordinator under NTEP",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Multi Rehabilitation Worker - NPHCE",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pharmacist - NUHM",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Treatment Supervisor (STS) under NTEP",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Tuberculosis Laboratory Supervisor (STLS) under NTEP",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Tuberculosis Health Visitor (TBHV) under NTEP",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Block Programme Coordinator - ASHA (BPC-ASHA) under NHM",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Staff Nurse - NUHM (UPHC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Staff Nurse - UHWC",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website of Health &amp; Family Welfare Department of Government of West Bengal: wbhealth.gov.in",
+      "On the Home page, under E-Governance, go to ‘Online Recruitment’ and click on it.",
+      "Find the specific post and start filling up the application form. First step is ‘continue registration’, then ‘continue after registration’ form fill up.",
+      "Only online applications will be accepted. Candidates should apply only once for one post.",
+      "Upload proper photograph and signature as required.",
+      "Complete the online registration before 14/01/2027 (12:00 midnight) and final submission before 16/01/2027 (12:00 midnight).",
+      "After uploading the online application, take a printout of the filled-in application and retain it for document verification.",
+      "Keep the online registration number for future reference."
+    ]
   },
   {
     "id": "wb-sit west bengal-sector-expert-team-lead",
@@ -315,12 +431,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "wb-dlsa kolkata-para-legal-volunteer-adhikar-mitra-",
@@ -383,12 +544,68 @@
     "district": "State Level",
     "vacancies": "75",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/iocl-haldia-apprentice-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/iocl-haldia-apprentice-2026/",
+    "officialWebsite": "https://iocl.com/",
+    "notificationLink": "https://iocl.com/admin/img/Apprenticeships/Files/30185c04a1c34c0e8737f06c2a6e168b.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/iocl-haldia-apprentice-2026/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening of Online Application",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Last Date of Submission of Online Application",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Tentative Date of Publication of List of Candidates Called for Document Verification",
+        "date": "07/01/2027"
+      },
+      {
+        "event": "Tentative Date of Document Verification (15/01/2027 to 18/01/2027)",
+        "date": ""
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Trade Apprentice - Attendant Operator (Chemical Plant) [Code 101, Discipline - Chemical]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Trade Apprentice (Boiler) [Code 103, Discipline - Mechanical]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician Apprentice [Code 105, Discipline - Mechanical]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit IOCL website www.iocl.com from 17-12-2026 till 31-12-2026.",
+      "Step I: For Post Codes 101 &amp; 103, register on NAPS portal at https://apprenticeshipindia.gov.in/. For Post Code 105, register on NATS portal at https://nats.education.gov.in. Apply to the relevant apprenticeship opportunity listed for IOCL Haldia Refinery.",
+      "Ensure your NAPS/NATS profile (personal details, educational details, category, aggregate percentage) is 100% correctly updated before applying.",
+      "Step II: After applying on NAPS/NATS portal, mandatorily submit additional details via the Microsoft Form link available on the IOCL website under ‘What’s New’ &gt; ‘Engagement of Apprentices at Haldia Refineries-2026-27-II’ &gt; ‘Click here to submit additional information on MS Form – Haldia Refinery’. Submit only one response.",
+      "Completion of both Step I and Step II is compulsory for the application to be considered.",
+      "Candidates must have a valid and active Apprentice Registration/Enrolment Number on NAPS/NATS portal.",
+      "A candidate can apply for only one trade/discipline of their choice."
+    ]
   },
   {
     "id": "wb-grse-hr-trainee",
@@ -400,12 +617,45 @@
     "district": "State Level",
     "vacancies": "06",
     "lastDate": "26-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/grse-hr-trainee-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/grse-hr-trainee-recruitment-2026/",
+    "officialWebsite": "https://www.grse.in",
+    "notificationLink": "https://jobapply.in/grse2026app/Adv-HR.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/grse-hr-trainee-recruitment-2026/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening Date for Online Registration",
+        "date": "05/12/2026"
+      },
+      {
+        "event": "Closing Date for Online Registration",
+        "date": "26/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "HR Trainee",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the ‘Career Section’ of GRSE website: www.grse.in or https://jobapply.in/grse2026app.",
+      "Fill in the Online Application Form with correct details.",
+      "Keep ready a valid e-mail ID, mobile number, and scanned passport size colour photograph (max. 100 KB) before filling the form.",
+      "After filing the Online Application, take a printout of the auto-generated filled-in Application Format and put your signature at designated places.",
+      "Keep a copy of the Application printout. Hard copy is NOT required to be sent to GRSE by post but must be produced at the time of document verification.",
+      "Last date for online application: 26.12.2026 (2359 hrs.)."
+    ]
   },
   {
     "id": "wb-iit kharagpur-security-inspector-assistant-security-officer-gr-i",
@@ -468,12 +718,107 @@
     "district": "State Level",
     "vacancies": "38",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/dhfws-jalpaiguri-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/dhfws-jalpaiguri-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/dhfws-jalpaiguri-recruitment-2026/",
+    "officialWebsite": "https://jalpaiguri.gov.in",
+    "notificationLink": "https://cdn.s3waas.gov.in/s3fccb60fb512d13df5083790d64c4d5dd/uploads/2026/12/17974107791977.pdf",
+    "applyOnlineLink": "https://wbhealth.gov.in",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "No Fee"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Registration & Application Start Date",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Online Registration End Date",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Online Application End Date",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Document Verification - Medical Officer AYUSH (Male) RBSK",
+        "date": "11/01/2027"
+      },
+      {
+        "event": "Document Verification - Medical Officer AYUSH (Female) RBSK",
+        "date": "13/01/2027"
+      },
+      {
+        "event": "Document Verification - Pharmacist (RBSK)",
+        "date": "14/01/2027"
+      },
+      {
+        "event": "Document Verification - Public Health Manager (NUHM)",
+        "date": "15/01/2027"
+      },
+      {
+        "event": "Document Verification - Pharmacist (NUHM)",
+        "date": "14/01/2027"
+      },
+      {
+        "event": "Computer Test - Public Health Manager (NUHM)",
+        "date": "28/01/2028"
+      },
+      {
+        "event": "Computer Test - Pharmacist (NUHM)",
+        "date": "29/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Medical Officer AYUSH (MHT) (Male) (RBSK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Medical Officer AYUSH (MHT) (Female) (RBSK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pharmacist (RBSK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Public Health Manager (NUHM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pharmacist (NUHM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website: https://wbhealth.gov.in",
+      "Register online from 17.12.2026 (12:00 AM IST) to 30.12.2026 (11:59 PM IST).",
+      "Fill in the online application form in the prescribed format.",
+      "Submit the online application by 31.12.2026 (11:59 PM IST).",
+      "Ensure all essential qualifications are completed on or before 17.12.2026.",
+      "No application fee is required.",
+      "Do NOT send hard copies by post, courier, or by hand.",
+      "Produce all original documents and self-attested photocopies at the time of Document Verification as notified."
+    ]
   },
   {
     "id": "wb-aiims kalyani-project-research-scientist",

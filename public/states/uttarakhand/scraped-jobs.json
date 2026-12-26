@@ -417,12 +417,164 @@
     "district": "State Level",
     "vacancies": "49",
     "lastDate": "14-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/csir-cbri-technician-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/csir-cbri-technician-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/csir-cbri-technician-recruitment-2026-27/",
+    "officialWebsite": "https://www.cbri.res.in",
+    "notificationLink": "https://cbri.res.in/wp-content/uploads/2026/12/Technician-advt.-F.pdf",
+    "applyOnlineLink": "https://tiru.ngri.res.in/cbri_tech/",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "General/OBC/EWS (Male)",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "SC/ST/PwBD/Women/Ex-Servicemen",
+        "fee": "Nil (Exempted)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "15/12/2026"
+      },
+      {
+        "event": "Last Date for Online Application",
+        "date": "14/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Technician (1) - Draughtsman (Civil/Architecture) [TECH-2601]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Mason [TECH-2602]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Electrician [TECH-2603]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Instrumentation [TECH-2604]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Machinist [TECH-2605]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - LACP (Laboratory Assistant in Chemical Plant) [TECH-2606]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Welder [TECH-2607]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Fitter [TECH-2608]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - COPA (Computer Operator and Programming Assistant) [TECH-2609]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Carpenter [TECH-2610]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Digital Photographer/Videographer [TECH-2611]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Horticulture [TECH-2612]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Library & Information Science [TECH-2613]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Catering and Hospitality Assistant [TECH-2614]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - MLT (Medical Lab Technician) [TECH-2615]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Staff Nurse [TECH-2616]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Plumber [TECH-2617]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website https://www.cbri.res.in/ and click on the ‘New Registration’ button.",
+      "Register with a valid Email Address and Mobile Number to get login credentials.",
+      "Login using credentials and fill in the Online Application Form carefully.",
+      "Upload latest passport size colour photograph (not selfie), signature, and all relevant certificates/documents at the specified places.",
+      "Pay the application fee of Rs. 500/- (wherever applicable) through SBI Collect online payment in favour of ‘Director, CSIR-CBRI’.",
+      "Candidates applying for more than one post code must submit separate online applications with separate fee payment receipts for each post code.",
+      "Verify all details, update payment information if applicable, and click ‘Final Submit’ to successfully submit the application.",
+      "Take a printout of the completed application form for future reference. Do NOT send a hard copy after online submission.",
+      "Candidates currently working in CSIR/Government Organizations/Autonomous Bodies/PSUs etc. must upload a ‘No Objection Certificate’ (NOC) from their employer."
+    ]
   },
   {
     "id": "uttarakhand-echs joshimath-peon-driver-amp-more",
@@ -434,12 +586,136 @@
     "district": "State Level",
     "vacancies": "33",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/echs-joshimath-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/echs-joshimath-recruitment-2026/",
+    "officialWebsite": "https://www.echs.gov.in",
+    "notificationLink": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20joshimath.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/echs-joshimath-recruitment-2026/",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Last Date of Receipt of Application",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Tentative Date of Interview (second week of Jan 2027)",
+        "date": ""
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "OIC (Officer In Charge)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Medical Specialist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Medical Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Dental Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Nursing Assistant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Lab Technician",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pharmacist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Dental Tech/Assistant/Hygienist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Driver",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Female Attendant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Peon",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Housekeeper/Safaiwala",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Chowkidar",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Download the application format from the official website www.echs.gov.in.",
+      "Fill in the application form as per the requisite format.",
+      "Attach self-attested photocopies of all educational qualification certificates, work experience documents, and other required testimonials.",
+      "Attach original/attested copies of: 10th/Matric, 10+2, Graduation/Diploma/Computer Course certificates, Work Experience proof, Discharge Book, PPO, Service Records, Affidavit regarding rendering services after retirement, Aadhar Card, PAN Card, NOC from present employer (if applicable), Medical Fitness Certificate signed by CMO/SEMO of MH, and 02 passport size colour photographs.",
+      "Submit the completed application to: OIC ECHS Cell, Station HQ Joshimath, Pin-900298 by 31 December 2026 at 1700 hrs.",
+      "For additional details, contact ECHS Cell, Stn HQ Joshimath: Tel No 01389299049, Mob No 7456073989, Email: stnhqjoshimath2023@gmail.com."
+    ]
   },
   {
     "id": "uttarakhand-iim kashipur-psychiatrist-psychologist",

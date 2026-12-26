@@ -536,12 +536,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "up-sainik school amethi-pem-pti-cum-matron-tgt-amp-more",
@@ -1488,12 +1533,70 @@
     "district": "State Level",
     "vacancies": "2954",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/up-police-constable-bharti-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/up-police-constable-bharti-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/up-police-constable-bharti-2026-27/",
+    "officialWebsite": "https://uppbpb.gov.in",
+    "notificationLink": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+    "applyOnlineLink": "https://www.upprpb.in/#/auth/landing",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "General / EWS / OBC Candidates",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "SC / ST Candidates",
+        "fee": "Rs. 400/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Application Start Date",
+        "date": "11/12/2026"
+      },
+      {
+        "event": "Online Application Last Date",
+        "date": "10/01/2027"
+      },
+      {
+        "event": "Application Fee Deposit Last Date",
+        "date": "10/01/2027"
+      },
+      {
+        "event": "Fee Adjustment Last Date",
+        "date": "13/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Constable Civil Police (Male/Female)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Constable Special Security Force (Male Only)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates must first complete OTR (One Time Registration) on the UPPRPB official website at https://uppbpb.gov.in.",
+      "Visit the official website and click on the ‘Application Link’ under the Notice section.",
+      "Register using a unique Email ID, unique Mobile Number, and Digi-Locker account for verification.",
+      "After OTR registration, log in using Account ID/Password, Aadhaar, or DigiLocker credentials.",
+      "Fill in the online application form for ‘Direct Recruitment to Constable Civil Police and Equivalent Posts-2026’ with complete and accurate details.",
+      "Upload Real-Time (live) photograph using a webcam or compatible device as per specified conditions.",
+      "Upload scanned signature (black ink on white paper, 50mm x 20mm, JPG/JPEG format, 30KB-50KB).",
+      "Upload all required educational, reservation, age relaxation, domicile, and other certificates via DigiLocker or as scanned copies.",
+      "Select post preference (Male candidates must choose preference between Constable Civil Police and Constable Special Security Force; Female candidates can only apply for Constable Civil Police).",
+      "Pay the application fee online using Debit Card / Credit Card / Internet Banking / UPI before the last date.",
+      "Preview the filled application form and take a printout for future reference.",
+      "Note: Only one application per candidate is accepted; the last submitted application will be considered final."
+    ]
   },
   {
     "id": "up-icds saharanpur-anganwadi-helper",
@@ -1505,12 +1608,121 @@
     "district": "State Level",
     "vacancies": "472",
     "lastDate": "29-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/icds-saharanpur-anganwadi-helper-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/icds-saharanpur-anganwadi-helper-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/icds-saharanpur-anganwadi-helper-recruitment-2026/",
+    "officialWebsite": "https://upanganwadibharti.in",
+    "notificationLink": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
+    "applyOnlineLink": "http://upanganwadibharti.in",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "07/12/2026"
+      },
+      {
+        "event": "Last Date to Apply Online",
+        "date": "29/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Anganwadi Sahayika - Baliyakhedi",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Nanauta",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Rampur Maniharan",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Sarsawa",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Muzaffarabad",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Nakur",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Nagal",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Gangoh",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Sadholi Kadim",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Puwarka",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Deoband",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Shahar (Urban)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official departmental website: http://upanganwadibharti.in",
+      "Fill in the online application form within the stipulated time period.",
+      "Only online applications will be accepted. Offline applications or documents submitted by any other means will NOT be accepted under any circumstances.",
+      "The last date to submit the online application is 29.12.2026 by midnight (12:00 AM).",
+      "Ensure all documents, certificates, and declarations submitted are genuine and issued by competent authorities. Any fake, tampered, or false documents will lead to immediate cancellation of candidature and may result in FIR under Bharatiya Nyaya Sanhita, 2023."
+    ]
   },
   {
     "id": "up-md sgm-assistant-teacher-principal-amp-more",
@@ -1539,12 +1751,107 @@
     "district": "State Level",
     "vacancies": "250",
     "lastDate": "30-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/icds-muzaffarnagar-anganwadi-helper-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/icds-muzaffarnagar-anganwadi-helper-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/icds-muzaffarnagar-anganwadi-helper-recruitment-2026/",
+    "officialWebsite": "https://upanganwadibharti.in",
+    "notificationLink": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
+    "applyOnlineLink": "http://upanganwadibharti.in",
     "state": "Uttar Pradesh",
     "stateCode": "up",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-26",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "09/12/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "10/12/2026"
+      },
+      {
+        "event": "Last Date to Apply Online",
+        "date": "30/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Anganwadi Sahayika - Baghara",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Budhana",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Charthawal",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Jansath",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Khatoli",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Morna",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Purkazi",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Sadar",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Sahayika - Shahpur",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official departmental website: http://upanganwadibharti.in",
+      "Fill in the online application form within the stipulated time period starting from 10.12.2026.",
+      "Only female candidates are eligible to apply.",
+      "Applicant must be a permanent resident of the ward/gram sabha where the vacancy exists, or of the concerned Nyaya Panchayat if no eligible candidate is available from the gram sabha.",
+      "Ensure all details, marks, and documents are correct before submission. Any incorrect or fabricated information will lead to cancellation of candidature.",
+      "The last date for online application is 30.12.2026 by midnight 12:00 AM.",
+      "Offline applications will not be accepted under any circumstances.",
+      "For more information, contact the Child Development Project Office at the Block level or the District Programme Officer’s office at Vikas Bhawan, Muzaffarnagar on working days."
+    ]
   },
   {
     "id": "up-sgpgims-senior-resident-hospital-services-",

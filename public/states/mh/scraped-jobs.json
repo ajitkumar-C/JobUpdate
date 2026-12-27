@@ -459,12 +459,29 @@
     "scrapedAt": "2026-12-27"
   },
   {
-    "id": "vita-merchants-bank-recruitment-2026-26-vacancies",
-    "title": "Vita Merchants Bank Recruitment 2026 – 26 Vacancies",
+    "id": "bobcaps-recruitment-2026-business-development-manager",
+    "title": "BOBCAPS Recruitment 2026 – Business Development Manager",
     "shortInfo": null,
     "category": "Maharashtra Police Jobs",
     "categoryIcon": "🛡️",
     "categoryMarathi": "महाराष्ट्र पोलीस भरती",
+    "district": "Maharashtra",
+    "vacancies": null,
+    "lastDate": null,
+    "officialWebsite": null,
+    "notificationLink": null,
+    "applyOnlineLink": null,
+    "state": "Maharashtra",
+    "stateCode": "mh",
+    "scrapedAt": "2026-12-27"
+  },
+  {
+    "id": "vita-merchants-bank-recruitment-2026-26-vacancies",
+    "title": "Vita Merchants Bank Recruitment 2026 – 26 Vacancies",
+    "shortInfo": null,
+    "category": "Bank Jobs",
+    "categoryIcon": "🏦",
+    "categoryMarathi": "बँक नोकऱ्या",
     "district": "Maharashtra",
     "vacancies": "26",
     "lastDate": null,
@@ -478,23 +495,6 @@
   {
     "id": "pmcbl-recruitment-2026-15-clerk-posts",
     "title": "PMCBL Recruitment 2026 – 15 Clerk Posts",
-    "shortInfo": null,
-    "category": "Bank Jobs",
-    "categoryIcon": "🏦",
-    "categoryMarathi": "बँक नोकऱ्या",
-    "district": "Maharashtra",
-    "vacancies": null,
-    "lastDate": null,
-    "officialWebsite": null,
-    "notificationLink": null,
-    "applyOnlineLink": null,
-    "state": "Maharashtra",
-    "stateCode": "mh",
-    "scrapedAt": "2026-12-27"
-  },
-  {
-    "id": "exim-bank-recruitment-2026-120-management-trainee",
-    "title": "Exim Bank Recruitment 2026 – 120 Management Trainee",
     "shortInfo": null,
     "category": "Central Government Jobs",
     "categoryIcon": "🏢",
@@ -510,8 +510,8 @@
     "scrapedAt": "2026-12-27"
   },
   {
-    "id": "nicl-recruitment-2026-200-graduate-apprentice-posts",
-    "title": "NICL Recruitment 2026 – 200 Graduate Apprentice Posts",
+    "id": "exim-bank-recruitment-2026-120-management-trainee",
+    "title": "Exim Bank Recruitment 2026 – 120 Management Trainee",
     "shortInfo": null,
     "category": "Teaching Jobs",
     "categoryIcon": "📚",
@@ -527,8 +527,8 @@
     "scrapedAt": "2026-12-27"
   },
   {
-    "id": "nabcons-recruitment-2026-2-associate-project-consultant",
-    "title": "NABCONS Recruitment 2026 – 2 Associate Project Consultant",
+    "id": "nicl-recruitment-2026-200-graduate-apprentice-posts",
+    "title": "NICL Recruitment 2026 – 200 Graduate Apprentice Posts",
     "shortInfo": null,
     "category": "Engineering Jobs",
     "categoryIcon": "⚙️",
@@ -544,8 +544,8 @@
     "scrapedAt": "2026-12-27"
   },
   {
-    "id": "rbi-recruitment-2026-22-pharmacist-posts",
-    "title": "RBI Recruitment 2026 – 22 Pharmacist Posts",
+    "id": "nabcons-recruitment-2026-2-associate-project-consultant",
+    "title": "NABCONS Recruitment 2026 – 2 Associate Project Consultant",
     "shortInfo": null,
     "category": "Medical & Health Jobs",
     "categoryIcon": "🏥",
@@ -561,14 +561,14 @@
     "scrapedAt": "2026-12-27"
   },
   {
-    "id": "indrayani-co-op-bank-recruitment-2026-14-vacancies",
-    "title": "Indrayani Co-Op Bank Recruitment 2026 – 14 Vacancies",
+    "id": "rbi-recruitment-2026-22-pharmacist-posts",
+    "title": "RBI Recruitment 2026 – 22 Pharmacist Posts",
     "shortInfo": null,
     "category": "Anganwadi Jobs",
     "categoryIcon": "👶",
     "categoryMarathi": "अंगणवाडी भरती",
     "district": "Maharashtra",
-    "vacancies": "14",
+    "vacancies": null,
     "lastDate": null,
     "officialWebsite": null,
     "notificationLink": null,

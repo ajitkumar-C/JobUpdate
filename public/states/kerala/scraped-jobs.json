@@ -14,7 +14,7 @@
     "applyOnlineLink": "https://keralauniversity.ac.in/pdfs/jobNoti/enginoti1798122425.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-hocl-graduate-apprentice-technician-apprentice",
@@ -31,7 +31,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/hocl-apprentice-recruitment-2026-27/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-indian navy-ssc-officer",
@@ -48,7 +48,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/indian-navy-ssc-officer-recruitment-2027/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-dhanlaxmi bank-assistant-manager-assistant-company-secretary-amp-",
@@ -65,7 +65,7 @@
     "applyOnlineLink": "https://www.dhan.bank.in/pdf/Advertisement-Secretrarial-Department.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-swak-data-entry-operator",
@@ -82,7 +82,7 @@
     "applyOnlineLink": "https://envt.kerala.gov.in/storage/2026/12/SWAK-DEO-Notification.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-calicut university-driver-cum-office-attendant-light-motor-vehicle-",
@@ -99,7 +99,7 @@
     "applyOnlineLink": "https://docs.uoc.ac.in/website/vacancies/2027-01-08%2015:16:22_vac2192.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-rcc thiruvananthapuram-study-nurse-cum-study-coordinator",
@@ -116,7 +116,7 @@
     "applyOnlineLink": "https://rcctvm.gov.in/uploads/Downloadtemsuppy/Study%20Nurse%20Cum%20Study%20Coordinator-1798105886915719683.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-rars (sz), vellayani-project-assistant",
@@ -133,7 +133,7 @@
     "applyOnlineLink": "https://www.kau.in/sites/default/files/announcements/walk_in_interview_5.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-icar-cpcri-field-assistant",
@@ -150,7 +150,7 @@
     "applyOnlineLink": "https://cpcri.gov.in/filemgr/webfs/vacancy/Field_Assistant12012027.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kudsit-technical-assistant",
@@ -167,7 +167,7 @@
     "applyOnlineLink": "https://duk.ac.in/data/2026/12/Notification-KUDSIT-626-AD_AIII-2026.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-duk-junior-ai-developer",
@@ -184,7 +184,7 @@
     "applyOnlineLink": "https://duk.ac.in/data/2026/12/Walkin-interview-Notification-KUDSIT-557-PAE-GOV-2026.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kerala high court-technical-person-for-e-sewa-kendra",
@@ -196,12 +196,144 @@
     "district": "State Level",
     "vacancies": "162",
     "lastDate": "05-02-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/kerala-high-court-technical-person-for-e-sewa-kendra-recruitment-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/kerala-high-court-technical-person-for-e-sewa-kendra-recruitment-2027/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/kerala-high-court-technical-person-for-e-sewa-kendra-recruitment-2027/",
+    "officialWebsite": "https://highcourt.kerala.gov.in",
+    "notificationLink": "https://hckrecruitment.keralacourts.in/hckrecruitment/Recruitment/viewFile?token=NDIz",
+    "applyOnlineLink": "https://hckrecruitment.keralacourts.in",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "No Fee"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Commencement of Online Application",
+        "date": "15/01/2027"
+      },
+      {
+        "event": "Last Date for Submitting Online Applications",
+        "date": "05/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Technical Person for e-Sewa Kendra – High Court",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Thiruvananthapuram",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Kollam",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Pathanamthitta",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Alappuzha",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Kottayam",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Idukki",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Ernakulam",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Thrissur",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Palakkad",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Malappuram",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Kozhikode",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Wayanad",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Kannur",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Person for e-Sewa Kendra – Kasaragod",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Complete One-Time Registration through the ‘One Time Registration Login’ link on the official recruitment portal at https://hckrecruitment.keralacourts.in.",
+      "Keep scanned copies of photograph and signature ready, along with educational qualification and other relevant documents.",
+      "Log in to your profile and select ‘Apply Now’ from the Dashboard.",
+      "Fill in all required particulars under ‘My Profile’ and follow the on-screen instructions.",
+      "Carefully verify all particulars in the preview before final submission. No corrections shall be permitted after submission.",
+      "Take a printout of the submitted online application and retain it for future reference. No need to send the printout to the High Court.",
+      "No application fee is required."
+    ]
   },
   {
     "id": "kerala-fsi-various-posts",
@@ -218,7 +350,7 @@
     "applyOnlineLink": "https://fsi.gov.in/sites/default/files/job-opportunities-document/Kochi%20Base%20Vacancy%20Notification.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-cec-assistant-professor-computer-",
@@ -235,7 +367,7 @@
     "applyOnlineLink": "https://ceconline.edu/wpdata/interview/csinterview28dec26.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-cuk-guest-faculty",
@@ -252,7 +384,7 @@
     "applyOnlineLink": "https://cukerala.ac.in/Uploads/PDFs/258646Physical%20Education.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kerala high court-various-posts",
@@ -269,7 +401,7 @@
     "applyOnlineLink": "https://hckrecruitment.keralacourts.in/hckrecruitment/Recruitment/viewFile?token=NDI3",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kerala high court-database-administrator-artificial-intelligence-mac",
@@ -286,7 +418,7 @@
     "applyOnlineLink": "https://hckrecruitment.keralacourts.in/hckrecruitment/Recruitment/viewFile?token=NDI4",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kau-assistant-professor",
@@ -303,7 +435,7 @@
     "applyOnlineLink": "https://www.kau.in/sites/default/files/announcements/notification_for_ap.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-acsm-junior-manager-technical-production-",
@@ -320,7 +452,7 @@
     "applyOnlineLink": "https://acsm.kerala.gov.in/images/2026/Notification.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-iimk-research-associate",
@@ -337,7 +469,7 @@
     "applyOnlineLink": "https://webapps.iimk.ac.in/jobportal/notifications/Notif_1797940678.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-ksbb-district-coordinator-kollam",
@@ -354,7 +486,7 @@
     "applyOnlineLink": "https://prd.kerala.gov.in/storage/notifications/A8HDy21Zzf5boz6dVQ2dF2ZhaVQwcarTZhJESn4h.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-si-met-assistant",
@@ -371,7 +503,7 @@
     "applyOnlineLink": "https://simet.in/storage/2026/12/document-48.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-nit calicut-project-fellow",
@@ -388,7 +520,7 @@
     "applyOnlineLink": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__f41285d6-d91e-4dcb-a636-8061d66f7758_.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-iav-various-posts",
@@ -405,7 +537,7 @@
     "applyOnlineLink": "http://iav.res.in/wp-content/uploads/2026/12/Notification.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-sha kerala-executive-office-assistant-amp-more",
@@ -422,7 +554,7 @@
     "applyOnlineLink": "https://arogyakeralam.gov.in/wp-content/uploads/2020/04/Notification-2-2.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-sctimst-apprentice-trainee-in-pathology",
@@ -439,7 +571,7 @@
     "applyOnlineLink": "https://rect.sctimst.ac.in/showPdf/eyJpdiI6InRBYUc0OE8vdnY1b1JqcnVEUEZwNmc9PSIsInZhbHVlIjoiSldnZTVzOWI5dTNyd2ZGdlNrV1QwdmxQWGJoSW5DY01uZjV6ZXlnaTJXNDR5dXc2RFE4T0lpQ3V6UTJsYzh5V29lRVZsV2RTZUQ3dndFdTYyS3V3cTBpQnl4cXAzVEt3VGEwZy9Sb2tJc1U9IiwibWFjIjoiODk2ZjVmYjZkYjZiNmMxY2IzZTI4NWM4NTExYTg4ZGMwMzM0NDA0NjEzYTlhZTUyNmJlMjdlZTYzZmU1NWM2NCIsInRhZyI6IiJ9",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kudumbashree-buds-teacher",
@@ -456,7 +588,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kudumbashree-buds-teacher-recruitment-2026/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-icar-cift-young-professional-ii",
@@ -473,7 +605,7 @@
     "applyOnlineLink": "https://cift.res.in/uploads/userfiles/DOC122126-12212026154727.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-iim kozhikode-junior-accounting-assistant",
@@ -490,7 +622,7 @@
     "applyOnlineLink": "https://webapps.iimk.ac.in/jobportal/notifications/Notif_1797843064.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kerala high court-junior-technical-officer",
@@ -507,7 +639,7 @@
     "applyOnlineLink": "https://www.freejobalert.com/articles/kerala-high-court-junior-technical-officer-recruitment-2026-3092443",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-iim kozhikode-executive-c-a-r-e-",
@@ -524,7 +656,7 @@
     "applyOnlineLink": "https://webapps.iimk.ac.in/jobportal/notifications/Notif_1797824425.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-ippb-assistant-manager-scale-i-junior-associate",
@@ -541,7 +673,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kannur university-assistant-engineer-civil-",
@@ -558,7 +690,7 @@
     "applyOnlineLink": "https://www.kannuruniversity.ac.in/media/documents/Notification__Application_-Dep._AECivil.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-calicut university-dtp-operator-cum-layout-designer",
@@ -575,7 +707,7 @@
     "applyOnlineLink": "https://docs.uoc.ac.in/website/vacancies/2026-12-19%2014:23:28_vac2190.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-thodupuzha district court-confidential-assistant-office-attendant-amp-more",
@@ -592,7 +724,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec03c91e3483cf4f90057d02aa492d2b/uploads/2026/12/2026121919.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-cet-adhoc-assistant-professor",
@@ -609,7 +741,7 @@
     "applyOnlineLink": "https://www.cet.ac.in/wp-content/uploads/2026/12/adhoccse19122026.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-icar-cmfri-junior-research-fellow",
@@ -626,7 +758,7 @@
     "applyOnlineLink": "https://cmfri.org.in/uploads/jobs/career_6b2524c11b670.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-ksec-technical-assistant",
@@ -643,7 +775,7 @@
     "applyOnlineLink": "https://prd.kerala.gov.in/storage/notifications/xbgABdW006UgK5MF97NOMMJgYjklncdY67YJDQDm.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-cuk-resident-matron-resident-caretaker",
@@ -660,7 +792,7 @@
     "applyOnlineLink": "https://cukerala.ac.in/Uploads/PDFs/856479405_.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-spices board-consultant-assistant",
@@ -677,7 +809,7 @@
     "applyOnlineLink": "https://www.indianspices.com/sites/default/files/Notification%20consultant%20A%20%20V)18-12-26.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-cvv-physical-education-female-assistant-director-sport",
@@ -694,7 +826,7 @@
     "applyOnlineLink": "https://www.cvv.ac.in/careers/assistant-director-sports-physical-education-female/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-mpeda-director",
@@ -711,7 +843,7 @@
     "applyOnlineLink": "https://mpeda.gov.in/wp-content/uploads/2026/12/RGCA-Vacancy-Circular-Bilingual-1.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kmb-registering-authority",
@@ -728,7 +860,7 @@
     "applyOnlineLink": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/KERALA-MARITIME-BOARD-notification.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kerala high court-system-assistant-last-date-extended-",
@@ -745,7 +877,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kerala-high-court-recruitment-2026-apply-online-for-90-system-assistant-posts/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-iiit kottayam-junior-research-fellow-jrf-senior-research-fellow-",
@@ -762,7 +894,7 @@
     "applyOnlineLink": "https://www.iiitkottayam.ac.in/data/pdf/Advertisement_-SRF-JRF-ISRO.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-c-dit-server-administrator-system-assistant-amp-more",
@@ -779,7 +911,7 @@
     "applyOnlineLink": "https://careers.cdit.org/2026Con/notfn27_2026.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-iiser thiruvananthapuram-junior-research-fellow",
@@ -796,7 +928,7 @@
     "applyOnlineLink": "https://www.iisertvm.ac.in/files/read/opening-proj-jrf-dr-nishana-2026-12-16",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-c-dit-digital-media-expert-content-developer-amp-more",
@@ -813,7 +945,7 @@
     "applyOnlineLink": "https://careers.cdit.org/2026Con/notn26_2026.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kite-master-trainer",
@@ -830,7 +962,7 @@
     "applyOnlineLink": "https://kite.kerala.gov.in/KITE/itsadmin/uploads/docs/1173.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-mgu-co-ordinator",
@@ -847,7 +979,7 @@
     "applyOnlineLink": "https://www.mgu.ac.in/uploads/2026/12/MGU-PRESS-RELEASE-2026-December-15.pdf?x29510=",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kudumbashree-office-secretarial-staff",
@@ -864,7 +996,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kudumbashree-office-secretarial-staff-recruitment-2026/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-cmd-accounts-assistant",
@@ -881,7 +1013,7 @@
     "applyOnlineLink": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/Government-Organisation__Notification.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-nit calicut-project-associate-i",
@@ -898,7 +1030,7 @@
     "applyOnlineLink": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__390579e6-6f3a-461a-ae35-eb2caa57877e_.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-ckcl-sector-coordinator",
@@ -915,7 +1047,7 @@
     "applyOnlineLink": "https://prd.kerala.gov.in/storage/notifications/HoToIu3x5cUsn22brjAINEC3lwKI56jC1WXMIws9.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-copa-deputy-chief-mech-engineer-mech-",
@@ -932,7 +1064,7 @@
     "applyOnlineLink": "https://cochinport.gov.in/uploads/tenders_attachments/career_1220_1797327658_655.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-rcc-administrative-medical-officer",
@@ -949,7 +1081,7 @@
     "applyOnlineLink": "https://rcctvm.gov.in/uploads/Downloadtemsuppy/Notification%20of%20AMO-1797322684740441350.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-uoc-assistant-professor",
@@ -966,7 +1098,7 @@
     "applyOnlineLink": "https://docs.uoc.ac.in/website/vacancies/2026-12-15%2011:59:20_vac2180.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kufos-public-aquarium-curator-museum",
@@ -983,7 +1115,7 @@
     "applyOnlineLink": "https://kufos.ac.in/wp-content/uploads/2026/12/Notification-with-Application-form-13.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-nit calicut-junior-research-fellow-project-associate-ii",
@@ -1000,7 +1132,7 @@
     "applyOnlineLink": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__23b2c35e-08ee-4a2e-b63b-7a73187be8ca_.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-spices board-publicity-trainees",
@@ -1017,7 +1149,7 @@
     "applyOnlineLink": "https://www.indianspices.com/sites/default/files/Notification%20for%20PR%20trainees(3)(1)(1)(1).pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-si-met-nursing-professor-professor",
@@ -1034,7 +1166,7 @@
     "applyOnlineLink": "https://simet.in/storage/2026/12/Associate-Professor-Chavara-Varkala-palluruthy.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-si-met-associate-professor",
@@ -1051,7 +1183,7 @@
     "applyOnlineLink": "https://simet.in/storage/2026/12/Associate-professor-Palluruthy.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-si-met-associate-professor",
@@ -1068,7 +1200,7 @@
     "applyOnlineLink": "https://simet.in/storage/2026/12/Associate-Professsor-Taliparamba-Tanur.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-iiser thiruvananthapuram-project-scientist-ii",
@@ -1085,7 +1217,7 @@
     "applyOnlineLink": "https://www.iisertvm.ac.in/files/read/opening-proj-ps2-prof-sandhyag-2026-12-11",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-si-met-nursing-professor-professor",
@@ -1102,7 +1234,7 @@
     "applyOnlineLink": "https://simet.in/storage/2026/12/Professor-Palakkad-malappuram.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-sctimst-junior-research-fellow",
@@ -1119,7 +1251,7 @@
     "applyOnlineLink": "https://www.sctimst.ac.in/Recruitment/RESOURCES/H_2026-27_2969.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-esic-junior-engineer",
@@ -1136,7 +1268,7 @@
     "applyOnlineLink": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Engagement_of_Engineers_on_Contract_Basis_1796973718.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-spices board-clerical-assistant",
@@ -1153,7 +1285,7 @@
     "applyOnlineLink": "https://www.indianspices.com/sites/default/files/Notification%20clerical%20Ass.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-shsrc-kerala-various-posts",
@@ -1170,7 +1302,7 @@
     "applyOnlineLink": "https://shsrc.kerala.gov.in/images/pdf/notification/Advertisement%20for%20project%20Psychiatrist.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-iucds-office-attendant-accountant-amp-more",
@@ -1187,7 +1319,7 @@
     "applyOnlineLink": "https://www.mgu.ac.in/uploads/2026/12/vacancy-notification-.pdf?x70356=",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-keltron-senior-engineer-electronics-",
@@ -1204,7 +1336,7 @@
     "applyOnlineLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/045-2026-Senior-Engineer-Electronics-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-pathanamthitta district court-confidential-assistant",
@@ -1221,7 +1353,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec037a4bf9ba2bd774068ad50351fb89/uploads/2026/12/2026120969.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kpesrb-engineer-trainee-mech-",
@@ -1238,7 +1370,7 @@
     "applyOnlineLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/037-2026-Engineer-Trainee-Mechanical-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-keltron-engineer-trainee-electronics-",
@@ -1255,7 +1387,7 @@
     "applyOnlineLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/038-2026-Engineer-Trainee-Electronics-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kpesrb-engineer-officer-gis-specialist-",
@@ -1272,7 +1404,7 @@
     "applyOnlineLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/039-2026-Engineer-Officer-GIS-Specialist-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kudumbashree-public-relations-intern",
@@ -1289,7 +1421,7 @@
     "applyOnlineLink": "https://www.kudumbashree.org/storage//files/roayf_vacancy-notification-pr-intern-tvm-district.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-nec-deputy-adviser",
@@ -1306,7 +1438,7 @@
     "applyOnlineLink": "https://irrigation.kerala.gov.in/sites/default/files/2026-12/Deputation_Flood_Control_NE.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-hocl-unit-in-charge-executive-director",
@@ -1323,7 +1455,7 @@
     "applyOnlineLink": "https://hoclindia.com/uploads/careerss/1296206963_2026-12-08_04-08-23.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-iim kozhikode-admin-associate",
@@ -1340,7 +1472,7 @@
     "applyOnlineLink": "https://webapps.iimk.ac.in/jobportal/notifications/Notif_1796644023.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-sribs-principal-scientist-junior-scientist",
@@ -1357,7 +1489,7 @@
     "applyOnlineLink": "https://kscste.kerala.gov.in/storage/2026/12/SRIBS_JSPS_Notif26.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-icar ctcri-multi-tasking-staff",
@@ -1374,7 +1506,7 @@
     "applyOnlineLink": "https://www.ctcri.org/public/pdf/2026-12/filling-up-the-mts-posts-at-icar-ctcri-by-permanent-absorption-through-transfer-1.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-cusat-assistant-professor",
@@ -1391,7 +1523,7 @@
     "applyOnlineLink": "https://recruit.cusat.ac.in/files/NOTIFICATION_493.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kerala psc-peon-watchman-electrician-amp-more",
@@ -1408,7 +1540,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kerala-psc-recruitment-2026-apply-online-for-62-assistant-professor-beat-forest-other-posts/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-kerala high court-assistant",
@@ -1425,7 +1557,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/kerala-high-court-assistant-recruitment-2026/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-cochin port authority-deputy-chief-vigilance-officer",
@@ -1442,7 +1574,7 @@
     "applyOnlineLink": "https://cochinport.gov.in/uploads/tenders_attachments/career_1216_1795671825_268.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-copa-dy-chief-engineer-civil-",
@@ -1459,7 +1591,7 @@
     "applyOnlineLink": "https://cochinport.gov.in/uploads/tenders_attachments/career_1217_1795687155_480.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-cdb-chief-coconut-development-officer",
@@ -1476,7 +1608,7 @@
     "applyOnlineLink": "https://coconutboard.gov.in/docs/ccdo2026-empnews.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-copa-sr-dy-chief-medical-officer",
@@ -1493,7 +1625,7 @@
     "applyOnlineLink": "https://cochinport.gov.in/uploads/tenders_attachments/career_1215_1795171855_670.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-cochin port authority-asst-secretary-gr-i-official-language-",
@@ -1510,7 +1642,7 @@
     "applyOnlineLink": "https://cochinport.gov.in/uploads/tenders_attachments/career_1214_1795089141_521.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-cochin port authority-executive-engineer",
@@ -1527,7 +1659,7 @@
     "applyOnlineLink": "https://cochinport.gov.in/uploads/tenders_attachments/career_1191_1786447858_155.pdf",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-coconut development board-driver",
@@ -1544,7 +1676,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/cdb-driver-recruitment-2026/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-amrita vishwa vidyapeetham-research-assistant",
@@ -1561,7 +1693,7 @@
     "applyOnlineLink": "https://www.amrita.edu/job/research-assistant/",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   },
   {
     "id": "kerala-rgcb-laboratory-technologist-intern",
@@ -1578,6 +1710,6 @@
     "applyOnlineLink": "https://rgcb.res.in/adv-2026-mls-23",
     "state": "Kerala",
     "stateCode": "kerala",
-    "scrapedAt": "2026-12-26"
+    "scrapedAt": "2026-12-28"
   }
 ]

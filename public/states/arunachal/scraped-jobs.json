@@ -1,5 +1,79 @@
 [
   {
+    "id": "arunachal-neepco-graduate-apprentice-technician-apprentice-trade-ap",
+    "title": "NEEPCO Recruitment 2026 – Graduate Apprentice, Technician Apprentice, Trade Apprentice Posts",
+    "shortInfo": "NEEPCO has announced notification for Graduate Apprentice, Technician Apprentice, Trade Apprentice posts. Required qualification: BE/B.Tech, Diploma, BA/B.Sc/B.Com, 10th, ITI. Last date to apply: 02-01-27.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "140",
+    "lastDate": "02-01-27",
+    "officialWebsite": "https://www.neepco.co.in",
+    "notificationLink": "https://neepco.co.in/neepco/sites/default/files/2026-12/appadvtneepcotm02_241226_0.pdf",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/neepco-apprentice-recruitment-2027/",
+    "state": "Arunachal Pradesh",
+    "stateCode": "arunachal",
+    "scrapedAt": "2026-12-29",
+    "fees": [
+      {
+        "category": "All Categories",
+        "fee": "No Application Fee"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Advertisement Date",
+        "date": "24/12/2026"
+      },
+      {
+        "event": "Closing of Online Application (NATS/NAPS Portal)",
+        "date": "02/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Graduate Apprentice (BE/B.Tech or equivalent Degree in Engineering or Technology)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician Apprentice (Diploma in Engineering or Technology)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentice - General Streams (BA, B.Sc, B.Com)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Trade Apprentice (Electrician, Lineman, Plumber, Fitter)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "For Graduate Engineering, Diploma Engineering, Non-Engineering: Candidates must apply online at National Apprenticeship Training Scheme (NATS 2.0) at https://nats.education.gov.in/",
+      "Register/enroll at NATS 2.0 portal and obtain a valid enrolment ID.",
+      "After successful registration, log in using the registered ID and Password at NATS 2.0 Portal.",
+      "In the Dashboard, search for “NEEPCO” and locate the Advertisement ID as specified in the official advertisement.",
+      "Click Apply against the relevant Establishment of NEEPCO and select the desired stream.",
+      "For ITI Trade Apprentices (Electrician, Lineman, Plumber, Fitter): Candidates must apply online at National Apprenticeship Promotion Scheme (NAPS) at www.apprenticeshipindia.gov.in",
+      "Register at NAPS portal, log in using registered ID and password, search for NEEPCO Opportunity Code, and apply for the trade of choice.",
+      "No Application Fee is applicable.",
+      "Candidates must upload valid academic documents, age proof, caste/PwD certificate as applicable."
+    ]
+  },
+  {
     "id": "arunachal-nit arunachal pradesh-assistant-professor-grade-i-assistant-professor-gr",
     "title": "NIT Arunachal Pradesh Recruitment 2026 – Assistant Professor Grade-I, Assistant Professor Grade-II Posts",
     "shortInfo": "NIT Arunachal Pradesh has announced notification for Assistant Professor Grade-I, Assistant Professor Grade-II posts. Required qualification: M.Phil / Ph.D, M.E / M.Tech, B.Tech / B.E. Last date to apply: 01-02-27.",
@@ -14,7 +88,7 @@
     "applyOnlineLink": "https://api.nitap.ac.in/nitap/documents/cmmopvzkf000007ohp63p4zvb/1798002301493-Faculty_Recruitment_Advertisement_2026_L10_L12.pdf",
     "state": "Arunachal Pradesh",
     "stateCode": "arunachal",
-    "scrapedAt": "2026-12-28"
+    "scrapedAt": "2026-12-29"
   },
   {
     "id": "arunachal-nerist-junior-research-fellow",
@@ -31,7 +105,7 @@
     "applyOnlineLink": "https://nerist.ac.in/wp-content/uploads/2026/12/Advertisement-JRF_CE.pdf",
     "state": "Arunachal Pradesh",
     "stateCode": "arunachal",
-    "scrapedAt": "2026-12-28"
+    "scrapedAt": "2026-12-29"
   },
   {
     "id": "arunachal-ippb-assistant-manager-scale-i-junior-associate",
@@ -48,7 +122,7 @@
     "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Arunachal Pradesh",
     "stateCode": "arunachal",
-    "scrapedAt": "2026-12-28",
+    "scrapedAt": "2026-12-29",
     "fees": [
       {
         "category": "All Candidates",
@@ -110,24 +184,7 @@
     "applyOnlineLink": "https://cau.ac.in/wp-content/uploads/2026/12/Advertisement-notification-website-Dec.-2026.pdf",
     "state": "Arunachal Pradesh",
     "stateCode": "arunachal",
-    "scrapedAt": "2026-12-28"
-  },
-  {
-    "id": "arunachal-rari-senior-research-fellow-ayurveda-",
-    "title": "RARI Recruitment 2026 – Senior Research Fellow (Ayurveda) Posts",
-    "shortInfo": "RARI has announced notification for Senior Research Fellow (Ayurveda) posts. Required qualification: BAMS. Last date to apply: 26-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "26-12-26",
-    "officialWebsite": "https://ccras.nic.in/wp-content/uploads/2026/12/17122026-SRF-Advt.pdf",
-    "notificationLink": "https://ccras.nic.in/wp-content/uploads/2026/12/17122026-SRF-Advt.pdf",
-    "applyOnlineLink": "https://ccras.nic.in/wp-content/uploads/2026/12/17122026-SRF-Advt.pdf",
-    "state": "Arunachal Pradesh",
-    "stateCode": "arunachal",
-    "scrapedAt": "2026-12-28"
+    "scrapedAt": "2026-12-29"
   },
   {
     "id": "arunachal-nit arunachal pradesh-guest-faculty",
@@ -144,24 +201,7 @@
     "applyOnlineLink": "https://api.nitap.ac.in/nitap/documents/cmmopvzkf000007ohp63p4zvb/1797483638956-536_16122026_172701_001198.pdf",
     "state": "Arunachal Pradesh",
     "stateCode": "arunachal",
-    "scrapedAt": "2026-12-28"
-  },
-  {
-    "id": "arunachal-rgu-mts-office-assistant-amp-more",
-    "title": "RGU Recruitment 2026 – MTS, Office Assistant &amp; More Posts",
-    "shortInfo": "RGU has announced notification for MTS, Office Assistant &amp; More posts. Required qualification: GNM, 10th Pass, 12th Pass, ITI, PG, B.Sc, 8TH, Diploma. Last date to apply: 24-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "13",
-    "lastDate": "24-12-26",
-    "officialWebsite": "https://rgu.ac.in/uploads/notices/ADV%20Contrt%2015.12.2026.pdf",
-    "notificationLink": "https://rgu.ac.in/uploads/notices/ADV%20Contrt%2015.12.2026.pdf",
-    "applyOnlineLink": "https://rgu.ac.in/uploads/notices/ADV%20Contrt%2015.12.2026.pdf",
-    "state": "Arunachal Pradesh",
-    "stateCode": "arunachal",
-    "scrapedAt": "2026-12-28"
+    "scrapedAt": "2026-12-29"
   },
   {
     "id": "arunachal-cihcs-director",
@@ -178,6 +218,6 @@
     "applyOnlineLink": "https://culture.gov.in/files/vacancies_documents/Advertisement_for_the_Post_of_Director_CIHCS.pdf",
     "state": "Arunachal Pradesh",
     "stateCode": "arunachal",
-    "scrapedAt": "2026-12-28"
+    "scrapedAt": "2026-12-29"
   }
 ]

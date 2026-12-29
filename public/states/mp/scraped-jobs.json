@@ -26,12 +26,78 @@
     "district": "State Level",
     "vacancies": "36",
     "lastDate": "08-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/mppsc-state-forest-exam-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/mppsc-state-forest-exam-2027/",
+    "officialWebsite": "https://mppsc.mp.gov.in/",
+    "notificationLink": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Forest_Service_Examination_2027_Dated_24_12_2026.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/mppsc-state-forest-exam-2027/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-29",
+    "fees": [
+      {
+        "category": "General/OBC/EWS",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "SC/ST (MP Domicile)",
+        "fee": "Rs. 250/- (approx.)"
+      },
+      {
+        "category": "Application Correction Fee",
+        "fee": "Rs. 50/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "24/12/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "26/12/2026"
+      },
+      {
+        "event": "Online Application Last Date",
+        "date": "08/01/2027"
+      },
+      {
+        "event": "Application Correction Window Start",
+        "date": "09/01/2027"
+      },
+      {
+        "event": "Application Correction Window End",
+        "date": "12/01/2027"
+      },
+      {
+        "event": "Preliminary Exam Date",
+        "date": "07/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Conservator of Forest (ACF)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Forest Range Officer (FRO)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit MPOnline portal (www.mponline.gov.in) or MPPSC official website (www.mppsc.mp.gov.in).",
+      "Registration window is open from 26.12.2026 to 08.01.2027 (till 12:00 noon).",
+      "Fill in the online application form with all required details.",
+      "Upload required documents and photograph.",
+      "Pay the application fee online.",
+      "Correction/modification in application can be done from 09.01.2027 to 12.01.2027 (till 12:00 noon).",
+      "Submit the application before the last date.",
+      "Take a printout of the submitted application for future reference."
+    ]
   },
   {
     "id": "mp-mppsc-state-service-exam-2027",
@@ -43,12 +109,205 @@
     "district": "State Level",
     "vacancies": "361",
     "lastDate": "08-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/mppsc-state-service-examination-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/mppsc-state-service-examination-2027/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/mppsc-state-service-examination-2027/",
+    "officialWebsite": "https://mppsc.mp.gov.in",
+    "notificationLink": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
+    "applyOnlineLink": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-29",
+    "fees": [
+      {
+        "category": "Unreserved (UR) / EWS",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "SC/ST/OBC (MP Domicile)",
+        "fee": "Rs. 250/-"
+      },
+      {
+        "category": "Persons with Disability (PwD)",
+        "fee": "Rs. 250/-"
+      },
+      {
+        "category": "Late Fee (Additional)",
+        "fee": "Rs. 50/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Release Date",
+        "date": "24/12/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "26/12/2026"
+      },
+      {
+        "event": "Online Application Last Date",
+        "date": "08/01/2027"
+      },
+      {
+        "event": "Late Fee Application Start Date",
+        "date": "09/01/2027"
+      },
+      {
+        "event": "Late Fee Application Last Date",
+        "date": "12/01/2027"
+      },
+      {
+        "event": "Admit Card Download Date",
+        "date": "28/01/2027"
+      },
+      {
+        "event": "Exam Date (Preliminary)",
+        "date": "07/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Deputy Collector (Naib Tehsildar equivalent)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Superintendent of Police (DSP)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Commercial Tax Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "District Registrar",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Treasury Officer / Accounts Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director (Social Justice)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director (Statistics)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director (Horticulture)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director (Agriculture)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director (Animal Husbandry)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Naib Tehsildar",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Registrar (Cooperative)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Child Development Project Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Block Development Officer (BDO)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director (Panchayat & Rural Development)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director (Urban Administration)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "District Organizer (Youth Welfare)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director (Labour)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Total",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website www.mponline.gov.in or www.mppsc.mp.gov.in to apply online.",
+      "Register and fill in the application form with correct personal, educational, and other details.",
+      "Upload photograph and signature (size between 25 KB and 200 KB) in the prescribed format.",
+      "Pay the application fee online through MPOnline payment gateway.",
+      "After successful payment, note the ‘Payment Done’ confirmation and save/print the application receipt.",
+      "Candidates can also apply through MPOnline KIOSK centers.",
+      "For late fee applications, apply between 09.01.2027 to 12.01.2027 with an additional fee of Rs. 50/-.",
+      "Helpline: 0755-6720200 for application-related queries."
+    ]
   },
   {
     "id": "mp-brauss-computer-operator-field-workers",
@@ -213,12 +472,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-29",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "mp-iit indore-ipr-chair",

@@ -638,104 +638,12 @@
     "district": "State Level",
     "vacancies": "2500",
     "lastDate": "29-12-26",
-    "officialWebsite": "https://pspcl.in/",
-    "notificationLink": "https://home.pspcl.in/LatestNewsDoc/Advertisement2026-27-FINAL(1)-30_11_2026_04_32_11.pdf",
+    "officialWebsite": "https://govtjobguru.in/jobs/pspcl-lineman-apprentice-recruitment-2026/",
+    "notificationLink": "https://govtjobguru.in/jobs/pspcl-lineman-apprentice-recruitment-2026/",
     "applyOnlineLink": "https://govtjobguru.in/jobs/pspcl-lineman-apprentice-recruitment-2026/",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-29",
-    "fees": [
-      {
-        "category": "General/BC",
-        "fee": "Rs. 1416 (Fee: Rs. 1200 + GST Rs. 216)"
-      },
-      {
-        "category": "SC/PWD",
-        "fee": "Rs. 708 (Fee: Rs. 600 + GST Rs. 108)"
-      }
-    ],
-    "dates": [
-      {
-        "event": "Start date of online registration/submission of application and fee deposit",
-        "date": "01/12/2026"
-      },
-      {
-        "event": "Last date of online registration/submission of application",
-        "date": "29/12/2026"
-      },
-      {
-        "event": "Last date of deposit of fee",
-        "date": "31/12/2026"
-      }
-    ],
-    "vacancyList": [
-      {
-        "postName": "Apprentice Lineman (PSPCL) - General",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Apprentice Lineman (PSPCL) - Scheduled Caste (SC)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Apprentice Lineman (PSPCL) - Backward Class (BC)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Apprentice Lineman (PSPCL) - PwD (Deaf/Hard of Hearing, Autism Spectrum Disorder mild, Specific Learning Disability, Mental Illness)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Apprentice Lineman (PSTCL) - General",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Apprentice Lineman (PSTCL) - Scheduled Caste (SC)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Apprentice Lineman (PSTCL) - Backward Class (BC)",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      },
-      {
-        "postName": "Apprentice Lineman (PSTCL) - PwD",
-        "count": "",
-        "qualification": "",
-        "ageLimit": "",
-        "payScale": ""
-      }
-    ],
-    "howToApply": [
-      "Visit the PSPCL official website www.pspcl.in and click on the “HRD Activities” tab.",
-      "Read the advertisement and guidelines carefully before filling the online application form.",
-      "Fill in the online application form in English only with accurate personal, educational, and category details.",
-      "Ensure you have a valid personal mobile number and personal e-mail ID before applying.",
-      "Pay the requisite application fee online at the time of submitting the application form.",
-      "Verify that the fee status shows “Paid” in the online application form after payment.",
-      "Take a printout of the application form, fee receipt, and e-admit card for future reference.",
-      "Do not submit multiple applications for the same post; only the latest application will be considered."
-    ]
+    "scrapedAt": "2026-12-29"
   },
   {
     "id": "punjab-hbchrc-senior-resident",

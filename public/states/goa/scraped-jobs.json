@@ -1,20 +1,125 @@
 [
   {
-    "id": "goa-goa samagra shiksha-accountant-technical-assistant-amp-more",
-    "title": "Goa Samagra Shiksha Recruitment 2026 – Accountant, Technical Assistant &amp; More Posts",
-    "shortInfo": "Goa Samagra Shiksha has announced notification for Accountant, Technical Assistant &amp; More posts. Required qualification: BPEd, 12th Pass, B.Sc, M.Sc, B.Ed, D.El.Ed, Diploma. Last date to apply: 08-01-27.",
+    "id": "goa-echs-clerk-deo-peon-amp-more",
+    "title": "ECHS Recruitment 2026 – Clerk / DEO, Peon &amp; More Posts",
+    "shortInfo": "ECHS has announced notification for Clerk / DEO, Peon &amp; More posts. Required qualification: MLT, MBBS, 12th Pass, Diploma, B.Sc, M.Ed, 8TH, GNM. Last date to apply: 15-01-27.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "10",
+    "lastDate": "15-01-27",
+    "officialWebsite": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20panaji.pdf",
+    "notificationLink": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20panaji.pdf",
+    "applyOnlineLink": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20panaji.pdf",
+    "state": "Goa",
+    "stateCode": "goa",
+    "scrapedAt": "2026-12-30"
+  },
+  {
+    "id": "goa-goa samagra shiksha-accountant-technical-assistant-amp-more-walk-in-",
+    "title": "Goa Samagra Shiksha Recruitment 2026 – Accountant, Technical Assistant &amp; More (Walk-in) Posts",
+    "shortInfo": "Goa Samagra Shiksha has announced notification for Accountant, Technical Assistant &amp; More (Walk-in) posts. Required qualification: BPEd, 12th Pass, B.Sc, M.Sc, B.Ed, D.El.Ed, Diploma. Last date to apply: 04.",
     "category": "Latest Jobs",
     "categoryIcon": "📚",
     "categoryMarathi": "Latest Jobs",
     "district": "State Level",
     "vacancies": "100",
-    "lastDate": "08-01-27",
-    "officialWebsite": "https://www.goa.gov.in/wp-content/uploads/2026/12/GSS-Advertisement-2026-27.pdf",
+    "lastDate": "04",
+    "officialWebsite": "https://govtjobguru.in/jobs/goa-samagra-shiksha-recruitment-2026-27/",
     "notificationLink": "https://www.goa.gov.in/wp-content/uploads/2026/12/GSS-Advertisement-2026-27.pdf",
-    "applyOnlineLink": "https://www.goa.gov.in/wp-content/uploads/2026/12/GSS-Advertisement-2026-27.pdf",
+    "applyOnlineLink": "https://govtjobguru.in/jobs/goa-samagra-shiksha-recruitment-2026-27/",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-30",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "28/12/2026"
+      },
+      {
+        "event": "Walk-in-Interview (Sattari, Ponda, Bicholim, Mormugao - Contract Teachers)",
+        "date": "04/01/2027"
+      },
+      {
+        "event": "Walk-in-Interview (Canacona, Quepem, Tiswadi - Contract Teachers)",
+        "date": "05/01/2027"
+      },
+      {
+        "event": "Walk-in-Interview (Pernem, Sanguem, Bardez, Dharbandora - Contract Teachers)",
+        "date": "06/01/2027"
+      },
+      {
+        "event": "Walk-in-Interview (Block Resource Person - CWSN)",
+        "date": "07/01/2027"
+      },
+      {
+        "event": "Walk-in-Interview (Cluster Resource Person, Technical Assistant MIS, Accountant)",
+        "date": "08/01/2027"
+      },
+      {
+        "event": "Last Date of Walk-in-Interview",
+        "date": "08/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Contract Teachers for Foundational Stage/Preparatory Stage",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Block Resource Person (CWSN activities)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Cluster Resource Person",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Assistant (MIS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Accountant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Contract Teacher – Health & Physical Education",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates must appear for Walk-in-Interview at the Directorate of Education, Alto Porvorim, Goa on the scheduled date as per their block/posting location.",
+      "Report half an hour before the commencement of the interview (i.e., before 9:30 AM).",
+      "Bring an application and full bio-data along with original as well as xerox copies of all relevant documents including Birth Certificate, Passing Certificate of Educational Qualifications, Valid Residential Certificate, Valid Employment Exchange Registration, and other certificates.",
+      "Xerox copies must be self-attested with the statement: “This certificate is true copy of the original”.",
+      "Candidates reporting after 11:00 AM on the scheduled date shall not be entertained.",
+      "Only eligible candidates fulfilling the criteria shall apply."
+    ]
   },
   {
     "id": "goa-fr. agnel college of arts &amp; commerce-lower-divisional-clerk",
@@ -31,7 +136,7 @@
     "applyOnlineLink": "https://www.fragnelcollege.edu.in/wp-content/uploads/2026/12/LDC-Vacancy-Examination.pdf?189db0=&#038;189db0=",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-30"
   },
   {
     "id": "goa-nit goa-medical-officer",
@@ -48,7 +153,7 @@
     "applyOnlineLink": "https://nitgoa.ac.in/uploads/Advt-MedicalOfficer-26dec2026.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-30"
   },
   {
     "id": "goa-nit goa-faculty",
@@ -65,7 +170,7 @@
     "applyOnlineLink": "https://nitgoa.ac.in/uploads/Advt-contract-faculty-cse-24dec2026.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-30"
   },
   {
     "id": "goa-mpa-hindi-translator",
@@ -82,7 +187,7 @@
     "applyOnlineLink": "https://mormugaoport.gov.in/careers_doc/view/1798131103881213.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-30"
   },
   {
     "id": "goa-ghb-lower-division-clerk-manager-marketing-amp-more",
@@ -99,7 +204,7 @@
     "applyOnlineLink": "https://ghb.goa.gov.in/notices/wp-content/uploads/2026/12/Advertisement-GHB-2611-2026.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-30"
   },
   {
     "id": "goa-gshec-programmer",
@@ -116,7 +221,7 @@
     "applyOnlineLink": "https://dhe.goa.gov.in/resource/getDocument/pdf%20%200%201674/",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-30"
   },
   {
     "id": "goa-edc-junior-assistant-trainee-",
@@ -133,7 +238,7 @@
     "applyOnlineLink": "https://edc-goa.com/wp-content/uploads/2026/12/Advertisement-Junior-Assistant-Trainee.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-30"
   },
   {
     "id": "goa-kvk south-scientist-animal-science-",
@@ -150,7 +255,7 @@
     "applyOnlineLink": "https://agri.goa.gov.in/Upload/advertisement%20format%20LATEST.docx",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-30"
   },
   {
     "id": "goa-gssc-veterinary-assistant-food-safety-officer",
@@ -167,7 +272,7 @@
     "applyOnlineLink": "https://cbes.goa.gov.in/advertisement",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29",
+    "scrapedAt": "2026-12-30",
     "fees": [
       {
         "category": "UR",
@@ -243,7 +348,7 @@
     "applyOnlineLink": "https://cbes.goa.gov.in/advertisement",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29",
+    "scrapedAt": "2026-12-30",
     "fees": [
       {
         "category": "UR",
@@ -487,7 +592,7 @@
     "applyOnlineLink": "https://iitgoa.ac.in/wp-content/uploads/Advt_SRF_098.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-30"
   },
   {
     "id": "goa-nfsu-assistant-professor",
@@ -504,7 +609,7 @@
     "applyOnlineLink": "https://beta.nfsu.ac.in/data/pdfs/Contarctual_Recruitment/Advt%20AP%202027.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-30"
   },
   {
     "id": "goa-dlsa-para-legal-volunteers",
@@ -521,7 +626,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec02b08354f3688c4e4e8c52c207d7d5/uploads/2026/12/2026120176.pdf",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29"
+    "scrapedAt": "2026-12-30"
   },
   {
     "id": "goa-hg&amp;cd-marine-home-guard-home-guard-volunteer",
@@ -538,7 +643,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/goa-home-guard-civil-defence-recruitment-2026/",
     "state": "Goa",
     "stateCode": "goa",
-    "scrapedAt": "2026-12-29",
+    "scrapedAt": "2026-12-30",
     "fees": [
       {
         "category": "Application Form Fee",

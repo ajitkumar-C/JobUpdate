@@ -14,7 +14,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/jkssb-constable-telecom-and-photographer-recruitment-2027/",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30",
+    "scrapedAt": "2026-12-31",
     "fees": [
       {
         "category": "General/OM/OBC/RBA/ALC-IB/ESM",
@@ -77,7 +77,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/jkssb-constable-recruitment-2027/",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30",
+    "scrapedAt": "2026-12-31",
     "fees": [
       {
         "category": "General/OM/OBC/RBA/ALC-IB/ESM",
@@ -140,7 +140,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/jkssb-constable-armed-and-sdrf-recruitment-2027/",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30",
+    "scrapedAt": "2026-12-31",
     "fees": [
       {
         "category": "General/OM/OBC/RBA/ALC-IB/ESM",
@@ -198,12 +198,203 @@
     "district": "State Level",
     "vacancies": "120",
     "lastDate": "28-01-27",
-    "officialWebsite": "https://lssssb.ladakh.gov.in/storage/uploads/advertisements/LSSSSB%20Advertisement%20Notice%20Matriculation%20Level.pdf",
-    "notificationLink": "https://lssssb.ladakh.gov.in/storage/uploads/advertisements/LSSSSB%20Advertisement%20Notice%20Matriculation%20Level.pdf",
-    "applyOnlineLink": "https://lssssb.ladakh.gov.in/storage/uploads/advertisements/LSSSSB%20Advertisement%20Notice%20Matriculation%20Level.pdf",
+    "officialWebsite": "https://lssssb.ladakh.gov.in/",
+    "notificationLink": "https://lssssb.ladakh.gov.in/storage/uploads/advertisements/ZNUJVNckKqqgmRnx073s9MCUHNS1mReUhoxkz5ev.pdf",
+    "applyOnlineLink": "https://lssssb.ladakh.gov.in/register",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31",
+    "fees": [
+      {
+        "category": "General / UR / EWS / SC / ST / ALC / ESM / Ex-Agniveer",
+        "fee": "₹200/- (Two Hundred Only) per post"
+      },
+      {
+        "category": "PwBD (Persons with Benchmark Disabilities)",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening Date for Online Application",
+        "date": "29/12/2026"
+      },
+      {
+        "event": "Closing Date for Submission of Application",
+        "date": "28/01/2027"
+      },
+      {
+        "event": "Last Date for Online Fee Payment",
+        "date": "29/01/2027"
+      },
+      {
+        "event": "Crucial Date for SC/ST/EWS/ALC/PwBD/ESM/Ex-Agniveer Status",
+        "date": "28/01/2027"
+      },
+      {
+        "event": "Date of Examination (TBT)",
+        "date": ""
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Instrument Repairer (LSB2660)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Electrician (LSB2661)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Fitter (LSB2662)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Driver Grade-II / Motor Vehicle Traffic Assistant (LSB2663)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pump Operator (LSB2664)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Tailoring Assistant (LSB2665)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Hosiery Assistant (LSB2666)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Drill Helper (LSB2667)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Bearer (LSB2668)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Lab-Bearer (LSB2669)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Orderly / Class IV (LSB2670)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Chowkidar (LSB2671)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Safaiwalla / Sweeper (LSB2672)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Mali / Gardener / Chowkidar / Mali cum Chowkidar (LSB2673)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Orderly / Chowkidar / Orderly cum Chowkidar / OCC / Gatekeeper (LSB2674)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Orderly / Chowkidar cum Farash / Safaiwala / Farash cum Washerman (LSB2675)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Groundsman / Sweeper / Chowkidar - Multi Tasking Staff (LSB2676)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Mineral Guard / Mining Helper / Helper (LSB2677)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Laboratory Attendant (LSB2678)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Store Khalasi (LSB2679)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Basta Packer (LSB2680)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official LSSSSB website: https://lssssb.ladakh.gov.in",
+      "Register with a single Registration ID and fill in the online application form carefully.",
+      "Upload scanned colour passport size photograph (JPEG/JPG/PNG, 5KB–1MB, 3.5cm x 4.5cm) and signature (JPEG/JPG/PNG, 3KB–1MB).",
+      "Ensure all required fields are filled with correct information including domicile, age, qualification, and category details.",
+      "Pay the application fee of ₹200/- online via Net-Banking / Credit or Debit Card / UPI before 29th January 2027 at 1800 Hrs. (PwBD candidates are exempted.)",
+      "Apply separately for each post and pay fee separately for each post applied.",
+      "After successful submission, take a printout of the application form for future reference and document verification.",
+      "For technical issues, send a self-explanatory email to lsssbgrievance@gmail.com."
+    ]
   },
   {
     "id": "jk-jkssb-sub-inspector-si-",
@@ -220,7 +411,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/jkssb-sub-inspector-recruitment-2027/",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30",
+    "scrapedAt": "2026-12-31",
     "fees": [
       {
         "category": "General/OM/OBC/RBA/ALC-IB",
@@ -283,7 +474,7 @@
     "applyOnlineLink": "https://iust.ac.in/Notifications/Jobs/261224221610.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-iit jammu-junior-research-fellow",
@@ -300,7 +491,7 @@
     "applyOnlineLink": "https://apply.iitjammu.ac.in/#/home",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-jkssb-junior-secretariat-assistant-junior-assistant",
@@ -317,7 +508,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/jkssb-jsa-junior-assistant-recruitment-2027/",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30",
+    "scrapedAt": "2026-12-31",
     "fees": [
       {
         "category": "General/Unreserved",
@@ -527,7 +718,7 @@
     "applyOnlineLink": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30",
+    "scrapedAt": "2026-12-31",
     "fees": [
       {
         "category": "General/OM/OBC/RBA/ALC-IB",
@@ -595,7 +786,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3291597a100aadd814d197af4f4bab3a7/uploads/2026/12/17980223945988.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-cu jammu-field-investigator",
@@ -612,24 +803,7 @@
     "applyOnlineLink": "https://cujammu.ac.in/media/homepage/jobs/UNIV/221226_Advertisement_for_Research_Staff__FI__2169_1797591784.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
-  },
-  {
-    "id": "jk-csr&amp;ti-project-assistant",
-    "title": "CSR&amp;TI Recruitment 2026 – Project Assistant Posts",
-    "shortInfo": "CSR&amp;TI has announced notification for Project Assistant posts. Required qualification: B.Sc. Last date to apply: 28-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "28-12-26",
-    "officialWebsite": "https://csb.gov.in/sites/default/files/2026-12/CSRTI%20Pampore%2018%2012%202026.pdf",
-    "notificationLink": "https://csb.gov.in/sites/default/files/2026-12/CSRTI%20Pampore%2018%2012%202026.pdf",
-    "applyOnlineLink": "https://csb.gov.in/sites/default/files/2026-12/CSRTI%20Pampore%2018%2012%202026.pdf",
-    "state": "Jammu & Kashmir",
-    "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-cdpo beerwah-sahayika-anganwadi-helper-sangini-anganwadi-worker",
@@ -646,7 +820,7 @@
     "applyOnlineLink": "https://www.jkicds.com/pdf/beerwahwh1512.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-cdpo khag-anganwadi-helper-sahayika-anganwadi-worker-sagini-",
@@ -663,41 +837,7 @@
     "applyOnlineLink": "https://www.jkicds.com/pdf/khagwh1512.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
-  },
-  {
-    "id": "jk-office of the child development project officer, khanyar-anganwadi-helper-sahayika-anganwadi-worker-sangini",
-    "title": "Office of the Child Development Project Officer, Khanyar Recruitment 2026 – Anganwadi Helper (Sahayika), Anganwadi Worker (Sangini) Posts",
-    "shortInfo": "Office of the Child Development Project Officer, Khanyar has announced notification for Anganwadi Helper (Sahayika), Anganwadi Worker (Sangini) posts. Required qualification: Graduate, 10th Pass, 12th Pass, 8TH. Last date to apply: 28-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "7",
-    "lastDate": "28-12-26",
-    "officialWebsite": "https://www.jkicds.com/pdf/khan1012.pdf",
-    "notificationLink": "https://www.jkicds.com/pdf/khan1012.pdf",
-    "applyOnlineLink": "https://www.jkicds.com/pdf/khan1012.pdf",
-    "state": "Jammu & Kashmir",
-    "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
-  },
-  {
-    "id": "jk-cdpo batwara-anganwadi-helper-anganwadi-worker",
-    "title": "CDPO Batwara Recruitment 2026 – Anganwadi Helper, Anganwadi Worker Posts",
-    "shortInfo": "CDPO Batwara has announced notification for Anganwadi Helper, Anganwadi Worker posts. Required qualification: Graduate, 12th Pass, 10th Pass, 8TH. Last date to apply: 28-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "6",
-    "lastDate": "28-12-26",
-    "officialWebsite": "https://www.jkicds.com/pdf/advbat1012.pdf",
-    "notificationLink": "https://www.jkicds.com/pdf/advbat1012.pdf",
-    "applyOnlineLink": "https://www.jkicds.com/pdf/advbat1012.pdf",
-    "state": "Jammu & Kashmir",
-    "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-child development project officer, poshan project khansahib-saginis-anganwadi-workers-",
@@ -714,7 +854,7 @@
     "applyOnlineLink": "https://www.jkicds.com/pdf/Khansahibw1512.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-cdpo singhpora-sahayikas-anganwadi-helpers-",
@@ -731,7 +871,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/12/17974924346851.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-jkssb-boiler-mechanic-laboratory-technician-computer-ass",
@@ -748,7 +888,7 @@
     "applyOnlineLink": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30",
+    "scrapedAt": "2026-12-31",
     "fees": [
       {
         "category": "General/OM/OBC/RBA/ALC-IB/Ex-Servicemen",
@@ -1126,7 +1266,7 @@
     "applyOnlineLink": "https://www.jkdfc.org/assets/front/files/careers/Detailed%20Advt%20(ME&#038;EA(CS)%2012122026.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-iit jammu-project-associate-i",
@@ -1143,7 +1283,7 @@
     "applyOnlineLink": "https://www.iitjammu.ac.in/Advertisements/Contract/2026/IITJMURCRP002362026A-71.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-jk anganwadi-sahayika-anganwadi-helper-",
@@ -1160,7 +1300,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/12/17973215411567.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-jk anganwadi-sangini-anganwadi-worker",
@@ -1177,7 +1317,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/12/17973217967726.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-jammu university-associate-professor-assistant-professor-amp-more",
@@ -1194,7 +1334,7 @@
     "applyOnlineLink": "https://www.jammuuniversity.ac.in/sites/default/files/inline-files/Advertisement%20%20UIET.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-aiims jammu-project-technical-support-i",
@@ -1211,24 +1351,7 @@
     "applyOnlineLink": "https://www.aiimsjammu.edu.in/wp-content/uploads/2026/12/Recruitment.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
-  },
-  {
-    "id": "jk-cdpo basohli-anganwadi-helper-sahayika-anganwadi-worker-sangini",
-    "title": "CDPO Basohli Recruitment 2026 – Anganwadi Helper (Sahayika), Anganwadi Worker (Sangini) Posts",
-    "shortInfo": "CDPO Basohli has announced notification for Anganwadi Helper (Sahayika), Anganwadi Worker (Sangini) posts. Required qualification: Graduate, 10th Pass, 12th Pass, 8TH. Last date to apply: 28-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "8",
-    "lastDate": "28-12-26",
-    "officialWebsite": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17970725381683.pdf",
-    "notificationLink": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17970725381683.pdf",
-    "applyOnlineLink": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17970725381683.pdf",
-    "state": "Jammu & Kashmir",
-    "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-cdpo-sahayikas-anganwadi-helpers-sanginis-anganwadi-wor",
@@ -1245,7 +1368,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s31141938ba2c2b13f5505d7c424ebae5f/uploads/2026/12/17969777664228.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-cdpo zaingeer-anganwadi-helper-anganwadi-worker",
@@ -1262,7 +1385,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/12/17969695683827.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-poshan project narbal-anganwadi-helper-sahayika-anganwadi-worker-sangini",
@@ -1279,7 +1402,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s31141938ba2c2b13f5505d7c424ebae5f/uploads/2026/12/17969017008198.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-cdpo nagam-anganwadi-helper-sahayika-anganwadi-worker-sangini",
@@ -1296,7 +1419,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s31141938ba2c2b13f5505d7c424ebae5f/uploads/2026/12/17968060566976.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-cdpo b.k. pora-anganwadi-helper-sahayika-anganwadi-worker-sangini",
@@ -1313,24 +1436,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s31141938ba2c2b13f5505d7c424ebae5f/uploads/2026/12/17968057195462.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
-  },
-  {
-    "id": "jk-cdpo bani-sahayika-anganwadi-helper-sangini-anganwadi-worker",
-    "title": "CDPO Bani Recruitment 2026 – Sahayika (Anganwadi Helper), Sangini (Anganwadi Worker) Posts",
-    "shortInfo": "CDPO Bani has announced notification for Sahayika (Anganwadi Helper), Sangini (Anganwadi Worker) posts. Required qualification: Graduate, 12th Pass, 10th Pass, 8TH. Last date to apply: 28-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "4",
-    "lastDate": "28-12-26",
-    "officialWebsite": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17967254992344.pdf",
-    "notificationLink": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17967254992344.pdf",
-    "applyOnlineLink": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17967254992344.pdf",
-    "state": "Jammu & Kashmir",
-    "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-gmc doda-associate-professor-professor",
@@ -1347,7 +1453,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/gmc-doda-faculty-recruitment-2026/",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30",
+    "scrapedAt": "2026-12-31",
     "fees": [
       {
         "category": "Fee",
@@ -1602,40 +1708,6 @@
     ]
   },
   {
-    "id": "jk-cdpo duggan-anganwadi-helper-sahayika-",
-    "title": "CDPO Duggan Recruitment 2026 – Anganwadi Helper (Sahayika) Posts",
-    "shortInfo": "CDPO Duggan has announced notification for Anganwadi Helper (Sahayika) posts. Required qualification: 8th / 10th Pass. Last date to apply: 28-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "28-12-26",
-    "officialWebsite": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17967070245910.pdf",
-    "notificationLink": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17967070245910.pdf",
-    "applyOnlineLink": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17967070245910.pdf",
-    "state": "Jammu & Kashmir",
-    "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
-  },
-  {
-    "id": "jk-cluj-section-officer-head-assistant-assistant-registrar",
-    "title": "CLUJ Recruitment 2026 – Section Officer / Head Assistant, Assistant Registrar Posts",
-    "shortInfo": "CLUJ has announced notification for Section Officer / Head Assistant, Assistant Registrar posts. Required qualification: Retired Staff. Last date to apply: 28-12-26.",
-    "category": "Latest Jobs",
-    "categoryIcon": "📚",
-    "categoryMarathi": "Latest Jobs",
-    "district": "State Level",
-    "vacancies": "2",
-    "lastDate": "28-12-26",
-    "officialWebsite": "https://clujammu.ac.in/v1/notificationupload/1784216295_Advertisement%20for%20the%20post%20of%20Retired%20Employees%20(Assistant%20Registrar,%20Section%20Officer-Head%20Assistant).pdf",
-    "notificationLink": "https://clujammu.ac.in/v1/notificationupload/1784216295_Advertisement%20for%20the%20post%20of%20Retired%20Employees%20(Assistant%20Registrar,%20Section%20Officer-Head%20Assistant).pdf",
-    "applyOnlineLink": "https://clujammu.ac.in/v1/notificationupload/1784216295_Advertisement%20for%20the%20post%20of%20Retired%20Employees%20(Assistant%20Registrar,%20Section%20Officer-Head%20Assistant).pdf",
-    "state": "Jammu & Kashmir",
-    "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
-  },
-  {
     "id": "jk-cdpo kakapora-sahayika-anganwadi-helper-sangini-anganwadi-worker",
     "title": "CDPO Kakapora Recruitment 2026 – Sahayika (Anganwadi Helper), Sangini (Anganwadi Worker) Posts",
     "shortInfo": "CDPO Kakapora has announced notification for Sahayika (Anganwadi Helper), Sangini (Anganwadi Worker) posts. Required qualification: Graduate, 12th Pass, 10th Pass, 8TH. Last date to apply: 30-12-26.",
@@ -1650,7 +1722,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3c75b6f114c23a4d7ea11331e7c00e73c/uploads/2026/12/17966385199425.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-j&amp;k high court-reader",
@@ -1667,7 +1739,7 @@
     "applyOnlineLink": "https://jkhighcourt.nic.in/upload/notices/Advertisement%20for%20tthe%20posts%20of%20Readers_07122026.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-jkssb-anm-driver-x-ray-technician-warder-amp-other",
@@ -1684,7 +1756,7 @@
     "applyOnlineLink": "https://govtjobguru.in/jobs/jkssb-recruitment-2027/",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30",
+    "scrapedAt": "2026-12-31",
     "fees": [
       {
         "category": "General/OBC/RBA/ALC-IB/ST-1/ST-2",
@@ -2095,7 +2167,7 @@
     "applyOnlineLink": "https://www.aiimsjammu.edu.in/wp-content/uploads/2026/11/Advt-for-SE-ACE.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-jerc-jkl-various-posts",
@@ -2112,7 +2184,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/11/202611231758560871.pdf",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30"
+    "scrapedAt": "2026-12-31"
   },
   {
     "id": "jk-jkssb-junior-engineer-civil-",
@@ -2129,7 +2201,7 @@
     "applyOnlineLink": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30",
+    "scrapedAt": "2026-12-31",
     "fees": [
       {
         "category": "General (OM/OBC/RBA/ALC-IB/ESM)",
@@ -2197,7 +2269,7 @@
     "applyOnlineLink": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
     "state": "Jammu & Kashmir",
     "stateCode": "jk",
-    "scrapedAt": "2026-12-30",
+    "scrapedAt": "2026-12-31",
     "fees": [
       {
         "category": "General (OM/OBC/RBA/ALC-IB/ESM)",

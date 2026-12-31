@@ -210,23 +210,6 @@
     "scrapedAt": "2026-12-31"
   },
   {
-    "id": "jharkhand-nabcons-finance-specialist-iec-specialist-amp-more",
-    "title": "NABCONS Recruitment 2026 – Finance Specialist, IEC Specialist &amp; More Posts",
-    "shortInfo": "NABCONS has announced notification for Finance Specialist, IEC Specialist &amp; More posts. Required qualification: Member of ICAI, Chartered Accountant, MBA / PGDM. Last date to apply: 30-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "2",
-    "lastDate": "30-12-26",
-    "officialWebsite": "https://nabcons.com/uploads/career/NABCONS1798090556Advertisement_PBCS_Final.pdf",
-    "notificationLink": "https://nabcons.com/uploads/career/NABCONS1798090556Advertisement_PBCS_Final.pdf",
-    "applyOnlineLink": "https://nabcons.com/uploads/career/NABCONS1798090556Advertisement_PBCS_Final.pdf",
-    "state": "Jharkhand",
-    "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-31"
-  },
-  {
     "id": "jharkhand-cuj-assistant-professor",
     "title": "CUJ Recruitment 2026 – Assistant Professor Posts",
     "shortInfo": "CUJ has announced notification for Assistant Professor posts. Required qualification: M.Phil / Ph.D, B.Ed. Last date to apply: 07-01-27.",
@@ -600,12 +583,172 @@
     "district": "State Level",
     "vacancies": "123",
     "lastDate": "05-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ranchi-university-graduate-apprentice-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/ranchi-university-graduate-apprentice-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ranchi-university-graduate-apprentice-recruitment-2026/",
+    "officialWebsite": "https://ranchiuniversity.ac.in",
+    "notificationLink": "https://ranchiuniversity.ac.in/assets/notification/advertisement-online-applications-graduate-apprenticeship-training-ranchi-university.pdf",
+    "applyOnlineLink": "https://dhteapprenticeship.jharkhand.gov.in",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2026-12-31",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Application Start Date",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Application Last Date",
+        "date": "05/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Ranchi University, Headquarters",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Birsa College Khunti",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Doranda College",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Jagannath Nagar College",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Ranchi Women's College, Ranchi",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Marwari College, Ranchi",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Ram Lakhan Singh Yadav College, Ranchi",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "S. S. Memorial College",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Karam Chand Bhagat College",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Mandar College, Mandar, Ranchi",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "P.P.K. College, Bundu",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "B S College Lohardaga",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Kartik Oraon College",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "B N Jalan College, Sisai, Gumla",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Simdega College",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Mahila Mahavidyalaya",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Model College Bano",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Women's College Simdega",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Model Degree College, Ghaghra, Bishunpur, Gumla",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Before applying, candidates must register on the NATS portal at https://nats.education.gov.in to generate their NATS ID.",
+      "Visit the online portal https://dhteapprenticeship.jharkhand.gov.in to apply.",
+      "Apply between 22.12.2026 to 05.01.2027.",
+      "Input the marks of the final qualifying degree (UG) in percentage. If CGPA is adopted, convert as per the University/Institute’s conversion formula.",
+      "Upload valid category certificate if availing reservation (BCI &amp; BCII must upload non-creamy layer certificate).",
+      "Shortlisted candidates must produce original certificates at the time of the selection process.",
+      "For updates, visit https://ranchiuniversity.ac.in"
+    ]
   },
   {
     "id": "jharkhand-ippb-assistant-manager-scale-i-junior-associate",
@@ -617,12 +760,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2026-12-31",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "jharkhand-district ayush committee, east singhbhum-yoga-instructor-male-female-",
@@ -671,23 +859,6 @@
     "officialWebsite": "https://iitism.ac.in/storage/notice-documents/notice_6b236161475ed1797480801.pdf",
     "notificationLink": "https://iitism.ac.in/storage/notice-documents/notice_6b236161475ed1797480801.pdf",
     "applyOnlineLink": "https://iitism.ac.in/storage/notice-documents/notice_6b236161475ed1797480801.pdf",
-    "state": "Jharkhand",
-    "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-31"
-  },
-  {
-    "id": "jharkhand-wcdc-data-entry-operator",
-    "title": "WCDC Recruitment 2026 – Data Entry Operator Posts",
-    "shortInfo": "WCDC has announced notification for Data Entry Operator posts. Required qualification: Diploma, BCA. Last date to apply: 29-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "1",
-    "lastDate": "29-12-26",
-    "officialWebsite": "https://cdn.s3waas.gov.in/s3df877f3865752637daa540ea9cbc474f/uploads/2026/12/17974181869400.pdf",
-    "notificationLink": "https://cdn.s3waas.gov.in/s3df877f3865752637daa540ea9cbc474f/uploads/2026/12/17974181869400.pdf",
-    "applyOnlineLink": "https://cdn.s3waas.gov.in/s3df877f3865752637daa540ea9cbc474f/uploads/2026/12/17974181869400.pdf",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
     "scrapedAt": "2026-12-31"
@@ -773,23 +944,6 @@
     "officialWebsite": "https://jutranchi.ac.in/wp-content/uploads/2026/12/NBAP-Recruitment-2026-compressed.pdf",
     "notificationLink": "https://jutranchi.ac.in/wp-content/uploads/2026/12/NBAP-Recruitment-2026-compressed.pdf",
     "applyOnlineLink": "https://jutranchi.ac.in/wp-content/uploads/2026/12/NBAP-Recruitment-2026-compressed.pdf",
-    "state": "Jharkhand",
-    "stateCode": "jharkhand",
-    "scrapedAt": "2026-12-31"
-  },
-  {
-    "id": "jharkhand-svnirtar-deo-nurse-special-educator-social-worker-amp-other",
-    "title": "SVNIRTAR Recruitment 2026 – DEO, Nurse, Special Educator, Social Worker &amp; Other Posts",
-    "shortInfo": "SVNIRTAR has announced notification for DEO, Nurse, Special Educator, Social Worker &amp; Other posts. Required qualification: 10th, Degree, D.Ed/B.Ed, MA, Diploma, BPT, M.Phil. Last date to apply: 30-12-26.",
-    "category": "Others",
-    "categoryIcon": "🏢",
-    "categoryMarathi": "Others",
-    "district": "State Level",
-    "vacancies": "75",
-    "lastDate": "30-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/svnirtar-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/svnirtar-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/svnirtar-recruitment-2026/",
     "state": "Jharkhand",
     "stateCode": "jharkhand",
     "scrapedAt": "2026-12-31"

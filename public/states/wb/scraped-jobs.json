@@ -14,7 +14,7 @@
     "applyOnlineLink": "https://iocl.com/admin/img/UploadedFiles/LatestJobOpening/Files/5c681f7a93de4ce98174f7a737271396.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-makaut-finance-officer",
@@ -31,7 +31,7 @@
     "applyOnlineLink": "https://makautwb.ac.in/datas/users/0-adv_post%20of%20fo27.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-csir-cgcri-junior-research-fellow",
@@ -48,7 +48,7 @@
     "applyOnlineLink": "https://www.cgcri.res.in/wp-content/uploads/2026/career/20261230145929.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-cari kolkata-research-associate-i-senior-research-fellow-chemis",
@@ -65,7 +65,7 @@
     "applyOnlineLink": "https://ccras.nic.in/wp-content/uploads/2026/12/3112026-Advertisement-CARI-Kolkata.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-wbprb-constable",
@@ -82,7 +82,7 @@
     "applyOnlineLink": "https://prb.wb.gov.in/uploads/recruitment/179863406046034.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-aycl-commercial-consultant-as-personal-assistant-pa-exe",
@@ -99,7 +99,7 @@
     "applyOnlineLink": "https://www.andrewyule.com/pdf/Website%20Ad%20Matter_2026_15.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-raiganj university-junior-research-fellow",
@@ -116,7 +116,7 @@
     "applyOnlineLink": "https://raiganjuniversity.ac.in/Website/ViewNoticeFileByRef?fileRefId=2026122394",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-wbprb-rifleman",
@@ -128,12 +128,49 @@
     "district": "State Level",
     "vacancies": "985",
     "lastDate": "31-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/wbprb-rifleman-recruitment-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/wbprb-rifleman-recruitment-2027/",
+    "officialWebsite": "https://wbpolice.gov.in",
+    "notificationLink": "https://prb.wb.gov.in/uploads/recruitment/179863425656807.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/wbprb-rifleman-recruitment-2027/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "10/01/2027"
+      },
+      {
+        "event": "Online Application End Date",
+        "date": "31/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Rifleman (Eastern Frontier Rifles Battalions)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website of West Bengal Police Recruitment Board at https://prb.wb.gov.in or West Bengal Police at https://wbpolice.gov.in.",
+      "Read the ‘Information to Applicants’ carefully and WBPRB/NOTICE – 2026/33 Dated 21.12.2026 before applying.",
+      "Fill in the online application form with accurate personal and educational details.",
+      "Upload valid certificates for SC/ST/OBC/EWS category as applicable.",
+      "Submit the application form online during the period from 10.01.2027 (00:01 hrs.) to 31.01.2027 (23:59 hrs.).",
+      "No request for change/correction in personal details (including category) shall be entertained after submission."
+    ]
   },
   {
     "id": "wb-rrc ser-apprentice",
@@ -145,12 +182,86 @@
     "district": "State Level",
     "vacancies": "3565",
     "lastDate": "29-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/rrc-ser-apprentice-recruitment-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/rrc-ser-apprentice-recruitment-2027/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/rrc-ser-apprentice-recruitment-2027/",
+    "officialWebsite": "https://rrcser.co.in",
+    "notificationLink": "https://rrcser.co.in/pdf/Notification%20for%20Act%20Apprentices%202026-27%20SER.pdf",
+    "applyOnlineLink": "https://iroams.com/RRCSER27/applicationIndex",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General/OBC",
+        "fee": "Rs. 100/-"
+      },
+      {
+        "category": "SC/ST/PWD/Women",
+        "fee": "No Fee"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening date for submission of online application",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Closing date for submission of online application",
+        "date": "29/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Adra Division",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Chakradharpur Division",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Kharagpur Division",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Ranchi Division",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Kharagpur Workshop",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sini Workshop",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates must apply ONLINE by visiting www.rrcser.co.in",
+      "Fill all relevant columns including Name, Date of Birth, community, physical disability details",
+      "Upload necessary certificates in prescribed formats",
+      "Select up to 3 options for Training establishments based on preference",
+      "Upload scanned photograph (JPG/JPEG format, not more than 3 months old, within specified file size)",
+      "Upload full signature (JPG/JPEG format, within specified file size)",
+      "Pay application fee online through Payment Gateway using Debit Card/Credit Card/Internet Banking/UPI/e-Wallets",
+      "Take printout of filled application form after submission for document verification"
+    ]
   },
   {
     "id": "wb-hcsl-chief-executive-officer",
@@ -167,7 +278,7 @@
     "applyOnlineLink": "https://cochinshipyard.in/uploads/career/03ea88665bdf9099a7ef3dd49126e87b.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-bckv-programme-assistant-stenographer-amp-more",
@@ -184,7 +295,7 @@
     "applyOnlineLink": "https://www.bckv.edu.in//images/contentfiles/1798558679_dee_kvk_01.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-iit kharagpur-junior-research-fellow",
@@ -201,7 +312,7 @@
     "applyOnlineLink": "https://erp.iitkgp.ac.in/SricWeb/showAdvtFilePdf.htm?ref_no=IIT/SRIC/R/YAR/2026/103",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-jadavpur university-project-associate-ii",
@@ -218,7 +329,7 @@
     "applyOnlineLink": "https://jadavpuruniversity.in/storage/2026/12/scan0137.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-csir-cgcri-project-associate-i-pat-i-",
@@ -235,7 +346,7 @@
     "applyOnlineLink": "https://www.cgcri.res.in/wp-content/uploads/2026/career/Adv%2064_2627_01.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-cmoh murshidabad-medical-officer-pharmacist-amp-more",
@@ -252,7 +363,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3c9f0f895fb98ab9159f51fd0297e236d/uploads/2026/12/17985469599214.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-smp kolkata-despatch-services-commander-dredger",
@@ -269,7 +380,7 @@
     "applyOnlineLink": "https://smportkolkata.shipping.gov.in/smpk/wp-content/uploads/2026/12/Commander-DD-Walk-in-notice.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-lic hfl-junior-assistant-revised-date-",
@@ -281,12 +392,136 @@
     "district": "State Level",
     "vacancies": "16",
     "lastDate": "04-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/lic-hfl-junior-assistant-recruitment-2026-27lic-hfl-recruitment-2026-apply-online-for-16-junior-assistant-posts/",
-    "notificationLink": "https://govtjobguru.in/jobs/lic-hfl-junior-assistant-recruitment-2026-27lic-hfl-recruitment-2026-apply-online-for-16-junior-assistant-posts/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/lic-hfl-junior-assistant-recruitment-2026-27lic-hfl-recruitment-2026-apply-online-for-16-junior-assistant-posts/",
+    "officialWebsite": "https://www.lichousing.com/",
+    "notificationLink": "https://cdn.lichousing.com/2026/12/Junior-Assistant-Recruitment-Notification-December-2027.pdf",
+    "applyOnlineLink": "https://online.lichousing.com/submit_resume_jr_assistant/index.php",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "23/12/2026"
+      },
+      {
+        "event": "Last Date to apply Online (Revised Date)",
+        "date": "04/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Junior Assistant - Rajahmundry (Andhra Pradesh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Sirsa (Haryana)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Tumakuru (Karnataka)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Amravati (Maharashtra)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Pune/Pimpri/Chinchwad (Maharashtra)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Jaipur (Rajasthan)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Gorakhpur (Uttar Pradesh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Jhansi (Uttar Pradesh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Mathura (Uttar Pradesh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Haldwani (Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Haridwar (Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Udham Singh Nagar (Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Kolkata/Howrah/Chinsurah (West Bengal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Madurai (Tamil Nadu)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website www.lichousing.com.",
+      "Find the recruitment notification for Junior Assistant.",
+      "Register and fill in the online application form with accurate personal, educational, and other details.",
+      "Upload required documents as specified.",
+      "Submit the application form before the last date.",
+      "Keep a copy of the submitted application for future reference."
+    ]
   },
   {
     "id": "wb-csl-electrician-intern-warehouse-assistant-amp-more",
@@ -303,7 +538,7 @@
     "applyOnlineLink": "https://cochinshipyard.in/uploads/career/ecfcd858171a20f034fc4c77825e1488.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-aiims kalyani-various-posts",
@@ -320,7 +555,7 @@
     "applyOnlineLink": "https://aiimskalyani.edu.in/aiimsapi/uploads/documents/general/recruitment_notification_pjt_tech_suppt_3_icmr_eosinophilia_project_microbiology_dept_aiims_kalyani__20261228_131002_848852f6.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-aiims kalyani-various-posts",
@@ -337,7 +572,7 @@
     "applyOnlineLink": "https://aiimskalyani.edu.in/aiimsapi/uploads/documents/general/recruitment_advertisement_icmr_anatomy_1_20261228_140103_965e110b.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-iiest shibpur-librarian",
@@ -354,7 +589,7 @@
     "applyOnlineLink": "https://data.iiests.ac.in/cloud/2026/09/20260908_69463_librarian.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-sub-divisional officer kalimpong sadar-accredited-social-health-activist",
@@ -371,7 +606,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s368053af2923e00204c3ca7c6a3150cf7/uploads/2026/12/17984369481306.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-smp kolkata-fire-safety-executive-fire-safety-warden",
@@ -388,7 +623,7 @@
     "applyOnlineLink": "https://smportkolkata.shipping.gov.in/smpk/wp-content/uploads/2026/12/Engagement-of-Fire-Safety-Warden-and-Fire-Safety-Executive-on-contractual-basis-under-KDS-of-SMPA-1_compressed.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-iit kharagpur-post-doctoral-fellowship-development",
@@ -405,7 +640,7 @@
     "applyOnlineLink": "https://erp.iitkgp.ac.in/SricWeb/showAdvtFilePdf.htm?ref_no=IIT/SRIC/R/CED/2026/110",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-grse-cost-trainee",
@@ -422,7 +657,7 @@
     "applyOnlineLink": "https://grse.in/career/PDFs/Engagement%20of%20Cost%20Trainees.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-ipgme&amp;r-sskm-house-staff",
@@ -439,7 +674,7 @@
     "applyOnlineLink": "https://ipgmer.gov.in/pdf/notice/notice-24122026-12417.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-durgapur sdo-asha-accredited-social-health-activists-",
@@ -456,7 +691,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s332bb90e8976aab5298d5da10fe66f21d/uploads/2026/12/17972423647778.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-ecl-driver-trainee-",
@@ -468,12 +703,51 @@
     "district": "State Level",
     "vacancies": "22",
     "lastDate": "15-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ecl-driver-trainee-recruitment-2026-27/",
+    "officialWebsite": "https://www.easterncoalfields.in",
     "notificationLink": "https://govtjobguru.in/jobs/ecl-driver-trainee-recruitment-2026-27/",
     "applyOnlineLink": "https://govtjobguru.in/jobs/ecl-driver-trainee-recruitment-2026-27/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date / Cut-off Date for Minimum Qualification and Eligibility",
+        "date": "24/12/2026"
+      },
+      {
+        "event": "Last Date for Submission of Application by Applicant to Unit/Area/Establishment/HQ",
+        "date": "15/01/2027"
+      },
+      {
+        "event": "Last Date for Receipt of Applications at ECL HQ from Area/Establishment",
+        "date": "22/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Driver (Trainee) in Category-II",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Download the prescribed Application Format from ECL’s official website under the “Recruitment Notices” Tab.",
+      "Fill in the application form in BLOCK letters only.",
+      "Attach self-attested copies of: (i) Class-VIII passing certificate/mark sheet, (ii) Valid Driving License for heavy vehicle, (iii) Valid Caste Certificate (for SC/ST), (iv) Copy of ID Card issued by the company’s official.",
+      "Candidates posted at ECL HQ must submit their filled-in application form duly forwarded by their respective GM/HOD to the Sr. Manager (HR/Wage Board Establishment), ECL HQ on or before 15.01.2027.",
+      "Candidates posted in Colliery/Unit/Area/Establishment must submit their application to the HR Manager of their respective unit, who will verify and forward it to the concerned Area HR Manager.",
+      "The Area HR Manager shall send consolidated details of all applicants to GM (HR &amp; IR), ECL HQ in the prescribed Format (Annexure-II) duly signed and sealed, along with Excel format via email: hodemployment.ecl@coalindia.in, on or before 22.01.2027.",
+      "All applications must be forwarded along with ACRs for 2023-24, 2024-25 &amp; 2025-26, as well as Vigilance Clearance, Departmental Clearance, and Safety Clearance (if applicable).",
+      "Candidates must ensure they meet all eligibility criteria before applying. No relaxation will be given under any circumstances."
+    ]
   },
   {
     "id": "wb-iift-placement-coordinator-corporate-relations",
@@ -490,7 +764,7 @@
     "applyOnlineLink": "https://www.iift.ac.in/uploads/manage-files/2026/12/crpc_-2nd-phaserevised-1.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-cnci-various-posts",
@@ -507,7 +781,7 @@
     "applyOnlineLink": "https://cnci.ac.in/backend/uploads/2026/12/24/Stipendiary%20Internship%20Program%20%E2%80%93%20Clinical%20Pharmacist.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-iiser kolkata-project-associate",
@@ -524,7 +798,7 @@
     "applyOnlineLink": "https://www.iiserkol.ac.in/web/assets/advertisements/1798099895_adv_pbhadury_pa_dec_2026.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-fsez-assistant-development-commissioner",
@@ -541,7 +815,7 @@
     "applyOnlineLink": "https://fsez.gov.in/admin/upload_vacancy_documents/1798019591VACANCY%20CIRCULAR_0001_compressed.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-dhwu-part-time-teacher-head-of-itep-amp-more",
@@ -558,7 +832,7 @@
     "applyOnlineLink": "https://www.dhwu.ac.in/pdf/emp/1798025916_Doc.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-university of burdwan-civil-engineer-pharmacist",
@@ -575,7 +849,7 @@
     "applyOnlineLink": "https://www.buruniv.ac.in/Notices/20261058_REG.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-cmoh murshidabad-anm-community-health-assistant-urban-block-data-ma",
@@ -587,12 +861,128 @@
     "district": "State Level",
     "vacancies": "184",
     "lastDate": "16-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/cmoh-murshidabad-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/cmoh-murshidabad-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/cmoh-murshidabad-recruitment-2026-27/",
+    "officialWebsite": "https://wbhealth.gov.in",
+    "notificationLink": "https://cdn.s3waas.gov.in/s3c9f0f895fb98ab9159f51fd0297e236d/uploads/2026/12/17979385953271.pdf",
+    "applyOnlineLink": "https://cdn.s3waas.gov.in/s3c9f0f895fb98ab9159f51fd0297e236d/uploads/2026/12/17979385953271.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Application Start Date",
+        "date": "24/12/2026"
+      },
+      {
+        "event": "Last Date of Online Registration",
+        "date": "14/01/2027"
+      },
+      {
+        "event": "Last Date of Final Submission",
+        "date": "16/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Block Data Manager (BDM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "CHA-U for Urban Health & Wellness Centre (UHWC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "CHA-U for UPHC under NUHM",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "District PPM Coordinator under NTEP",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Multi Rehabilitation Worker - NPHCE",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pharmacist - NUHM",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Treatment Supervisor (STS) under NTEP",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Tuberculosis Laboratory Supervisor (STLS) under NTEP",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Tuberculosis Health Visitor (TBHV) under NTEP",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Block Programme Coordinator - ASHA (BPC-ASHA) under NHM",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Staff Nurse - NUHM (UPHC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Staff Nurse - UHWC",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website of Health &amp; Family Welfare Department of Government of West Bengal: wbhealth.gov.in",
+      "On the Home page, under E-Governance, go to ‘Online Recruitment’ and click on it.",
+      "Find the specific post and start filling up the application form. First step is ‘continue registration’, then ‘continue after registration’ form fill up.",
+      "Only online applications will be accepted. Candidates should apply only once for one post.",
+      "Upload proper photograph and signature as required.",
+      "Complete the online registration before 14/01/2027 (12:00 midnight) and final submission before 16/01/2027 (12:00 midnight).",
+      "After uploading the online application, take a printout of the filled-in application and retain it for document verification.",
+      "Keep the online registration number for future reference."
+    ]
   },
   {
     "id": "wb-sit west bengal-sector-expert-team-lead",
@@ -609,7 +999,7 @@
     "applyOnlineLink": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261222_155122_67e67f_Detailed%20Advertisement%20-%20Team%20Lead%20-%20Sector%20Expert.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-iit kharagpur-research-associate",
@@ -626,7 +1016,7 @@
     "applyOnlineLink": "https://erp.iitkgp.ac.in/SricWeb/showAdvtFilePdf.htm?ref_no=IIT/SRIC/R/POB/2026/101",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-smp kolkata-private-secretary-to-chairperson",
@@ -643,7 +1033,7 @@
     "applyOnlineLink": "https://smportkolkata.shipping.gov.in/smpk/wp-content/uploads/2026/12/Filling-up-the-post-of-Private-Secretary-to-Chairperson-by-deputation-or-absorption-under-KDS-of-SMPA.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-bckv-project-assistant-young-professional-amp-more",
@@ -660,7 +1050,7 @@
     "applyOnlineLink": "https://www.bckv.edu.in//images/contentfiles/1797845157_dr_s_2062_goi__26_805.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-dhfws howrah-public-health-manager-pharmacist-amp-more",
@@ -677,7 +1067,7 @@
     "applyOnlineLink": "https://hr.wbhealth.gov.in/Document/UserGuide.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-malda medical college-laboratory-technician-data-entry-operator-amp-more",
@@ -694,7 +1084,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s349ae49a23f67c759bf4fc791ba842aa2/uploads/2026/12/17975958521385.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-dhfws-laboratory-technician-pharmacist-amp-more",
@@ -711,7 +1101,7 @@
     "applyOnlineLink": "https://hr.wbhealth.gov.in/Files/Recruitment_NACP_December_2026.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-dhfws howrah-multipurpose-worker-ayush-doctor-amp-more",
@@ -728,7 +1118,7 @@
     "applyOnlineLink": "https://hr.wbhealth.gov.in/Files/Recruitment_AYUSH_December_2026.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-ipgmer-various-posts",
@@ -745,7 +1135,7 @@
     "applyOnlineLink": "https://ipgmer.gov.in/pdf/notice/notice-21122026-7452.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-ippb-assistant-manager-scale-i-junior-associate",
@@ -757,12 +1147,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "wb-dlsa kolkata-para-legal-volunteer-adhikar-mitra-",
@@ -779,7 +1214,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec05f92586a25bb3145facd64ab20fd5/uploads/2026/12/2026121882.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-block development officer, matiali-superintendent",
@@ -796,7 +1231,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3fccb60fb512d13df5083790d64c4d5dd/uploads/2026/12/17975957662504.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-west bengal fire &amp; emergency services-auxiliary-fire-engine-operator-cum-driver",
@@ -813,7 +1248,7 @@
     "applyOnlineLink": "https://career.rajyasainikboard.in/jobs/8/apply",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-iocl haldia-apprentice",
@@ -825,12 +1260,68 @@
     "district": "State Level",
     "vacancies": "75",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/iocl-haldia-apprentice-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/iocl-haldia-apprentice-2026/",
+    "officialWebsite": "https://iocl.com/",
+    "notificationLink": "https://iocl.com/admin/img/Apprenticeships/Files/30185c04a1c34c0e8737f06c2a6e168b.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/iocl-haldia-apprentice-2026/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening of Online Application",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Last Date of Submission of Online Application",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Tentative Date of Publication of List of Candidates Called for Document Verification",
+        "date": "07/01/2027"
+      },
+      {
+        "event": "Tentative Date of Document Verification (15/01/2027 to 18/01/2027)",
+        "date": ""
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Trade Apprentice - Attendant Operator (Chemical Plant) [Code 101, Discipline - Chemical]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Trade Apprentice (Boiler) [Code 103, Discipline - Mechanical]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician Apprentice [Code 105, Discipline - Mechanical]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit IOCL website www.iocl.com from 17-12-2026 till 31-12-2026.",
+      "Step I: For Post Codes 101 &amp; 103, register on NAPS portal at https://apprenticeshipindia.gov.in/. For Post Code 105, register on NATS portal at https://nats.education.gov.in. Apply to the relevant apprenticeship opportunity listed for IOCL Haldia Refinery.",
+      "Ensure your NAPS/NATS profile (personal details, educational details, category, aggregate percentage) is 100% correctly updated before applying.",
+      "Step II: After applying on NAPS/NATS portal, mandatorily submit additional details via the Microsoft Form link available on the IOCL website under ‘What’s New’ &gt; ‘Engagement of Apprentices at Haldia Refineries-2026-27-II’ &gt; ‘Click here to submit additional information on MS Form – Haldia Refinery’. Submit only one response.",
+      "Completion of both Step I and Step II is compulsory for the application to be considered.",
+      "Candidates must have a valid and active Apprentice Registration/Enrolment Number on NAPS/NATS portal.",
+      "A candidate can apply for only one trade/discipline of their choice."
+    ]
   },
   {
     "id": "wb-iit kharagpur-security-inspector-assistant-security-officer-gr-i",
@@ -847,7 +1338,7 @@
     "applyOnlineLink": "https://www.iitkgp.ac.in/assets/uploads/ntp/1797491290_AdvtR_17_2026.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-rltri-assistant-director-epidemiology-assistant-director",
@@ -864,7 +1355,7 @@
     "applyOnlineLink": "https://aiihph.gov.in/storage/uploads/media/3c014678-cc67-44d4-af8e-c5650cd30e78.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-rbu-research-assistant",
@@ -881,7 +1372,7 @@
     "applyOnlineLink": "https://www.rbu.ac.in/upload/4e48ef566b1c9e05b80ed4c40a0e186b.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-dhfws jalpaiguri-medical-officer-pharmacist-amp-more",
@@ -893,12 +1384,107 @@
     "district": "State Level",
     "vacancies": "38",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/dhfws-jalpaiguri-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/dhfws-jalpaiguri-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/dhfws-jalpaiguri-recruitment-2026/",
+    "officialWebsite": "https://jalpaiguri.gov.in",
+    "notificationLink": "https://cdn.s3waas.gov.in/s3fccb60fb512d13df5083790d64c4d5dd/uploads/2026/12/17974107791977.pdf",
+    "applyOnlineLink": "https://wbhealth.gov.in",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "No Fee"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Registration & Application Start Date",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Online Registration End Date",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Online Application End Date",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Document Verification - Medical Officer AYUSH (Male) RBSK",
+        "date": "11/01/2027"
+      },
+      {
+        "event": "Document Verification - Medical Officer AYUSH (Female) RBSK",
+        "date": "13/01/2027"
+      },
+      {
+        "event": "Document Verification - Pharmacist (RBSK)",
+        "date": "14/01/2027"
+      },
+      {
+        "event": "Document Verification - Public Health Manager (NUHM)",
+        "date": "15/01/2027"
+      },
+      {
+        "event": "Document Verification - Pharmacist (NUHM)",
+        "date": "14/01/2027"
+      },
+      {
+        "event": "Computer Test - Public Health Manager (NUHM)",
+        "date": "28/01/2028"
+      },
+      {
+        "event": "Computer Test - Pharmacist (NUHM)",
+        "date": "29/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Medical Officer AYUSH (MHT) (Male) (RBSK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Medical Officer AYUSH (MHT) (Female) (RBSK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pharmacist (RBSK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Public Health Manager (NUHM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pharmacist (NUHM)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website: https://wbhealth.gov.in",
+      "Register online from 17.12.2026 (12:00 AM IST) to 30.12.2026 (11:59 PM IST).",
+      "Fill in the online application form in the prescribed format.",
+      "Submit the online application by 31.12.2026 (11:59 PM IST).",
+      "Ensure all essential qualifications are completed on or before 17.12.2026.",
+      "No application fee is required.",
+      "Do NOT send hard copies by post, courier, or by hand.",
+      "Produce all original documents and self-attested photocopies at the time of Document Verification as notified."
+    ]
   },
   {
     "id": "wb-aiims kalyani-project-research-scientist",
@@ -915,7 +1501,7 @@
     "applyOnlineLink": "https://aiimskalyani.edu.in/aiimsapi/uploads/documents/general/icmr_mct_ren_advt_20261217_053205_0ac07f0b.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-isi kolkata-project-linked-person",
@@ -932,7 +1518,7 @@
     "applyOnlineLink": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261216_183939_0766cf_Advertisement%20SSD.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-isi-project-linked-person-project-assistant-as-per-dst",
@@ -949,7 +1535,7 @@
     "applyOnlineLink": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261216_184252_95dee1_Advertisement%20CSCR%20%282%29.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-purba bardhaman district court-steno-typist-peon-amp-more",
@@ -966,7 +1552,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec050b105cf1504c4e241fcc6d519ea9/uploads/2026/12/2026121699.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-cmoh purulia-community-health-assistant-urban-block-data-manage",
@@ -983,7 +1569,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/12/17974173856917.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-nibmg-project-associate-i",
@@ -1000,7 +1586,7 @@
     "applyOnlineLink": "https://www.nibmg.ac.in/uploads/9189ac3eb96dc7836955528b2a6c8e59.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-bric-nibmg-project-scientist-project-research-scientist-amp-m",
@@ -1017,7 +1603,7 @@
     "applyOnlineLink": "https://www.nibmg.ac.in/uploads/ef4218fb1b4c69b6e5534df72c76bb30.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-rrc er-apprentice",
@@ -1029,12 +1615,55 @@
     "district": "State Level",
     "vacancies": "3304",
     "lastDate": "21-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/rrc-er-apprentice-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/rrc-er-apprentice-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/rrc-er-apprentice-recruitment-2026-27/",
+    "officialWebsite": "https://rrcer.org",
+    "notificationLink": "https://rrcer.org/Notification%20of%20Act%20Apprentices%202026-27_Final.pdf",
+    "applyOnlineLink": "https://rrcrecruit.co.in/ActAprt2627Lv01/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General/OBC-NCL",
+        "fee": "Rs. 100/-"
+      },
+      {
+        "category": "SC/ST/PwBD/Women",
+        "fee": "Nil"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Publication of notification",
+        "date": "15/12/2026"
+      },
+      {
+        "event": "Opening of online application",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Closing of online application",
+        "date": "21/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Apprentice",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates must apply ONLINE by visiting the link provided on the Notice Board of official website of RRC/ER Kolkata (www.rrcer.org)",
+      "All relevant fields/boxes must be carefully filled up by the candidate",
+      "Particulars including spellings must match with details in Matriculation certificate",
+      "Candidates should fill relevant columns regarding community as per government issued certificates",
+      "Candidates can apply for any unit of Eastern Railway for training as Act Apprentice Trainee",
+      "Candidates must indicate mobile numbers and valid e-mail IDs which need to be kept active",
+      "After final submission of online application, no candidates will be allowed to do any type of correction/alteration online",
+      "Candidates are advised to take a print out of the filled-up online Application Form after submission"
+    ]
   },
   {
     "id": "wb-uco bank-cyber-security-advisor-ai-ml-advisor",
@@ -1051,7 +1680,7 @@
     "applyOnlineLink": "https://www.uco.bank.in/documents/20120/1243995/Advertisement+AI-ML+&#038;+Cyber+Security+Advisor.pdf/333cccd3-ef46-e423-91f3-902535f6b30b?t=1797274336923",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-dvc-medical-officer",
@@ -1068,7 +1697,7 @@
     "applyOnlineLink": "https://www.dvc.gov.in/storage/app/notice_qr/notice_5877522e2520262dbba0cd609c5896ed819.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-bcl-general-manager-asst-general-manager",
@@ -1085,7 +1714,7 @@
     "applyOnlineLink": "https://www.braithwaiteindia.com/downloads/job/General%20Manager-Asst.%20Genaral%20Manager%20on%20Deputation.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-west bengal government-asha-accredited-social-health-activists-",
@@ -1102,7 +1731,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s332bb90e8976aab5298d5da10fe66f21d/uploads/2026/12/17972509581772.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-wb home and hill affairs department-consultant",
@@ -1119,7 +1748,7 @@
     "applyOnlineLink": "https://home.wb.gov.in/public/uploads/notices/2026/notice_105_20261215.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-sxuk-field-investigator",
@@ -1136,7 +1765,7 @@
     "applyOnlineLink": "https://sxuk.edu.in/public/uploads/notices/notice_1797315569_6b20dbf1dc37c.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-aps sukna-supervisor-adm-ldc-amp-more",
@@ -1153,7 +1782,7 @@
     "applyOnlineLink": "https://apssukna.com/vacancy/Advt1226.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-sdo asansol-asha-worker",
@@ -1170,7 +1799,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s332bb90e8976aab5298d5da10fe66f21d/uploads/2026/12/17972509127172.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-aiims kalyani-associate-professor-professor-amp-more",
@@ -1182,12 +1811,96 @@
     "district": "State Level",
     "vacancies": "115",
     "lastDate": "31-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/aiims-kalyani-faculty-recruitment-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/aiims-kalyani-faculty-recruitment-2027/",
+    "officialWebsite": "https://aiimskalyani.edu.in",
+    "notificationLink": "https://aiimskalyani.edu.in/aiimsapi/uploads/documents/general/faculty_recruitment_2026_27_20261212_225848_5495703e.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/aiims-kalyani-faculty-recruitment-2027/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General/OBC Candidates",
+        "fee": "Rs. 3,000/- + 18% GST = Rs. 3,540/-"
+      },
+      {
+        "category": "EWS Candidates",
+        "fee": "Rs. 2,400/- + 18% GST = Rs. 2,832/-"
+      },
+      {
+        "category": "SC/ST Candidates",
+        "fee": "Rs. 2,400/- + 18% GST = Rs. 2,832/-"
+      },
+      {
+        "category": "PwBD Candidates",
+        "fee": "Exempted"
+      },
+      {
+        "category": "Deputation (All Categories)",
+        "fee": "Nil"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Date of Commencement of Online Application Form",
+        "date": "12/12/2026"
+      },
+      {
+        "event": "Last Date for Submission of Online Application Form (1st Cut-off)",
+        "date": "31/01/2027"
+      },
+      {
+        "event": "Tentative Date of Publication of Provisional Eligibility List",
+        "date": "06/02/2027"
+      },
+      {
+        "event": "Tentative Date of Interview (2nd or 3rd week of February 2027_",
+        "date": ""
+      },
+      {
+        "event": "Tentative Date of Publication of Result and Issuance of Offer of Appointment",
+        "date": "25/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website of AIIMS Kalyani at https://aiimskalyani.edu.in and access the online application link activated on the date of advertisement.",
+      "Fill in the online application form with all required details including personal information, educational qualifications, and experience.",
+      "Pay the prescribed application fee online through the SBI Collect link: https://sbcollect.sbi.bank.in/sbicollect/icollecthome.htm — Select ‘Hospitals’ &gt; ‘ALL INDIA INSTITUTE OF MEDICAL SCIENCES(AIIMS), KALYANI’ &gt; ‘Recruitment Fees (Faculty)’ and complete the payment.",
+      "Note the SBI Collect transaction number and mention it in the online application form.",
+      "Upload soft copies of all required certificates and supporting documents (as per Annexure-III) in a single PDF through the Google Form link: https://forms.gle/zZRDTt4JoYfREYU88",
+      "Ensure the duly signed application form and all supporting documents are uploaded in the prescribed order.",
+      "For Deputation candidates: Forward hard copy of application through present employer to Recruitment Cell, AIIMS Kalyani, NH-34 Connector, Basantapur, Saguna, Nadia, West Bengal – 741245, along with Vigilance Clearance Certificate, Integrity Certificate (Annexure-I), and attested copies of ACRs/APARs for the last 5 years.",
+      "Candidates applying for more than one post must fill a separate application form and pay separate fees for each post."
+    ]
   },
   {
     "id": "wb-isi-accounts-audit-apprentice-administrative-services-",
@@ -1199,12 +1912,78 @@
     "district": "State Level",
     "vacancies": "52",
     "lastDate": "21-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/isi-apprentice-recruitment-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/isi-apprentice-recruitment-2027/",
+    "officialWebsite": "https://www.isical.ac.in",
+    "notificationLink": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261211_180522_168ed5_Detailed_advertisement-for-website.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/isi-apprentice-recruitment-2027/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "08/12/2026"
+      },
+      {
+        "event": "Last Date for Online Application (Google Form)",
+        "date": "21/01/2027"
+      },
+      {
+        "event": "Last Date for Receipt of Hard Copy Application",
+        "date": "28/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Library Science & Museum/Archive (A-01)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Accounts and Audit (A-02)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Administrative Services (A-03)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Computer Networking/IT (A-04)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Civil Engineering (A-05)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Electrical Engineering (A-06)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Interested and eligible candidates are required to submit their applications through the prescribed Google Form available at (Link: https://forms.gle/DPwrUNHgfgiQT5Db8) on or before 21.01.2027.",
+      "Applicants are also required to send the hard copy of duly completed Google application form along with self-attested copies of the certificates, mark sheets, in support of age, education qualifications, category (if applicable) to (1) ISI Kolkata (2) ISI Delhi (3) ISI Bangalore (4) ISI Tezpur (5) ISI Chennai on or before 28.01.2027.",
+      "The envelope containing the complete application form with attachments must be superscribed as “Application for the engagement of Apprentices” and Post Code.",
+      "Incomplete applications i.e. applications without photographs, without the required attested copies of certificates, testimonials etc., not in the prescribed application form, missing page of application form, unsigned or incomplete in any manner will not be entertained and will be summarily rejected.",
+      "Candidates can apply for one Trade ONLY. Candidates applying for more than one Trade will not be considered for any post and their applications will be summarily rejected."
+    ]
   },
   {
     "id": "wb-tmc-application-support-engineer",
@@ -1221,7 +2000,7 @@
     "applyOnlineLink": "https://tmckolkata.com/apps/hrd/uploads/job-file/KEW1EXZ95J-20261212-142831.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-ansi-deputy-director-physical-anthropology-division-",
@@ -1238,7 +2017,7 @@
     "applyOnlineLink": "https://culture.gov.in/files/vacancies_documents/DD_PA.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-iiser kolkata-field-worker",
@@ -1255,7 +2034,7 @@
     "applyOnlineLink": "https://www.iiserkol.ac.in/web/assets/advertisements/1796993672_adv_mohitprasad_fw_dec_2026.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-ansi-office-superintendent",
@@ -1272,7 +2051,7 @@
     "applyOnlineLink": "https://culture.gov.in/files/vacancies_documents/OS.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-wbpdcl-senior-executive-advisor-amp-more",
@@ -1289,7 +2068,7 @@
     "applyOnlineLink": "https://www.wbpdcl.co.in/uploads/employment-notification/WBPDCL_Recruitment_2026_04.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-ansi-senior-secretariat-assistant",
@@ -1306,7 +2085,7 @@
     "applyOnlineLink": "https://culture.gov.in/files/vacancies_documents/SSA.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-ansi-human-ecologist",
@@ -1323,7 +2102,7 @@
     "applyOnlineLink": "https://culture.gov.in/files/vacancies_documents/HE.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-isi-hindi-officer",
@@ -1340,7 +2119,7 @@
     "applyOnlineLink": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261210_174328_8d8be4_Detailed%20Advertisement%20for%20recruitment%20to%20the%20post%20of%20Hindi%20Officer_Contractual%20%281%29.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-ipgme&amp;r-project-technical-support-iii-project-nurse-iii",
@@ -1357,7 +2136,7 @@
     "applyOnlineLink": "https://ipgmer.gov.in/pdf/notice/notice-10122026-7240.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-prerna innovative solutions-reatil-course-trainer",
@@ -1374,7 +2153,7 @@
     "applyOnlineLink": "https://employmentbankwb.gov.in/jobs?functional_area_id%5B%5D=135",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-iiest shibpur-junior-research-fellow",
@@ -1391,7 +2170,7 @@
     "applyOnlineLink": "https://data.iiests.ac.in/uploads/announcements/files/1796802545_203NWV_website-copy-rajib-chakraborty-mechanical-pair-07122026.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-jadavpur university-operator-effluent-treatment-plant-",
@@ -1408,7 +2187,7 @@
     "applyOnlineLink": "https://jadavpuruniversity.in/storage/2026/12/scan0131.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-nitttr kolkata-office-assistant",
@@ -1425,7 +2204,7 @@
     "applyOnlineLink": "https://www.nitttrkol.ac.in/media/download/recruitment/Advt%20No.%2010-2026-27%20for%20Office%20Assistants.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-iiest shibpur-personal-assistant-superintendent",
@@ -1442,7 +2221,7 @@
     "applyOnlineLink": "https://data.iiests.ac.in/uploads/announcements/files/1794247989_Advt.%20for%20Superintendent%20and%20Personal%20Assistant_IIESTS%202026.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-calcutta high court-district-judge-entry-level-",
@@ -1459,7 +2238,7 @@
     "applyOnlineLink": "https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/18713",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-calcutta high court-district-judge-entry-level-",
@@ -1476,7 +2255,7 @@
     "applyOnlineLink": "https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/18711",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-zsi-senior-research-fellow-project-scientist-i",
@@ -1493,7 +2272,7 @@
     "applyOnlineLink": "https://zsi.gov.in/public/uploads/documents/advertisement/hindi/Adv_12_6.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-tmc kolkata-fellowship",
@@ -1510,7 +2289,7 @@
     "applyOnlineLink": "https://tmckolkata.com/apps/hrd/uploads/job-file/WN4BV254IO-20261207-121720.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-national library-information-officer-principal-library",
@@ -1527,7 +2306,7 @@
     "applyOnlineLink": "https://nationallibrary.gov.in/home/download/Y2I0YTVhZTVjMDlhZjlkYTM1MTA0NjAxY2I5MDA5MDdiYWMyZjZkNjVhMGJiY2Q5YzJkZDFkZDBmZWZhMDAzYzM4YTBiZTI0ZTM1ZDg2YTdiMjI3NDE2ODFmNDlhNDE3YWU5NGVlNzgwZmI0ZDJiMjBjMjgwMDExOWQ1ODA2ZTdPWjRpTmV5WUN6OC9uS1AyS05xMUJuUUpMckhiR1RjM0dlNUFBSXVNV0kxaHZkR1ZKY0NVMm84SGFwSVU1M1VieEZQVDJqbFFvU0ppQk9jVjY2NTJFUT09",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-wbsedcl-security-officer-security-supervisor-amp-more",
@@ -1539,12 +2318,80 @@
     "district": "State Level",
     "vacancies": "37",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/wbsedcl-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/wbsedcl-recruitment-2026/",
+    "officialWebsite": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/Home.html",
+    "notificationLink": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Post%20of%20Chief%20Security%20Officer,%20Deputy%20Chief%20Security%20Officer,%20Security%20Officer,%20Assistant%20Security%20Officer,%20Security%20Supervisor%20&%20Special%20Officer%20(S&LP)_02_12.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/wbsedcl-recruitment-2026/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [],
+    "dates": [
+      {
+        "event": "Application Start Date",
+        "date": "02/12/2026"
+      },
+      {
+        "event": "Application End Date",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Walk-in Interview (Dy. CSO, SO, Special Officer S&LP)",
+        "date": "15/12/2026"
+      },
+      {
+        "event": "Walk-in Interview (ASO, Security Supervisor)",
+        "date": "16/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Chief Security Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Chief Security Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Security Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Security Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Security Supervisor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Special Officer (S&LP)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "For Chief Security Officer: Download prescribed application format from www.wbsedcl.in, fill the form, attach relevant documents, and send by email to rectt@wbsedcl.in between 2 December 2026 and 31 December 2026 (05:00 PM). Eligible candidates will be shortlisted for Personal Interview.",
+      "For Other Posts (Deputy Chief Security Officer, Security Officer, Assistant Security Officer, Security Supervisor, Special Officer S&amp;LP): Download prescribed application form from www.wbsedcl.in under Career tab, fill the form, attach one photograph, and appear for walk-in interview at Seminar Hall-I, 7th Floor, D-Block, Vidyut Bhavan, Block-DJ, Sector-II, Salt Lake, Bidhannagar, Kolkata-700091 at 10:30 A.M on the specified date with all required documents.",
+      "Applicants may apply for more than one post on the basis of eligibility with separate application forms and complete set of self-attested documents for each post."
+    ]
   },
   {
     "id": "wb-rrc er-sports-quota-group-c-amp-group-d-level-",
@@ -1556,12 +2403,77 @@
     "district": "State Level",
     "vacancies": "60",
     "lastDate": "08-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/rrc-er-sports-quota-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/rrc-er-sports-quota-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/rrc-er-sports-quota-recruitment-2026-27/",
+    "officialWebsite": "https://rrcer.org/",
+    "notificationLink": "https://rrcer.org/Sports%20Notification%202026-27.pdf",
+    "applyOnlineLink": "https://rrcrecruit.co.in/rrcERsportsQ2627vl1/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "UR/OBC-Male/EWS-Male",
+        "fee": "Rs. 500/- (Refund of Rs. 400/- after deducting bank charges for eligible candidates who appear in Field Trial)"
+      },
+      {
+        "category": "SC/ST/Women/Minorities/Economically Backward Classes",
+        "fee": "Rs. 250/- (Full refund after deducting bank charges for eligible candidates who appear in Field Trial and DV)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Date of Publication of Notification on Website",
+        "date": "01/12/2026"
+      },
+      {
+        "event": "Opening Date and Time of Online Applications",
+        "date": "09/12/2026"
+      },
+      {
+        "event": "Closing Date and Time of Online Applications",
+        "date": "08/01/2027"
+      },
+      {
+        "event": "Tentative Period of Field Trial ( the month of February 2027)",
+        "date": ""
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Group 'C' – Level-4/Level-5 (7th CPC), GP Rs. 2400/2800 (6th CPC) – Any suitable post in Level-4/5 in any Unit of Eastern Railway",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Group 'C' – Level-2/Level-3 (7th CPC), GP Rs. 1900/2000 (6th CPC) – Any suitable post in Level-2/3 in any Unit of Eastern Railway",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Erstwhile Group 'D' – Level-1 (7th CPC), GP Rs. 1800 (6th CPC) – Any suitable post in Level-1 in any Unit of Eastern Railway",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website of RRC-ER: www.rrcer.org and click on “Online/E-Application for Sports Quota/2026-27” link.",
+      "Click on the “New Registration” link and fill in personal information viz. Name, Father’s name, Date of Birth, Community, e-mail ID and Mobile number.",
+      "On submission, an e-mail/SMS will be received with Registration Number and Password. Note these credentials.",
+      "Login using the Registration number and password. Follow the instructions and complete the registration process step-by-step.",
+      "Provide bank account details for refund of application fee as applicable.",
+      "Provide details of a valid photo identity card and upload the same.",
+      "Upload scanned copies of Photograph, Signature and LTI, self-attested certificates in proof of Date of Birth, Educational Qualifications, Caste Certificate (SC/ST/OBC/EBC/EWS), Income Certificate, self-declarations, and Sports Achievement Certificates.",
+      "Furnish comprehensive details of participation in sports events/tournaments in the designated fields of the online application form.",
+      "Make requisite payment using Credit Card/Debit Card or Internet Banking or UPI payment.",
+      "A Unique Registration Number will be generated. Note and preserve it for future correspondence.",
+      "Take 2 copies of printout of the properly filled-up application form after final submission.",
+      "No change will be entertained after final submission of the online application."
+    ]
   },
   {
     "id": "wb-csir-cmeri-security-assistant",
@@ -1578,7 +2490,7 @@
     "applyOnlineLink": "https://cmeri.res.in/sites/default/files/vacancy/FinalAdvt.02_2026SECURITYASSISTANT.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-iit kharagpur-project-research-assistant-research",
@@ -1595,7 +2507,7 @@
     "applyOnlineLink": "https://erp.iitkgp.ac.in/SricWeb/showAdvtFilePdf.htm?ref_no=IIT/SRIC/R/VDC/2026/101",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-sfio-assistant-director-deputy-director-amp-other",
@@ -1607,12 +2519,143 @@
     "district": "State Level",
     "vacancies": "42",
     "lastDate": "Within",
-    "officialWebsite": "https://govtjobguru.in/jobs/sfio-director-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/sfio-director-recruitment-2026/",
+    "officialWebsite": "https://sfio.gov.in/",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202611181705251613.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/sfio-director-recruitment-2026/",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Last Date to Apply (within 60 days from the date of publication of this advertisement in the Employment News)",
+        "date": ""
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Joint Director (Capital Market)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Joint Director (Forensic Audit)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Director (Corporate Law)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Director (Forensic Audit)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Director (Investigation)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Principal Private Secretary",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Director (Banking)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Director (Capital Market)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Director (Corporate Law)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Director (Customs & Central Excise)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Director (Forensic Audit)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Director (Investigation)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Assistant Director (Taxation)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Prosecutor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director (Investigation)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates must be willing and eligible government servants (private candidates need not apply).",
+      "Separate applications must be forwarded for each post as per the prescribed proforma.",
+      "Applications must be forwarded through proper channel to: The Director, Serious Fraud Investigation Office, Pt. Deendayal Antyodaya Bhawan, CGO Complex, Lodhi Road, New Delhi-110003.",
+      "Applications must be sent by Speed Post within 60 days from the date of publication of this advertisement in the Employment News.",
+      "Attach photocopies of self-attested copies of educational qualifications.",
+      "Attach up-to-date ACRs/APARs for the last 5 years, duly attested (on each page) by an officer of the level of Under Secretary or above.",
+      "Attach Vigilance Clearance Certificate and Integrity Certificate.",
+      "Attach Certificate of major/minor penalty imposed on the officer during the last 10 years.",
+      "The Cadre Controlling Authority must certify that the particulars furnished by the officer have been verified and found correct.",
+      "Applications received without ACRs/APARs, Vigilance Clearance, self-attested copies of Educational Qualification, or otherwise found incomplete will not be considered."
+    ]
   },
   {
     "id": "wb-icmr-scientist-d-non-medical-",
@@ -1629,7 +2672,7 @@
     "applyOnlineLink": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795166694_finaladvertisement_sci_d.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "wb-dhfws purulia-staff-nurse-pharmacist",
@@ -1646,6 +2689,6 @@
     "applyOnlineLink": "https://hr.wbhealth.gov.in/Files/Recruitment%20Notification_3_NUHM.pdf",
     "state": "West Bengal",
     "stateCode": "wb",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   }
 ]

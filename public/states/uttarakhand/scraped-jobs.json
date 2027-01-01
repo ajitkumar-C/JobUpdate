@@ -14,7 +14,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261231578648772.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-aiims rishikesh-mts-deo-amp-more",
@@ -31,7 +31,7 @@
     "applyOnlineLink": "https://aiimsrishikesh.edu.in/images/upload_documents/IRDL_AD%2031%2012%202026.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-aiims rishikesh-various-posts",
@@ -48,7 +48,7 @@
     "applyOnlineLink": "https://aiimsrishikesh.edu.in/images/upload_documents/Advertisement%20for%20PRS%20and%20SHE%2031122026.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-ukpsc-assistant-review-officer-review-officer",
@@ -65,7 +65,7 @@
     "applyOnlineLink": "https://pscuk.net.in/public/advertisements/1798708092_6b361b7c6bcfbRO%20&#038;%20ARO%20ADVERTISEMENT%202026.docxxx.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-nainital bank-advisor-it",
@@ -82,7 +82,7 @@
     "applyOnlineLink": "https://www.nainitalbank.bank.in/admin/Uploads/Careers/Attachements/baefe4ae8f4a45929e2b4cb7d508c6a0.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-aiims rishikesh-tutor-demonstrator",
@@ -99,7 +99,7 @@
     "applyOnlineLink": "https://aiimsrishikesh.edu.in/images/upload_documents/Final%20Advt%20Tutor-Demonstrator%20of%20AIIMS%20Rishikesh-upldate%2030122026.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-ukpsc-junior-engineer-assistant-engineer",
@@ -116,7 +116,7 @@
     "applyOnlineLink": "https://psc.uk.gov.in/public/uploads/recruitment/904354661.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-esic haridwar-professor-assistant-professor-associate-professor-",
@@ -128,12 +128,70 @@
     "district": "State Level",
     "vacancies": "140",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/esic-haridwar-faculty-and-senior-resident-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/esic-haridwar-faculty-and-senior-resident-recruitment-2026/",
+    "officialWebsite": "https://esic.gov.in/",
+    "notificationLink": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_on_31_12_2026_for_recruitment_of_Faculty_and_Senior_Residents_on_a_contract_basis_at_ESIC_Medical_College_amp_Hospital_Haridwar_1798533280.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/esic-haridwar-faculty-and-senior-resident-recruitment-2026/",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "SC/ST/ESIC Regular Employee/Female Candidate/PH Candidate",
+        "fee": "Nil"
+      },
+      {
+        "category": "All Other Categories",
+        "fee": "Rs. 500/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Advertisement/Notification Date",
+        "date": "29/12/2026"
+      },
+      {
+        "event": "Walk-in Interview Date",
+        "date": "31/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Senior Resident",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates must bring their completed offline application form (attached with the advertisement) along with self-attested copies of all required documents at the time of document verification.",
+      "Only candidates whose documents are successfully verified by the Document Verification Committee will be allowed to appear before the Interview Board.",
+      "Candidates may apply for multiple posts if they meet the eligibility criteria for each; a separate application along with required documents and applicable fees must be submitted for each post.",
+      "Application fee must be paid via Demand Draft in favor of “ESI Fund A/c No.-1” payable at Haridwar.",
+      "Report at ESIC Medical College &amp; Hospital, Haridwar on 31.12.2026 between 9 AM and 10 AM.",
+      "Selected candidates will be intimated through email only as per the result published on www.esic.gov.in."
+    ]
   },
   {
     "id": "uttarakhand-iit roorkee-project-associate-02-project-associate-01",
@@ -150,7 +208,7 @@
     "applyOnlineLink": "https://iitr.ac.in/Careers/static/Project_Jobs/HRE/2026/adv291220266.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-iit roorkee-junior-research-fellow",
@@ -167,7 +225,7 @@
     "applyOnlineLink": "https://iitr.ac.in/Careers/static/Project_Jobs/WRDM/2026/adv291220261.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-lic hfl-junior-assistant-revised-date-",
@@ -179,12 +237,136 @@
     "district": "State Level",
     "vacancies": "16",
     "lastDate": "04-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/lic-hfl-junior-assistant-recruitment-2026-27lic-hfl-recruitment-2026-apply-online-for-16-junior-assistant-posts/",
-    "notificationLink": "https://govtjobguru.in/jobs/lic-hfl-junior-assistant-recruitment-2026-27lic-hfl-recruitment-2026-apply-online-for-16-junior-assistant-posts/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/lic-hfl-junior-assistant-recruitment-2026-27lic-hfl-recruitment-2026-apply-online-for-16-junior-assistant-posts/",
+    "officialWebsite": "https://www.lichousing.com/",
+    "notificationLink": "https://cdn.lichousing.com/2026/12/Junior-Assistant-Recruitment-Notification-December-2027.pdf",
+    "applyOnlineLink": "https://online.lichousing.com/submit_resume_jr_assistant/index.php",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "23/12/2026"
+      },
+      {
+        "event": "Last Date to apply Online (Revised Date)",
+        "date": "04/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Junior Assistant - Rajahmundry (Andhra Pradesh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Sirsa (Haryana)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Tumakuru (Karnataka)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Amravati (Maharashtra)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Pune/Pimpri/Chinchwad (Maharashtra)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Jaipur (Rajasthan)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Gorakhpur (Uttar Pradesh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Jhansi (Uttar Pradesh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Mathura (Uttar Pradesh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Haldwani (Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Haridwar (Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Udham Singh Nagar (Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Kolkata/Howrah/Chinsurah (West Bengal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Madurai (Tamil Nadu)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website www.lichousing.com.",
+      "Find the recruitment notification for Junior Assistant.",
+      "Register and fill in the online application form with accurate personal, educational, and other details.",
+      "Upload required documents as specified.",
+      "Submit the application form before the last date.",
+      "Keep a copy of the submitted application for future reference."
+    ]
   },
   {
     "id": "uttarakhand-nihe-field-worker-junior-research-fellow-amp-more",
@@ -201,7 +383,7 @@
     "applyOnlineLink": "https://gbpihed.gov.in/PDF/Recruitment/Rec_Doc1798459172NIHE_SRC_07_26_27.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-iit roorkee-project-scientist",
@@ -218,7 +400,7 @@
     "applyOnlineLink": "https://iitr.ac.in/Careers/static/Project_Jobs/ECE/2026/adv261220262.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-gbpuat-project-assistant",
@@ -235,7 +417,7 @@
     "applyOnlineLink": "https://www.gbpuat.ac.in/employments/adv-24-12-26.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-wmd uttarakhand-hydro-geologist-consultant-amp-more",
@@ -252,7 +434,7 @@
     "applyOnlineLink": "https://wmduk.gov.in/TOR/UCRRFP/Dec2026/advt_ucrrfpdec_2026.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-ukmssb-x-ray-technician",
@@ -264,12 +446,87 @@
     "district": "State Level",
     "vacancies": "18",
     "lastDate": "20-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ukmssb-x-ray-technician-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ukmssb-x-ray-technician-recruitment-2026-27/",
+    "officialWebsite": "https://ukmssb.org",
+    "notificationLink": "https://ukmssb.org/wp-content/uploads/2026/12/Detail-Advertisment-23-Dec-2026.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/ukmssb-x-ray-technician-recruitment-2026-27/",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Unreserved (General)",
+        "fee": "₹300/-"
+      },
+      {
+        "category": "EWS (Economically Weaker Section)",
+        "fee": "₹150/-"
+      },
+      {
+        "category": "OBC (Uttarakhand Other Backward Class)",
+        "fee": "₹300/-"
+      },
+      {
+        "category": "SC (Uttarakhand Scheduled Caste)",
+        "fee": "₹150/-"
+      },
+      {
+        "category": "ST (Uttarakhand Scheduled Tribe)",
+        "fee": "₹150/-"
+      },
+      {
+        "category": "Divyang (Differently Abled) Uttarakhand",
+        "fee": "₹150/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Publication Date",
+        "date": "23/12/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Online Application Last Date",
+        "date": "20/01/2027"
+      },
+      {
+        "event": "Application Fee Payment Last Date",
+        "date": "20/01/2027"
+      },
+      {
+        "event": "Correction/Edit Window Start Date",
+        "date": "22/01/2027"
+      },
+      {
+        "event": "Correction/Edit Window End Date",
+        "date": "26/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "X-Ray Technician (Group C)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the UKMSSB official website at www.ukmssb.org.",
+      "Click on ‘Apply Now’ and then on ‘Candidate, Register Here’ link to complete registration.",
+      "Provide a valid Email ID and mobile number for registration. Select the correct post code and post name carefully.",
+      "After saving the registration profile, a registration number and password will be sent to your registered Email ID and mobile number.",
+      "Log in to the online portal using the registration number and password.",
+      "Fill in all required details including educational qualifications and council registration details.",
+      "Upload the latest passport size photograph (20 KB to 50 KB) and signature (5 KB to 20 KB) in JPG format.",
+      "Upload a Combined Single PDF File (200 KB to 2 MB) containing: High School Certificate, Intermediate Certificate, Domicile/Non-transferable job certificate, Category certificate (SC/ST/OBC/EWS if applicable), Sub-category certificates (if applicable), X-Ray Technician Degree/Diploma marksheets and certificates, NCC/Territorial Army certificate (if applicable), Uttarakhand State Medical Faculty or Paramedical Council Registration Certificate.",
+      "Select two preferred exam centre cities from the given options (Dehradun and Haridwar).",
+      "Pay the application fee online via Net Banking / Debit Card / Credit Card / UPI.",
+      "After successful payment, download and save a copy of the submitted application form for future reference.",
+      "Correction/editing of application entries will be allowed only once from 22 January 2027 to 26 January 2027 (except mobile number and email ID)."
+    ]
   },
   {
     "id": "uttarakhand-iit roorkee-project-fellow",
@@ -286,7 +543,7 @@
     "applyOnlineLink": "https://iitr.ac.in/Careers/static/Project_Jobs/HRE/2026/adv23120261.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-india optel-divisional-project-manager-project-technician-amp-",
@@ -303,7 +560,7 @@
     "applyOnlineLink": "https://indiaoptel.in/current-advertisements",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-iol-project-technician",
@@ -320,7 +577,7 @@
     "applyOnlineLink": "https://indiaoptel.in/sites/default/files/2026-12/detailed-advt-project-technician-19.12.26.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-ippb-assistant-manager-scale-i-junior-associate",
@@ -332,12 +589,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "uttarakhand-aiims rishikesh-project-technical-support-project-research-scienti",
@@ -354,7 +656,7 @@
     "applyOnlineLink": "https://aiimsrishikesh.edu.in/images/upload_documents/manpower%20for%20project%20pdf%20File.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-iim kashipur-academic-assistant-academic-associate",
@@ -371,7 +673,7 @@
     "applyOnlineLink": "https://iimkashipur.ac.in/uploads/fo/179759644057.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-bis-intern",
@@ -383,12 +685,121 @@
     "district": "State Level",
     "vacancies": "41",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/bis-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/bis-recruitment-2026/",
+    "officialWebsite": "https://bis.gov.in",
+    "notificationLink": "https://gbpuat.ac.in/BIS/BIS%20NOTICE%20for%20Internship%20Application%20for%20April-September%202027%20(18-12-2026)%20GBPUATBIS75.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/bis-recruitment-2026/",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "18/12/2026"
+      },
+      {
+        "event": "Last Date to Apply",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Agricultural Engineering Intern",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "B.Sc/M.Sc Chemistry Intern",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "B.Sc/M.Sc Chemistry (Fragrance/Perfumery) Intern",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Civil Engineering Intern",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Computer Science Engineering Intern",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Electrical Engineering Intern",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Electronics and Communications/Telecommunications Intern",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Food Engineering Intern",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Food Engineering/Dairy Technology Intern",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Food Science and Technology Intern",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Mechanical Engineering Intern",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Textile Engineering Intern",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Download the Application Proforma (APPENDIX C), Annexure I (Acceptance of Terms and Conditions), and Annexure II (Undertaking by the Institute/University) from https://www.gbpuat.ac.in/ under BIS related activities section.",
+      "Fill in and sign all required forms and undertakings completely.",
+      "Submit the duly filled-in and signed application form along with all relevant annexures/proformas in hard copy to the BIS Chair Professor at G. B. Pant University of Agriculture and Technology, Pantnagar-263145, Uttarakhand.",
+      "Also email a scanned copy of the complete application along with all supporting documents to bischair@gbpuat.ac.in latest by 10/01/2027.",
+      "For further information/clarification, write to internship@bis.gov.in."
+    ]
   },
   {
     "id": "uttarakhand-ukmssb-nursing-tutor",
@@ -400,12 +811,76 @@
     "district": "State Level",
     "vacancies": "30",
     "lastDate": "12-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ukmssb-nursing-tutor-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ukmssb-nursing-tutor-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ukmssb-nursing-tutor-recruitment-2026-27/",
+    "officialWebsite": "https://ukmssb.org/",
+    "notificationLink": "https://ukmssb.org/wp-content/uploads/2026/12/Detail-Advertisment-Tutor.pdf",
+    "applyOnlineLink": "https://tutnur2026.applyonline.net.in/",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Unreserved (General)",
+        "fee": "₹300/-"
+      },
+      {
+        "category": "EWS (Economically Weaker Section)",
+        "fee": "₹150/-"
+      },
+      {
+        "category": "OBC (Uttarakhand Other Backward Class)",
+        "fee": "₹300/-"
+      },
+      {
+        "category": "SC (Uttarakhand Scheduled Caste)",
+        "fee": "₹150/-"
+      },
+      {
+        "category": "ST (Uttarakhand Scheduled Tribe)",
+        "fee": "₹150/-"
+      },
+      {
+        "category": "Divyang (Uttarakhand Differently Abled)",
+        "fee": "₹150/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Advertisement Publication Date",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "23/12/2026"
+      },
+      {
+        "event": "Last Date to Submit Online Application",
+        "date": "12/01/2027"
+      },
+      {
+        "event": "Last Date to Deposit Application Fee",
+        "date": "12/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Tutor (Nursing)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the UKMSSB official website at www.ukmssb.org.",
+      "Click on ‘Apply Now’ and then ‘Candidate Register Here’ to complete registration using a valid email ID and mobile number.",
+      "After registration, login using the registration number and password sent to your email/mobile.",
+      "Fill in personal details, educational qualifications, council registration details, and other required information carefully.",
+      "Upload latest passport-size photograph (20KB–50KB), signature (5KB–20KB), and a combined single PDF file (200KB–2MB) containing all required documents.",
+      "Select two preferred exam centre cities from the available options (Dehradun or Haldwani).",
+      "Pay the application fee online via Net Banking/Debit Card/Credit Card/UPI before the last date.",
+      "After successful payment, download and save a copy of the submitted application form for future reference.",
+      "Correction/editing of application entries is allowed only once from 14 January 2027 to 18 January 2027 (up to 5:00 PM)."
+    ]
   },
   {
     "id": "uttarakhand-doon university-professor-urban-development-management-",
@@ -422,7 +897,7 @@
     "applyOnlineLink": "https://doonuniversity.ac.in/files/upload/docs/urban-development-management-20261217162904-96Fl.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-doon university-assistant-professor",
@@ -439,7 +914,7 @@
     "applyOnlineLink": "https://doonuniversity.ac.in/files/upload/docs/assistant-professor-20261217162904-tlDP.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-utdb-assistant-accountant-accountant",
@@ -456,7 +931,7 @@
     "applyOnlineLink": "https://uttarakhandtourism.gov.in/assets/media/UTDB_media_1797487852Terms_and_Conditions_Mandatory_Qualifications_and_Experience.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-bhel-machinist-fitter-amp-more",
@@ -473,7 +948,7 @@
     "applyOnlineLink": "https://careers.bhel.in/static/Advt_ATC_11_2026_English.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-uttarakhand lokayukta-judicial-member-chairperson-amp-more",
@@ -490,7 +965,7 @@
     "applyOnlineLink": "https://uk.gov.in/department92/announcement/announcementEng-16-12-2026-18-14-56.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-echs-medical-officers-pharmacist-amp-more",
@@ -507,7 +982,7 @@
     "applyOnlineLink": "https://www.echs.gov.in/assets/advertisement/STN%20HQ%20CLEMENT%20TOWN.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-wii-project-assistant-project-associate-amp-more",
@@ -524,7 +999,7 @@
     "applyOnlineLink": "https://wii.gov.in/uploads/media/pdf/recruitment/advertisement.2_RP-Cell_December_2026.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-uerc-consultant-tariff-",
@@ -541,7 +1016,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3cf05968255451bdefe3c5bc64d550517/uploads/2026/12/202612141719635178.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-csir-cbri-technician",
@@ -553,12 +1028,164 @@
     "district": "State Level",
     "vacancies": "49",
     "lastDate": "14-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/csir-cbri-technician-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/csir-cbri-technician-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/csir-cbri-technician-recruitment-2026-27/",
+    "officialWebsite": "https://www.cbri.res.in",
+    "notificationLink": "https://cbri.res.in/wp-content/uploads/2026/12/Technician-advt.-F.pdf",
+    "applyOnlineLink": "https://tiru.ngri.res.in/cbri_tech/",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General/OBC/EWS (Male)",
+        "fee": "Rs. 500/-"
+      },
+      {
+        "category": "SC/ST/PwBD/Women/Ex-Servicemen",
+        "fee": "Nil (Exempted)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "15/12/2026"
+      },
+      {
+        "event": "Last Date for Online Application",
+        "date": "14/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Technician (1) - Draughtsman (Civil/Architecture) [TECH-2601]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Mason [TECH-2602]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Electrician [TECH-2603]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Instrumentation [TECH-2604]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Machinist [TECH-2605]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - LACP (Laboratory Assistant in Chemical Plant) [TECH-2606]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Welder [TECH-2607]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Fitter [TECH-2608]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - COPA (Computer Operator and Programming Assistant) [TECH-2609]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Carpenter [TECH-2610]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Digital Photographer/Videographer [TECH-2611]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Horticulture [TECH-2612]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Library & Information Science [TECH-2613]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Catering and Hospitality Assistant [TECH-2614]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - MLT (Medical Lab Technician) [TECH-2615]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Staff Nurse [TECH-2616]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician (1) - Plumber [TECH-2617]",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website https://www.cbri.res.in/ and click on the ‘New Registration’ button.",
+      "Register with a valid Email Address and Mobile Number to get login credentials.",
+      "Login using credentials and fill in the Online Application Form carefully.",
+      "Upload latest passport size colour photograph (not selfie), signature, and all relevant certificates/documents at the specified places.",
+      "Pay the application fee of Rs. 500/- (wherever applicable) through SBI Collect online payment in favour of ‘Director, CSIR-CBRI’.",
+      "Candidates applying for more than one post code must submit separate online applications with separate fee payment receipts for each post code.",
+      "Verify all details, update payment information if applicable, and click ‘Final Submit’ to successfully submit the application.",
+      "Take a printout of the completed application form for future reference. Do NOT send a hard copy after online submission.",
+      "Candidates currently working in CSIR/Government Organizations/Autonomous Bodies/PSUs etc. must upload a ‘No Objection Certificate’ (NOC) from their employer."
+    ]
   },
   {
     "id": "uttarakhand-echs joshimath-peon-driver-amp-more",
@@ -570,12 +1197,136 @@
     "district": "State Level",
     "vacancies": "33",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/echs-joshimath-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/echs-joshimath-recruitment-2026/",
+    "officialWebsite": "https://www.echs.gov.in",
+    "notificationLink": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20joshimath.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/echs-joshimath-recruitment-2026/",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Last Date of Receipt of Application",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Tentative Date of Interview (second week of Jan 2027)",
+        "date": ""
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "OIC (Officer In Charge)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Medical Specialist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Medical Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Dental Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Nursing Assistant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Lab Technician",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pharmacist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Dental Tech/Assistant/Hygienist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Driver",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Female Attendant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Peon",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Housekeeper/Safaiwala",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Chowkidar",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Download the application format from the official website www.echs.gov.in.",
+      "Fill in the application form as per the requisite format.",
+      "Attach self-attested photocopies of all educational qualification certificates, work experience documents, and other required testimonials.",
+      "Attach original/attested copies of: 10th/Matric, 10+2, Graduation/Diploma/Computer Course certificates, Work Experience proof, Discharge Book, PPO, Service Records, Affidavit regarding rendering services after retirement, Aadhar Card, PAN Card, NOC from present employer (if applicable), Medical Fitness Certificate signed by CMO/SEMO of MH, and 02 passport size colour photographs.",
+      "Submit the completed application to: OIC ECHS Cell, Station HQ Joshimath, Pin-900298 by 31 December 2026 at 1700 hrs.",
+      "For additional details, contact ECHS Cell, Stn HQ Joshimath: Tel No 01389299049, Mob No 7456073989, Email: stnhqjoshimath2023@gmail.com."
+    ]
   },
   {
     "id": "uttarakhand-india optel-project-manager-project-technician-amp-more",
@@ -592,7 +1343,7 @@
     "applyOnlineLink": "https://indiaoptel.in/sites/default/files/2026-12/advertisement-for-engagement-of-superannuated-employees-of-iol-100-10.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-nihe-scientist-b-scientist-c-amp-more",
@@ -609,7 +1360,7 @@
     "applyOnlineLink": "https://gbpihed.gov.in/PDF/Recruitment/Rec_Doc17969090661796907298_Advt_GBPI_1_26.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-jjm-project-manager",
@@ -626,7 +1377,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s378341a9759ca8699ed6e6592cb0bf881/uploads/2026/12/20261205340090075.pdf",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-uksssc-assistant-review-officer-supervisor-amp-other-post",
@@ -638,12 +1389,188 @@
     "district": "State Level",
     "vacancies": "293",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/uksssc-graduate-level-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/uksssc-graduate-level-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/uksssc-graduate-level-recruitment-2026-27/",
+    "officialWebsite": "https://sssc.uk.gov.in/",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011736894850.pdf",
+    "applyOnlineLink": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Unreserved (UR) / Uttarakhand OBC",
+        "fee": "Rs. 300/-"
+      },
+      {
+        "category": "Uttarakhand SC / Uttarakhand ST / EWS / Uttarakhand Divyang",
+        "fee": "Rs. 150/-"
+      },
+      {
+        "category": "Orphan (Anath)",
+        "fee": "Rs. 0/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Advertisement Publication Date",
+        "date": "01/12/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "11/12/2026"
+      },
+      {
+        "event": "Online Application Last Date",
+        "date": "10/01/2027"
+      },
+      {
+        "event": "Application Form Modification Period (13 to 15 January 2027)",
+        "date": ""
+      },
+      {
+        "event": "Tentative Written Competitive Exam Date",
+        "date": "23/05/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Review Officer (Uttarakhand Governor Secretariat)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Review Officer (Uttarakhand Public Information Commission, Dehradun)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Revenue Sub Inspector (Patwari) - District Magistrate Chamoli",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Revenue Sub Inspector (Patwari) - District Magistrate Bageshwar",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Revenue Sub Inspector (Patwari) - District Magistrate Pithoragarh",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Revenue Sub Inspector (Patwari) - District Magistrate Pauri",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Revenue Sub Inspector (Patwari) - District Magistrate Nainital",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Revenue Sub Inspector (Lekhpal) - District Magistrate Pauri",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Revenue Sub Inspector (Lekhpal) - District Magistrate Nainital",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Social Welfare Officer (Social Welfare Department)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Minority Welfare Officer (Minority Welfare Department)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Hostel Superintendent (Social Welfare Department)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Office Assistant Third (UJVNL Limited)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Office Assistant Third (Power Transmission Corporation of Uttarakhand Ltd.)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Gram Panchayat Vikas Adhikari (Various Districts, Panchayati Raj Department)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Weaving Teacher (Uttarakhand Khadi & Village Industries Board)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Salesman / Vikreta (Uttarakhand Khadi & Village Industries Board)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Supervisor - For Women Only (Women Empowerment & Child Development Department, Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website www.sssc.uk.gov.in",
+      "Register using your Aadhaar number (one Aadhaar can be used only once).",
+      "Fill in personal details, educational details, and other required information.",
+      "Upload live photo (face detection), signature (150w x 100H px), and left thumb impression (150w x 100H px) in JPG/JPEG format.",
+      "Upload High School certificate and both sides of Aadhaar card for name and date of birth verification.",
+      "Upload category/sub-category reservation certificates and hill area certificate (if applicable).",
+      "Pay the application fee via Credit Card / Debit Card / Net Banking / UPI.",
+      "Submit the application form by clicking the ‘Submit’ button before the last date.",
+      "Take a printout of the completed application form for future reference.",
+      "Last date for online application: 10 January 2027. Modification window: 13 January to 15 January 2027."
+    ]
   },
   {
     "id": "uttarakhand-aiims rishikesh-public-relation-officer-consultant",
@@ -660,7 +1587,7 @@
     "applyOnlineLink": "https://aiimsrishikesh.edu.in/images/upload_documents/Vacancy%20Circular_Engagement%20of%20Consultants%20in%20AIIMS%20Rishikesh%20on%20contract%20basis%20%E2%80%93%20reg.%2030%20nov%202026.PDF",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "uttarakhand-uksssc-draftsman-surveyor-cartographer-amp-other",
@@ -672,12 +1599,136 @@
     "district": "State Level",
     "vacancies": "186",
     "lastDate": "07-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/uksssc-draftsman-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/uksssc-draftsman-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/uksssc-draftsman-recruitment-2026/",
+    "officialWebsite": "https://sssc.uk.gov.in/",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf",
+    "applyOnlineLink": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Unreserved (UR) / Uttarakhand OBC",
+        "fee": "Rs. 300/-"
+      },
+      {
+        "category": "Uttarakhand SC / Uttarakhand ST / EWS",
+        "fee": "Rs. 150/-"
+      },
+      {
+        "category": "Uttarakhand Divyang (PwD)",
+        "fee": "Rs. 150/-"
+      },
+      {
+        "category": "Orphan (Anath)",
+        "fee": "Rs. 0/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Advertisement Publication Date",
+        "date": "30/11/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "08/12/2026"
+      },
+      {
+        "event": "Online Application Last Date",
+        "date": "07/01/2027"
+      },
+      {
+        "event": "Online Application Form Correction/Edit Date (11/01/2027 to 13/01/2027)",
+        "date": ""
+      },
+      {
+        "event": "Written Competitive Exam (Tentative) Date",
+        "date": "02/05/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Draughtsman / Prarupakar (Irrigation Department, Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Surveyor (Forest Department, Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Cartographer / Manchitrakaar (Public Works Department, Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Cartographer / Manchitrakaar (Rural Construction Department, Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Cartographer / Manchitrakaar (Forest Department, Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Cartographer / Manchitrak, Subordinate Agriculture Service Class-2 (Agriculture Department, Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Draughtsman / Prarupakar (Minor Irrigation Department, Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Manager (Uttarakhand Forest Development Corporation)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Draftsman (Uttarakhand Power Corporation Ltd.)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Draftsman (BRIDCUL)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website: www.sssc.uk.gov.in",
+      "Register using your Aadhaar number (one Aadhaar can be used only once).",
+      "Fill in personal, educational, and other required details in the online application form.",
+      "Upload live photo (face detection), signature (150w x 100H px), and left thumb impression (150w x 100H px) in JPG/JPEG format.",
+      "Upload High School certificate and both sides of Aadhaar card for name and date of birth verification.",
+      "Upload category/reservation certificate (vertical and horizontal) and experience certificate (if applicable).",
+      "Pay the application fee online via Credit Card / Debit Card / Net Banking / UPI.",
+      "Submit the application form before the last date (07 January 2027).",
+      "Take a printout of the completed application form for future reference.",
+      "Admit cards will be available for download from the official website only; they will NOT be sent by post."
+    ]
   },
   {
     "id": "uttarakhand-uksssc-sub-inspector-platoon-commander-fire-second-office",
@@ -689,11 +1740,95 @@
     "district": "State Level",
     "vacancies": "200",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/uksssc-si-platoon-commander-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/uksssc-si-platoon-commander-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/uksssc-si-platoon-commander-recruitment-2026/",
+    "officialWebsite": "https://sssc.uk.gov.in/",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf",
+    "applyOnlineLink": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx",
     "state": "Uttarakhand",
     "stateCode": "uttarakhand",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Unreserved (UR) / Uttarakhand OBC",
+        "fee": "Rs. 300/-"
+      },
+      {
+        "category": "Uttarakhand SC / Uttarakhand ST / EWS",
+        "fee": "Rs. 150/-"
+      },
+      {
+        "category": "Orphan (ORPHAN)",
+        "fee": "Rs. 0/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Advertisement Publication Date",
+        "date": "25/11/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "01/12/2026"
+      },
+      {
+        "event": "Online Application Last Date",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Online Application Correction Period (04-01-2027 to 06-01-2027)",
+        "date": ""
+      },
+      {
+        "event": "Tentative Written Exam Date",
+        "date": "18/04/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Sub Inspector Civil Police (Male/Female) - Uttarakhand Police Department",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sub Inspector Intelligence (Male/Female) - Uttarakhand Police Department",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Platoon Commander (Male) PAC/IRB/SDRF - Uttarakhand Police Department",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Fire Second Officer - Uttarakhand Police Department",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sub Excise Inspector - Excise Department, Uttarakhand",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website www.sssc.uk.gov.in.",
+      "Complete Step 1: Registration &amp; Personal Details using your Aadhaar number.",
+      "Complete Step 2: Fill in Educational &amp; Other Details.",
+      "Complete Step 3: Upload Photo (live capture), Signature (150w x 100H px), and Left Thumb Impression (150w x 100H px) in JPG/JPEG format.",
+      "Complete Step 4: Make Payment via Credit/Debit Card, Net Banking, or UPI.",
+      "Complete Step 5: Print the Application Form.",
+      "Upload High School certificate, Aadhaar card (both sides), reservation/category certificates, and hill area certificate as required.",
+      "Ensure the application status shows ‘Completed’ before the last date.",
+      "Keep a printout of the online application form for future reference."
+    ]
   }
 ]

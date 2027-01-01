@@ -14,7 +14,7 @@
     "applyOnlineLink": "https://inst.ac.in/userpics/1740_1798712603.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-iit ropar-junior-research-fellow",
@@ -31,7 +31,7 @@
     "applyOnlineLink": "https://www.iitrpr.ac.in/api/v2/files/download/253",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-aiims bathinda-various-posts",
@@ -48,7 +48,7 @@
     "applyOnlineLink": "https://aiimsbathinda.edu.in/images/Reqruitment/20261231014910.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-pstcl-assistant-sub-station-attendant-junior-engineer-el",
@@ -60,12 +60,103 @@
     "district": "State Level",
     "vacancies": "637",
     "lastDate": "04-02-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/pstcl-recruitment-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/pstcl-recruitment-2027/",
+    "officialWebsite": "https://pstcl.org/",
+    "notificationLink": "https://pstcl.org/PDF/rec/2017_O/2026123011044923.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/pstcl-recruitment-2027/",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [],
+    "dates": [
+      {
+        "event": "Opening Date for Online Registration",
+        "date": "05/01/2027"
+      },
+      {
+        "event": "Last Date for Online Registration, Submission of Application & Fee",
+        "date": "04/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Accounts Officer",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Manager/HR",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Manager/IT",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer/Electrical",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer/Civil",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Engineer/IT",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Sub Station Attendant (ASSA)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Electrician Grade-II",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Lower Division Clerk/Accounts",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Lower Division Clerk/Typist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official PSTCL website at www.pstcl.org.",
+      "Navigate to the recruitment/online application section.",
+      "Register online and fill in the application form for the desired post.",
+      "Submit the online application fee as required.",
+      "Submit the completed application form before the last date i.e. 04.02.2027 (up to 23:55 Hrs).",
+      "Candidates are advised not to wait till the last date to avoid technical issues."
+    ]
   },
   {
     "id": "punjab-iit ropar-postdoctoral-fellow-research-associate-i-",
@@ -82,7 +173,7 @@
     "applyOnlineLink": "https://www.iitrpr.ac.in/api/v2/files/download/251",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-prsc-project-assistant-geospatial-assistant-amp-more",
@@ -99,7 +190,7 @@
     "applyOnlineLink": "https://prsc.punjab.gov.in/images/Advertisements/Advertisement_06_2026_27_12_2026_GRMA_GRAM.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-punjab &amp; high court, chandigarh-punjab-superior-judicial-service-exam",
@@ -111,12 +202,95 @@
     "district": "State Level",
     "vacancies": "32",
     "lastDate": "31-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/punjab-superior-judicial-service-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/punjab-superior-judicial-service-recruitment-2026-27/",
+    "officialWebsite": "https://highcourtchd.gov.in",
+    "notificationLink": "https://highcourtchd.gov.in/sub_pages/left_menu/recruitments/judicialofficers/openings/advts_psjs_28122026_0242e.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/punjab-superior-judicial-service-recruitment-2026-27/",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General / Other State Category Candidates",
+        "fee": "₹1000/-"
+      },
+      {
+        "category": "SC / BC / EWS / PwBD / Wards of Freedom Fighter Category Candidates (Punjab State only)",
+        "fee": "₹500/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening Date for Online Applications",
+        "date": "05/01/2027"
+      },
+      {
+        "event": "Closing Date for Online Applications",
+        "date": "31/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Additional District & Sessions Judge – General",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional District & Sessions Judge – EWS (Punjab)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional District & Sessions Judge – SC Balmiki/Mazhbi Sikh (Punjab)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional District & Sessions Judge – SC Others (Punjab)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional District & Sessions Judge – Backward Class (Punjab)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional District & Sessions Judge – PwBD (Punjab)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional District & Sessions Judge – Freedom Fighter (Punjab)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website: www.highcourtchd.gov.in",
+      "Click on the online application link available under Judicial Officer Recruitment section.",
+      "Read the detailed notification carefully before applying.",
+      "Fill in all required details correctly in the online application form.",
+      "Upload scanned passport size photograph, signature, and all required documents/certificates.",
+      "Upload required Annexures (1 to 4) as per prescribed proforma.",
+      "Pay the examination fee online (no other mode accepted).",
+      "Submit the application form. No changes will be entertained after final submission.",
+      "Take a printout of the submitted application for future reference.",
+      "For technical queries, call helpline: 9833467287 (working days, 09:30 AM to 05:00 PM). For other queries: 0172-2717605."
+    ]
   },
   {
     "id": "punjab-punjab &amp; haryana high court-additional-district-amp-sessions-judge",
@@ -128,12 +302,107 @@
     "district": "State Level",
     "vacancies": "32",
     "lastDate": "31-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/haryana-super-judicial-service-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/haryana-super-judicial-service-recruitment-2026-27/",
+    "officialWebsite": "https://highcourtchd.gov.in",
+    "notificationLink": "https://highcourtchd.gov.in/sub_pages/left_menu/recruitments/judicialofficers/openings/advts_hsjs_28122026_b0c05.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/haryana-super-judicial-service-recruitment-2026-27/",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General / Other State Category Candidates",
+        "fee": "₹1000/-"
+      },
+      {
+        "category": "SC / BC / EWS / ESM / PwBD Category Candidates of Haryana State",
+        "fee": "₹500/-"
+      },
+      {
+        "category": "All Women Candidates",
+        "fee": "₹500/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening Date for Submission of Online Applications",
+        "date": "05/01/2027"
+      },
+      {
+        "event": "Closing Date for Submission of Online Applications",
+        "date": "31/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Additional District & Sessions Judge – General",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional District & Sessions Judge ��� Economically Weaker Sections (EWS), Haryana",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional District & Sessions Judge – Deprived Scheduled Castes (DSC), Haryana",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional District & Sessions Judge – Other Scheduled Castes (OSC), Haryana",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional District & Sessions Judge – Backward Class-A (BC-A), Haryana",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional District & Sessions Judge – Backward Class-B (BC-B), Haryana",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional District & Sessions Judge – Ex-Servicemen (ESM), Haryana",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Additional District & Sessions Judge – Persons with Benchmark Disabilities (PwBD), Haryana",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website of High Court of Punjab &amp; Haryana at www.highcourtchd.gov.in.",
+      "Click on the online application link available under Judicial Officer Recruitment section.",
+      "Read the detailed notification/advertisement carefully before applying.",
+      "Fill in all required details accurately in the online application form including category details.",
+      "Upload scanned passport size photograph (not more than one week old, against white background), scanned signatures, and all required documents/certificates.",
+      "Upload all required Annexures (Annexure-1 to Annexure-4) as per prescribed proforma.",
+      "Pay the examination fee online as per your category.",
+      "Re-check all details before final submission as no changes will be entertained after submission.",
+      "Submit the online application form before the closing date i.e. 31.01.2027.",
+      "Take a printout of the submitted application form for future reference.",
+      "For technical queries, call helpline number 9833467287 on all working days between 09:30 AM to 05:00 PM. For other queries, call 0172-2717605."
+    ]
   },
   {
     "id": "punjab-aps bathinda-ldc-udc-amp-more",
@@ -150,7 +419,7 @@
     "applyOnlineLink": "https://apsbathinda.org/public/../storage/app/public/careers/2eqv9WFsrNPh5Y4dD535pJPYbzQteDpa6Qajpx74.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-aiims bathinda-junior-resident-non-academic-senior-resident-non-a",
@@ -167,7 +436,7 @@
     "applyOnlineLink": "https://aiimsbathinda.edu.in/images/Reqruitment/20261226124754.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-bfuhs-professor-associate-professor-assistant-professor-",
@@ -179,12 +448,190 @@
     "district": "State Level",
     "vacancies": "24",
     "lastDate": "30",
-    "officialWebsite": "https://govtjobguru.in/jobs/bfuhs-faculty-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/bfuhs-faculty-recruitment-2026/",
+    "officialWebsite": "https://bfuhs.ac.in/",
+    "notificationLink": "https://bfuhs.ggsmch.org/wp-content/uploads/2026/12/Advt-2.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/bfuhs-faculty-recruitment-2026/",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "All Categories except SC",
+        "fee": "Rs. 2360/- (Fee Rs. 2000 + GST Rs. 360 @ 18%)"
+      },
+      {
+        "category": "SC Category",
+        "fee": "Rs. 1180/- (Fee Rs. 1000 + GST Rs. 180 @ 18%)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Walk-in-Interview Date (Start)",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Walk-in-Interview Date (End)",
+        "date": "31/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Professor - Cardiology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Professor - Cardiovascular Surgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Professor - Nephrology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Professor - Gastroenterology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Professor - Gastro Surgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Professor - Endocrinology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Professor - Medical Oncology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Professor - Neurosurgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Cardiology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Cardiovascular Surgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Urology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Gastroenterology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Endocrinology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor - Medical Oncology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Cardiology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Cardiovascular Surgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Urology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Paediatric Surgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Plastic Surgery",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Medical Oncology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor - Neonatology",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the University website www.bfuhs.ac.in to download the application form.",
+      "Fill the application form on prescribed proforma with all required details.",
+      "Attach self-attested copies of certificates for proof of date of birth, marks sheet, degree, experience, category certificate (if applicable), residence proof, publications etc.",
+      "Pay the application fee as applicable (Rs. 2360/- for General/All categories except SC; Rs. 1180/- for SC category).",
+      "Candidates already in service must route their application through proper channel.",
+      "Appear for Walk-in-Interview at the Committee Room, Baba Farid University of Health Sciences, Faridkot on 30-12-2026 to 31-12-2026 between 11:00 AM to 02:00 PM.",
+      "Permanent Registration from Punjab Medical Council/Medical Council of India is required."
+    ]
   },
   {
     "id": "punjab-pau-field-assistant",
@@ -201,7 +648,7 @@
     "applyOnlineLink": "https://pau.edu/index.php?_act=manageVacancy&#038;DO=viewVacancyDetail&#038;intID=7731",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-hbchrc-scientific-assistant-scientific-officer",
@@ -218,7 +665,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=qnObIcv9N40DbZ9c4XPgYg==",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-hbch&amp;rc-one-year-fellow-onco-pathology-",
@@ -235,7 +682,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2876",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-pspcl-linemen-sub-station-attendants-ssas-walk-in-",
@@ -247,12 +694,55 @@
     "district": "State Level",
     "vacancies": "1450",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/pspcl-retired-lineman-and-ssas-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/pspcl-retired-lineman-and-ssas-recruitment-2026/",
+    "officialWebsite": "https://pspcl.in/",
+    "notificationLink": "https://docs.pspcl.in/docs/dysecyrect20261215103223514.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/pspcl-retired-lineman-and-ssas-recruitment-2026/",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Walk-in appointment period starts",
+        "date": "13/12/2026"
+      },
+      {
+        "event": "Walk-in appointment period ends",
+        "date": "18/12/2026"
+      },
+      {
+        "event": "Last Date Extended Upto",
+        "date": "31/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Linemen",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sub-Station Attendants (SSAs)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Interested retired Linemen and SSAs may walk in with their applications on a first-come, first-served basis",
+      "Apply at the office of the concerned SE/Distribution across 21 Distribution Circles for Linemen positions",
+      "Apply at the office of the concerned SE/P&amp;M across 5 P&amp;M Circles for SSAs positions",
+      "Appear in-person at the designated PSPCL Offices",
+      "Appointment letters will be issued on the spot on first-come-first-serve basis"
+    ]
   },
   {
     "id": "punjab-pspcl-clerk",
@@ -264,12 +754,166 @@
     "district": "State Level",
     "vacancies": "450",
     "lastDate": "18-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/pspcl-clerk-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/pspcl-clerk-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/pspcl-clerk-recruitment-2026-27/",
+    "officialWebsite": "https://www.pspcl.in",
+    "notificationLink": "https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf",
+    "applyOnlineLink": "https://recruitment.pspcl.in/",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "All Categories except Scheduled Caste and Person with Disability (PwD)",
+        "fee": "Rs. 1200/- + GST 18% = Rs. 1416/- + Bank Charges (if applicable)"
+      },
+      {
+        "category": "SC Category / Person with Disability (PwD) Category",
+        "fee": "Rs. 750/- + GST 18% = Rs. 885/- + Bank Charges (if applicable)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start date of online registration / Submission of online application and fees deposit",
+        "date": "29/12/2026"
+      },
+      {
+        "event": "Last date of online registration / Submission of online application",
+        "date": "18/01/2027"
+      },
+      {
+        "event": "Last date for deposit of fees",
+        "date": "23/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Clerk (CLK) - General (Gen)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - Economically Weaker Section (EWS)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - SC (Mazhabi Balmiki)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - SC (Mazhabi Balmiki - Ex-servicemen Self/Dependent)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - SC (Mazhabi Balmiki - Sports Person)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - SC (Others)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - SC (Others - Ex-servicemen Self/Dependent)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - SC (Others - Sports Person)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - Backward Class Only",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - Backward Class (Ex-servicemen Self/Dependent)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - Ex-servicemen (Self/Dependent)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - PwD (Blindness and Low Vision)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - PwD (Deaf & Hard of Hearing)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - PwD (Orthopedically Handicapped)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - PwD (Intellectual Disability / Mental Illness / Multiple Disabilities)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - Sports Person (General)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk (CLK) - Freedom Fighter",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit PSPCL website www.pspcl.in and click on ‘Recruitment’ tab, then click on ‘Recruitment of Clerks in PSPCL against CRA 319/2026’.",
+      "Click on ‘NEW REGISTRATION’ for first time registration. Enter Post Applied, Name and Date of Birth (DOB), fill other details and verify OTP received on registered email ID and mobile number.",
+      "Fill all required details in the online application form including Photo and Signature upload (JPG/JPEG format).",
+      "Accept Terms &amp; Conditions and Self-declaration by clicking check boxes before submission of Step-I details.",
+      "After successful submission of online application, deposit the requisite application/processing fee online via Internet Banking/Credit Card/Debit Card through SBI Payment Gateway.",
+      "After successful fee deposit, login again and click on ‘PRINT APPLICATION FORM’ to download and retain the application form for future reference.",
+      "For any queries, write to helpdesk-recruitment@pspcl.in quoting the registration number."
+    ]
   },
   {
     "id": "punjab-pau-junior-operator-computer-",
@@ -286,7 +930,7 @@
     "applyOnlineLink": "https://pau.edu/index.php?_act=manageVacancy&#038;DO=viewVacancyDetail&#038;intID=7728",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-aiims bathinda-various-posts",
@@ -303,7 +947,7 @@
     "applyOnlineLink": "https://aiimsbathinda.edu.in/images/Reqruitment/20261223121205.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-bric-nabi-project-associate-i-junior-research-fellow-jrf-",
@@ -320,7 +964,7 @@
     "applyOnlineLink": "https://nabi.res.in/backend/web/img/jobs/jobs-770-Advertisement152026.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-gndu-assistant-professor-clerk-cum-junior-data-entry-op",
@@ -332,12 +976,193 @@
     "district": "State Level",
     "vacancies": "66",
     "lastDate": "08-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/gndu-teaching-and-non-teaching-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/gndu-teaching-and-non-teaching-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/gndu-teaching-and-non-teaching-recruitment-2026-27/",
+    "officialWebsite": "https://gndu.ac.in/",
+    "notificationLink": "https://digital.gndu.ac.in/pdf/news/Advt._No._15(2026)_Final_20261222141640526.pdf",
+    "applyOnlineLink": "https://eservices.gndu.ac.in/recruitment/",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General/Unreserved (Posts Sr. No. 1 to 3)",
+        "fee": "Rs. 1180/- (including GST)"
+      },
+      {
+        "category": "SC/ST & PWD (Domicile of Punjab) (Posts Sr. No. 1 to 3)",
+        "fee": "Rs. 590/- (including GST)"
+      },
+      {
+        "category": "SC/ST & PWD (Non-domicile of Punjab) (Posts Sr. No. 1 to 3)",
+        "fee": "Rs. 1180/- (including GST)"
+      },
+      {
+        "category": "General/Unreserved (Posts Sr. No. 4 & 6)",
+        "fee": "Rs. 944/- (including GST)"
+      },
+      {
+        "category": "SC/ST & PWD (Domicile of Punjab) (Posts Sr. No. 4 & 6)",
+        "fee": "Rs. 472/- (including GST)"
+      },
+      {
+        "category": "SC/ST & PWD (Non-domicile of Punjab) (Posts Sr. No. 4 to 6)",
+        "fee": "Rs. 944/- (including GST)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening date for online Registration of applications",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Last date for online Registration/submission of application",
+        "date": "08/01/2027"
+      },
+      {
+        "event": "Last date for submitting hard copy and supporting documents",
+        "date": "18/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Professor (Agriculture)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor (Agriculture)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor (Computer Science)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor (Mass Communication)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor (Agriculture)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor (Foreign Language - German)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor (Hindi)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor (Microbiology)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor (School of Social Science - History)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor (Computer Science)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor (Computer Engineering & Technology)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor (Hotel Management & Tourism)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor (Centre on Studies in Sri Guru Granth Sahib - Hermeneutics and Linguistics)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor (Centre on Studies in Sri Guru Granth Sahib - Scriptural Studies)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Editor (Public Relation Department)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk-cum-Junior Data Entry Operator",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Security Guard",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Conductor (Vehicle Wing) - Contractual",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official university website: https://digital.gndu.ac.in",
+      "Register once by filling the Registration Form (even if applying for more than one post).",
+      "Fill in the online application form with personal details, educational qualifications, reservation category, etc.",
+      "Upload scanned photograph (max 100 KB) and signature (max 100 KB) in JPEG format.",
+      "Pay the prescribed application fee (non-refundable) through online mode using Credit Card / Debit Card / Net Banking.",
+      "Take TWO printouts of the Online Application Form, affix passport size photograph on it.",
+      "Send one hard copy to: The Registrar, Guru Nanak Dev University, Amritsar-143005, Punjab, along with self-attested copies of all certificates of educational/professional qualifications, experience certificate, reserve category certificate, etc.",
+      "For Professor and Associate Professor posts, also attach the Academic/Research Score Proforma (duly filled), Score Card Proforma, and five sets each of bio-data and publications.",
+      "Candidates applying against reserved category posts must attach latest Punjab Domicile Certificate/Punjab Residence Certificate.",
+      "Persons already in service must send the hard copy through their employer.",
+      "Last date for online registration: 08.01.2027. Last date for hard copy submission: 18.01.2027."
+    ]
   },
   {
     "id": "punjab-aims mohali-various-posts",
@@ -354,7 +1179,7 @@
     "applyOnlineLink": "https://aimsmohali.punjab.gov.in/media/documents/2027_Advertisement_for_Project_scientist_II_Medical.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-nit jalandhar-associate-professor-assistant-professor-professor",
@@ -366,12 +1191,77 @@
     "district": "State Level",
     "vacancies": "86",
     "lastDate": "22-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/nit-jalandhar-faculty-recruitment-2026-27nit-jalandhar-recruitment-2026-apply-online-for-86-professor-associate-professor-other-posts/",
-    "notificationLink": "https://govtjobguru.in/jobs/nit-jalandhar-faculty-recruitment-2026-27nit-jalandhar-recruitment-2026-apply-online-for-86-professor-associate-professor-other-posts/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/nit-jalandhar-faculty-recruitment-2026-27nit-jalandhar-recruitment-2026-apply-online-for-86-professor-associate-professor-other-posts/",
+    "officialWebsite": "https://nitj.ac.in",
+    "notificationLink": "https://nitj.ac.in/files/1797665495233-Faculty_Advt_Final_December_2026.pdf",
+    "applyOnlineLink": "https://v1.nitj.ac.in/faculty_recruitment/login",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General/OBC",
+        "fee": "Rs. 2000/-"
+      },
+      {
+        "category": "SC/ST/EWS/PwBD/Women",
+        "fee": "Rs. 1000/-"
+      },
+      {
+        "category": "Overseas Candidates",
+        "fee": "Rs. 2000/- or USD 50"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening of Online Application Link",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Last Date of Submitting Online Application",
+        "date": "22/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Professor (Grade-II) – Pay Level 10",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor – Pay Level 12",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor – Pay Level 13A2",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Professor – Pay Level 14A",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official Institute website www.nitj.ac.in to access the online application portal (link activated from 22.12.2026).",
+      "Register and fill in the prescribed online application form with accurate details.",
+      "Upload all relevant supporting documents along with the application form.",
+      "Pay the non-refundable application fee online (debit/credit card/net banking): Rs. 2000/- for General/OBC; Rs. 1000/- for SC/ST/EWS/PwBD/Women; Rs. 2000/- or USD 50 for Overseas candidates.",
+      "Candidates applying for more than one department/post/pay level must submit separate applications and pay fees for each post.",
+      "No hard copy of the application form needs to be sent; apply only through the portal.",
+      "Existing faculty members of NIT Jalandhar must use their Institute email ID for registration.",
+      "Persons serving in Govt./Semi-Govt./PSUs/Universities must attach a No Objection Certificate from the Competent Authority.",
+      "Submit the application before 12.00 midnight on 22.01.2027."
+    ]
   },
   {
     "id": "punjab-pstcl-graduate-apprentice-technician-apprentice",
@@ -383,12 +1273,59 @@
     "district": "State Level",
     "vacancies": "40",
     "lastDate": "20-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/pstcl-apprentice-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/pstcl-apprentice-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/pstcl-apprentice-recruitment-2026-27/",
+    "officialWebsite": "https://www.pstcl.org",
+    "notificationLink": "https://www.pstcl.org/PDF/training/Apprenticeship/2026121616110424.pdf",
+    "applyOnlineLink": "https://nats.education.gov.in/student_type.php",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "All Categories",
+        "fee": "No Application Fee"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date of Receiving Online Applications",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Closing Date of Online Registration",
+        "date": "20/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Graduate Apprentice (Engineering)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentice (General/Degree in any Stream)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician Apprentice",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the MHRD NATS portal of GOI at https://nats.education.gov.in/student_type.php and register yourself.",
+      "Under establishment request, apply for apprenticeship under Punjab State Transmission Corporation Ltd. (Establishment ID: NPBPAS099145).",
+      "Ensure you have a State Bank of India bank account that is e-KYC and Aadhaar seeded; enter the account details during portal registration.",
+      "There is no application fee for applying for apprenticeship.",
+      "Candidates must mention their email IDs very carefully as notifications will be sent via registered e-mail.",
+      "Ensure you apply only in the category to which you belong and possess valid reservation certificates as per GoP instructions."
+    ]
   },
   {
     "id": "punjab-iit ropar-project-staff",
@@ -405,7 +1342,7 @@
     "applyOnlineLink": "https://www.iitrpr.ac.in/api/v2/files/download/249",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-ippb-assistant-manager-scale-i-junior-associate",
@@ -417,12 +1354,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "punjab-aiims bathinda-project-technical-support-project-technical-staff-",
@@ -439,7 +1421,7 @@
     "applyOnlineLink": "https://aiimsbathinda.edu.in/images/Reqruitment/20261219112603.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-iiser mohali-project-associate-ii",
@@ -456,7 +1438,7 @@
     "applyOnlineLink": "https://web.iisermohali.ac.in/noticeportal/iiserm-project-openings/application-for-the-position-of-project-associate-ii-in-a-research-project-funded-by-indo-french-cefipra-government-of-india",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-hbch &amp; rc punjab-scientific-officer-healthcare-data-scientist-",
@@ -473,7 +1455,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=7kYZXht04luzLheiQy+pmw==",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-rgnul-vice-chancellor",
@@ -490,7 +1472,7 @@
     "applyOnlineLink": "https://www.rgnul.ac.in/PDF/4591199b-975f-4c8f-84c2-78b91c55b19f.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-jalandhar district court-lift-operator",
@@ -507,7 +1489,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec03d54ce9de9df77c579775a7b6b1a4/uploads/2026/12/2026121645.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-pau-junior-research-fellow",
@@ -524,7 +1506,7 @@
     "applyOnlineLink": "https://pau.edu/index.php?_act=manageVacancy&#038;DO=viewVacancyDetail&#038;intID=7705",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-cup-field-assistant",
@@ -541,7 +1523,7 @@
     "applyOnlineLink": "https://www.cup.edu.in/sites/default/files/Detailed_Advertisement_PRO_367_2026.docx",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-niper mohali-research-associate",
@@ -558,7 +1540,7 @@
     "applyOnlineLink": "https://www.niper.gov.in/sites/default/files/inline-files/upload_835efb667c67.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-iiser mohali-project-research-scientist-i-non-medical-",
@@ -575,7 +1557,7 @@
     "applyOnlineLink": "https://web.iisermohali.ac.in/noticeportal/iiserm-project-openings/application-for-the-position-of-project-research-scientist-i-non-medical-for-an-icmr-funded-project",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-pau-data-entry-operator",
@@ -592,7 +1574,7 @@
     "applyOnlineLink": "https://pau.edu/index.php?_act=manageVacancy&#038;DO=viewVacancyDetail&#038;intID=7704",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-iim amritsar-associate-professor-professor-amp-more",
@@ -609,7 +1591,7 @@
     "applyOnlineLink": "https://iimamritsar.ac.in/storage/files/2322.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-cupb-udc-ldc-amp-more",
@@ -626,7 +1608,7 @@
     "applyOnlineLink": "https://www.cup.edu.in/sites/default/files/Advt%20details%2026_27_017%20Dec%2026.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-district &amp; sessions judge sbs nagar-stenographer-gr-iii",
@@ -643,7 +1625,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec024ad13f04ef4373992c9d3046200a/uploads/2026/12/2026120584.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-hbch sangrur-senior-resident",
@@ -660,7 +1642,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/Careers#new-3c4b8c4f",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-inst-junior-research-fellow",
@@ -677,7 +1659,7 @@
     "applyOnlineLink": "https://inst.ac.in/userpics/1695_1793594519.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-pspcl-lineman-apprentice",
@@ -689,12 +1671,108 @@
     "district": "State Level",
     "vacancies": "2500",
     "lastDate": "29-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/pspcl-lineman-apprentice-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/pspcl-lineman-apprentice-recruitment-2026/",
+    "officialWebsite": "https://pspcl.in/",
+    "notificationLink": "https://home.pspcl.in/LatestNewsDoc/Advertisement2026-27-FINAL(1)-30_11_2026_04_32_11.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/pspcl-lineman-apprentice-recruitment-2026/",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General/BC",
+        "fee": "Rs. 1416 (Fee: Rs. 1200 + GST Rs. 216)"
+      },
+      {
+        "category": "SC/PWD",
+        "fee": "Rs. 708 (Fee: Rs. 600 + GST Rs. 108)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start date of online registration/submission of application and fee deposit",
+        "date": "01/12/2026"
+      },
+      {
+        "event": "Last date of online registration/submission of application",
+        "date": "29/12/2026"
+      },
+      {
+        "event": "Last date of deposit of fee",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Online CBT Exam Date ( third / last week of February, 2027)",
+        "date": ""
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Apprentice Lineman (PSPCL) - General",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Apprentice Lineman (PSPCL) - Scheduled Caste (SC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Apprentice Lineman (PSPCL) - Backward Class (BC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Apprentice Lineman (PSPCL) - PwD (Deaf/Hard of Hearing, Autism Spectrum Disorder mild, Specific Learning Disability, Mental Illness)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Apprentice Lineman (PSTCL) - General",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Apprentice Lineman (PSTCL) - Scheduled Caste (SC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Apprentice Lineman (PSTCL) - Backward Class (BC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Apprentice Lineman (PSTCL) - PwD",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the PSPCL official website www.pspcl.in and click on the “HRD Activities” tab.",
+      "Read the advertisement and guidelines carefully before filling the online application form.",
+      "Fill in the online application form in English only with accurate personal, educational, and category details.",
+      "Ensure you have a valid personal mobile number and personal e-mail ID before applying.",
+      "Pay the requisite application fee online at the time of submitting the application form.",
+      "Verify that the fee status shows “Paid” in the online application form after payment.",
+      "Take a printout of the application form, fee receipt, and e-admit card for future reference.",
+      "Do not submit multiple applications for the same post; only the latest application will be considered."
+    ]
   },
   {
     "id": "punjab-hbchrc-senior-resident",
@@ -711,7 +1789,7 @@
     "applyOnlineLink": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=z0PKujgKvJD6GdFC06Rqcg==",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "punjab-gndu-junior-technician",
@@ -728,6 +1806,6 @@
     "applyOnlineLink": "https://digital.gndu.ac.in/pdf/news/Advt._No._12_(2026)_20260820151330443.pdf",
     "state": "Punjab",
     "stateCode": "punjab",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   }
 ]

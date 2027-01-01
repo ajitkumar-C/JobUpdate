@@ -14,7 +14,7 @@
     "applyOnlineLink": "https://www.iitdh.ac.in/sites/default/files/2026-12/Specific_Add_ANRF_PMECRG_AAK.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-csir cftri-project-associate-i",
@@ -31,7 +31,7 @@
     "applyOnlineLink": "https://cftri.res.in/sites/default/files/recruitments/2026-12/GAP000687%20-01%20_1_.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-nlsiu-executive",
@@ -48,7 +48,7 @@
     "applyOnlineLink": "https://www.nls.ac.in/news-events/call-for-applications-executive-academic-administration-02-vacancies/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-vtu-project-associate-i",
@@ -65,7 +65,7 @@
     "applyOnlineLink": "https://vtu.ac.in/wp-content/uploads/2026/12/CEGT-Notification.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-iit dharwad-various-posts",
@@ -82,7 +82,7 @@
     "applyOnlineLink": "https://www.iitdh.ac.in/sites/default/files/2026-12/Project_Ad_Research_Scientist-I_30.12.2026-2nd%20call.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-iti limited-apprentice",
@@ -99,7 +99,7 @@
     "applyOnlineLink": "https://www.itiltd.in/Careers/2026/ITI_website_Walkin_8Jan27.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-csir-cftri-project-research-scientist-i",
@@ -116,7 +116,7 @@
     "applyOnlineLink": "https://cftri.res.in/sites/default/files/recruitments/2026-12/GAP000683.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-kea-motor-vehicle-inspector",
@@ -133,7 +133,7 @@
     "applyOnlineLink": "https://cetonline.karnataka.gov.in/keawebentry456/rtorpc2026/Notification_RPCkannada.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-kpsc-gazetted-probationer-group-a-amp-b",
@@ -145,12 +145,185 @@
     "district": "State Level",
     "vacancies": "319",
     "lastDate": "13-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/kpsc-gazetted-probationer-group-a-b-recruitment-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/kpsc-gazetted-probationer-group-a-b-recruitment-2027/",
+    "officialWebsite": "http://kpsc.karnataka.gov.in",
+    "notificationLink": "https://kpsc.karnataka.gov.in/uploads/GP-2026_Mains_Notification_1798473727.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/kpsc-gazetted-probationer-group-a-b-recruitment-2027/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "SC / ST / Category-1 / Ex-Servicemen / Persons with Disabilities",
+        "fee": "Rs. 300/-"
+      },
+      {
+        "category": "Other Candidates",
+        "fee": "Rs. 500/-"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Application Start Date",
+        "date": "30/12/2026"
+      },
+      {
+        "event": "Last Date to Submit Online Application",
+        "date": "13/01/2027"
+      },
+      {
+        "event": "Last Date to Pay Online Fee",
+        "date": "15/01/2027"
+      },
+      {
+        "event": "Mains Examination Date",
+        "date": "18/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Commissioner (Junior Scale), Department of Personnel and Administrative Reforms (RPC & HK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Commissioner of Commercial Taxes, Commercial Tax Department (RPC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director, Treasury Department (RPC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Executive Officer / Assistant Secretary, Rural Development and Panchayat Raj Department (RPC & HK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director Grade-1, Social Welfare Department (RPC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Tahsildar (Grade-2), Revenue Department (RPC & HK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Commercial Tax Officer, Commercial Tax Department (RPC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Superintendent, Home Department (Prisons) (RPC & HK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Registrar of Cooperative Societies, Cooperation Department (RPC & HK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director, Agricultural Marketing Department (Cooperation Department) (RPC & HK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Deputy Superintendent of Excise, Finance Department (Excise Department) (RPC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Employment Officer, Skill Development, Entrepreneurship and Livelihood Department (RPC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Chief Officer (Grade-1), Urban Development Department (RPC & HK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Treasury Officer, Finance Department (Treasury) (RPC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director, Food, Civil Supplies and Consumer Affairs Department (RPC & HK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Section Officer, Karnataka Government Secretariat (RPC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Section Officer, Karnataka Public Service Commission (RPC & HK)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Director (Grade-2), Social Welfare Department (RPC)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the KPSC official website: https://kpsconline.karnataka.gov.in",
+      "Login using your existing User ID and Password (Applicant Login).",
+      "Click on the ‘Apply to Post’ tab to view active notifications.",
+      "Click on ‘Apply Post’ link for the Mains Examination notification.",
+      "The system will verify your eligibility based on the Preliminary Examination results.",
+      "Fill in all required details carefully. Note: Personal details from the Preliminary Examination application will be auto-populated and cannot be changed.",
+      "Upload a recent, clear photograph for Facial Authentication. The uploaded photograph will be matched against the live photograph captured at the Preliminary Examination Centre.",
+      "If facial verification is successful, proceed to the payment page.",
+      "If facial verification fails, up to 3 attempts are allowed. If all fail, the last photograph is sent for manual verification (TAT: 24 hours).",
+      "Upload all required documents clearly. If ‘Pursuing’ was selected in the Preliminary Examination application, upload the degree/convocation/provisional certificate or marksheet.",
+      "Indicate post preferences (order of preference) as per the notified posts in Annexure-A.",
+      "Pay the examination fee online via Net Banking / Debit Card / Credit Card / UPI by clicking ‘Pay Now’.",
+      "After successful payment, download the application receipt with QR Code. The process is complete only after receiving the receipt confirming: Application submitted, Payment done, Application is accepted.",
+      "Do not close/refresh/press back button during payment transaction.",
+      "Keep a photocopy of the submitted application for your records."
+    ]
   },
   {
     "id": "karnataka-csb-sspc-junior-research-fellow",
@@ -167,7 +340,7 @@
     "applyOnlineLink": "http://csb.gov.in/sites/default/files/2026-12/CSB%20NSSO_%20SSPC%20Mys_%20JRF.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-aiish-audiologist-grade-i-speech-language-pathologist-gr",
@@ -184,7 +357,7 @@
     "applyOnlineLink": "https://aiishmysore.in/storage/files/advt26.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-jncasr-project-associate",
@@ -201,7 +374,7 @@
     "applyOnlineLink": "https://www.jncasr.ac.in/sites/default/files/Join_Us/Opportunities/2026-12/CPMU%20EMR%2072.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-esic bengaluru-visiting-part-time-lecturer",
@@ -218,7 +391,7 @@
     "applyOnlineLink": "https://esic.gov.in/attachments/recruitmentfile/Rolling_advertisement_ENGAGEMENT_OF_VISITING_PART_TIME_LECTURERS_ON_HOURLY_BASIS_FOR_ESIC_COLLEGE_OF_NURSING_INDIRANAGAR_BENGALURU_ACADEMIC_YEAR_2026_27_1798450828.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-lic hfl-junior-assistant-revised-date-",
@@ -230,12 +403,136 @@
     "district": "State Level",
     "vacancies": "16",
     "lastDate": "04-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/lic-hfl-junior-assistant-recruitment-2026-27lic-hfl-recruitment-2026-apply-online-for-16-junior-assistant-posts/",
-    "notificationLink": "https://govtjobguru.in/jobs/lic-hfl-junior-assistant-recruitment-2026-27lic-hfl-recruitment-2026-apply-online-for-16-junior-assistant-posts/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/lic-hfl-junior-assistant-recruitment-2026-27lic-hfl-recruitment-2026-apply-online-for-16-junior-assistant-posts/",
+    "officialWebsite": "https://www.lichousing.com/",
+    "notificationLink": "https://cdn.lichousing.com/2026/12/Junior-Assistant-Recruitment-Notification-December-2027.pdf",
+    "applyOnlineLink": "https://online.lichousing.com/submit_resume_jr_assistant/index.php",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "23/12/2026"
+      },
+      {
+        "event": "Last Date to apply Online (Revised Date)",
+        "date": "04/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Junior Assistant - Rajahmundry (Andhra Pradesh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Sirsa (Haryana)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Tumakuru (Karnataka)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Amravati (Maharashtra)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Pune/Pimpri/Chinchwad (Maharashtra)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Jaipur (Rajasthan)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Gorakhpur (Uttar Pradesh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Jhansi (Uttar Pradesh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Mathura (Uttar Pradesh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Haldwani (Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Haridwar (Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Udham Singh Nagar (Uttarakhand)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Kolkata/Howrah/Chinsurah (West Bengal)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Assistant - Madurai (Tamil Nadu)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website www.lichousing.com.",
+      "Find the recruitment notification for Junior Assistant.",
+      "Register and fill in the online application form with accurate personal, educational, and other details.",
+      "Upload required documents as specified.",
+      "Submit the application form before the last date.",
+      "Keep a copy of the submitted application for future reference."
+    ]
   },
   {
     "id": "karnataka-icar-cpcri-project-assistant-palm-climber-",
@@ -252,7 +549,7 @@
     "applyOnlineLink": "https://cpcri.gov.in/filemgr/webfs/vacancy/Walk-in-intrerview_Project_Asst__Selection.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-iia-analysis-engineer-electronics-design-walk-in-",
@@ -269,7 +566,7 @@
     "applyOnlineLink": "https://www.iiap.res.in/iia_jobs/sites/default/files/DesignAnalysisEngineerElectronics.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-iisc-assistant-registrar",
@@ -286,7 +583,7 @@
     "applyOnlineLink": "https://www.iisc.ac.in/wp-content/uploads/2026/12/Advertisement-Kannada-1.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-iisc-assistant-librarian",
@@ -303,7 +600,7 @@
     "applyOnlineLink": "https://www.iisc.ac.in/wp-content/uploads/2026/12/Advertisement-Hindi.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-dlsa shivamogga-para-legal-volunteer",
@@ -315,12 +612,52 @@
     "district": "State Level",
     "vacancies": "150",
     "lastDate": "15-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/dlsa-shivamogga-para-legal-volunteer-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/dlsa-shivamogga-para-legal-volunteer-recruitment-2026-27/",
+    "officialWebsite": "https://shivamogga.dcourts.gov.in/",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec0321c5bba1dd6aed9ab48c2b34c1a0/uploads/2026/12/2026122691.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/dlsa-shivamogga-para-legal-volunteer-recruitment-2026-27/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "24/12/2026"
+      },
+      {
+        "event": "Last Date to Submit Application",
+        "date": "15/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Para Legal Volunteers (PLV) – District Legal Services Authority",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Para Legal Volunteers (PLV) – Taluk Legal Services Committees (each committee)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Obtain the prescribed application form free of cost from the District Legal Services Authority office, Shivamogga or from the respective Taluk Legal Services Committee offices.",
+      "Fill in the application form with all required details including name, father’s/mother’s name, age, sex, address, telephone/mobile number, email, qualification, computer knowledge, category, caste, and languages known.",
+      "Attach a passport size photograph to the application form.",
+      "Attach a copy of the caste certificate if belonging to SC/ST category.",
+      "Submit the completed application form in person to the District Legal Services Authority, Shivamogga or to the concerned Taluk Legal Services Committee (Bhadravathi/Sagar/Sorab/Shikaripura/Thirthahalli/Hosanagara) on or before 15.01.2027 by 05:00 PM.",
+      "Late applications will not be considered."
+    ]
   },
   {
     "id": "karnataka-nlsiu-student-welfare-officer",
@@ -337,7 +674,7 @@
     "applyOnlineLink": "https://www.nls.ac.in/news-events/call-for-applications-student-welfare-officer-1-vacancy/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-gttc-assistant-manager-principal-pg",
@@ -354,7 +691,7 @@
     "applyOnlineLink": "https://gttc.karnataka.gov.in/uploads/GTTC_NOTIFICATION_PRC_BL_DR_24-12-2026_1798098545.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-gttc-assistant-manager",
@@ -371,7 +708,7 @@
     "applyOnlineLink": "https://gttc.karnataka.gov.in/uploads/GTTC_NOTIFICATION_KK_DR_24-12-2026_1798098409.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-belagavi district court-stenographer-grade-iii",
@@ -388,7 +725,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec01a74c3bae3e13616104c1b25f9da1/uploads/2026/12/2026122299.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-belagavi district court-process-server",
@@ -405,7 +742,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec01a74c3bae3e13616104c1b25f9da1/uploads/2026/12/2026122250.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-belagavi district court-typist-copyist",
@@ -422,7 +759,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec01a74c3bae3e13616104c1b25f9da1/uploads/2026/12/2026122232.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-belagavi district court-typist-peon-amp-more",
@@ -439,7 +776,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec01a74c3bae3e13616104c1b25f9da1/uploads/2026/12/2026122299.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-echs-driver-deo-clerk-amp-more",
@@ -456,7 +793,7 @@
     "applyOnlineLink": "https://www.echs.gov.in/assets/advertisement/Stn%20Hq%20karwar_removed.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-canara bank-chief-digital-officer-internal-ombudsman",
@@ -473,7 +810,7 @@
     "applyOnlineLink": "https://www.canarabank.bank.in/documents/d/guest/io-web-publication-22-12-2026",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-bel-trainee-engineer-i",
@@ -485,12 +822,57 @@
     "district": "State Level",
     "vacancies": "25",
     "lastDate": "06-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/bel-trainee-engineer-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/bel-trainee-engineer-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/bel-trainee-engineer-recruitment-2026-27/",
+    "officialWebsite": "https://bel-india.in",
+    "notificationLink": "https://bel-india.in/wp-content/uploads/2026/12/WEB_Advt_CBIC_25Posts_Final1.pdf",
+    "applyOnlineLink": "https://jobapply.in/bel2026BNGHLSSCBPE/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Trainee Engineer-I (UR/OBC/EWS)",
+        "fee": "Rs. 150/- + 18% GST"
+      },
+      {
+        "category": "SC/ST/PwBD",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Commencement of Online Registration",
+        "date": "23/12/2026"
+      },
+      {
+        "event": "Last Date for Online Registration & Submission of Application",
+        "date": "06/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Trainee Engineer-I (North East States)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Trainee Engineer-I (Rest of India)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official BEL website at https://bel-india.in and click the relevant link against the advertisement.",
+      "Pay the application fee through SBI Collect (online mode) using the provided SBI link. Note the SBI Collect Reference Number after payment.",
+      "Fill in all necessary fields in the online application form accurately, including the SBI Collect Reference Number.",
+      "Verify all information before submission as changes are not permitted after submission.",
+      "Click ‘Submit’ to submit the application form. A filled-in copy will be sent to your registered email ID.",
+      "Print the filled-in application form and carry it along with 2 recent passport size colour photographs and all relevant documents to the selection centre on the day of selection (to be intimated later via registered email).",
+      "Attach all required documents: 10th marks card (proof of DOB), educational certificates, degree certificate, semester/consolidated mark sheets, caste/community/disability/income certificates (if applicable), experience certificates, NOC (if working in PSU/Govt.), Intimation Letter (if currently working in BEL), and SBI fee payment receipt."
+    ]
   },
   {
     "id": "karnataka-dlsa tumakuru-para-legal-volunteers-plvs-",
@@ -507,7 +889,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec033083202a936b7d0ef8b680d7ae73/uploads/2026/12/2026122369.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-nmpa-deputy-chief-vigilance-officer",
@@ -524,7 +906,7 @@
     "applyOnlineLink": "https://newmangaloreport.gov.in/index.php/sites/default/files/2026-12/Dy%20CVO%20Notification%2023122026.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-kuvempu university-female-doctor",
@@ -541,7 +923,7 @@
     "applyOnlineLink": "http://www.kuvempu.ac.in/web_notification/Notifi/notification/Notification%20Doctor.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-karnataka rdpr-various-posts",
@@ -558,7 +940,7 @@
     "applyOnlineLink": "https://rdpr.karnataka.gov.in/uploads/3_OAA_1798011327.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-dia-rcoe-it-technician",
@@ -575,7 +957,7 @@
     "applyOnlineLink": "https://www.iisc.ac.in/wp-content/uploads/2026/12/IT_Technician_Recruitment_Advertisement.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-district ayush office, ballari-community-health-officer",
@@ -592,7 +974,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s37c590f01490190db0ed02a5070e20f01/uploads/2026/12/17979378912508.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-icar-nbair-young-professional-i",
@@ -609,7 +991,7 @@
     "applyOnlineLink": "https://nbair.res.in/sites/default/files/2026-12/yp-1%20interview_4-1-27.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-zilla panchayath dakshina kannada-information-centre-supervisor-of-gram-panchayat-li",
@@ -626,7 +1008,7 @@
     "applyOnlineLink": "https://zpdk.karnataka.gov.in/36/notification/en",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-dkzp-information-center-supervisor-of-gram-panchayat-li",
@@ -643,7 +1025,7 @@
     "applyOnlineLink": "https://zpdk.karnataka.gov.in/uploads/%E0%B2%97%E0%B3%8D%E0%B2%B0%E0%B2%82%E0%B2%A5%E0%B2%BE%E0%B2%B2%E0%B2%AF%20%E0%B2%A8%E0%B3%87%E0%B2%AE%E0%B2%95%E0%B2%BE%E0%B2%A4%E0%B2%BF__1797934769.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-kea-junior-engineer-electrical-",
@@ -660,7 +1042,7 @@
     "applyOnlineLink": "https://cetonline.karnataka.gov.in/keawebentry456/jeelerpc2026/rpc22122026kannada.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-iit dharwad-junior-research-fellow-jrf-srf",
@@ -677,7 +1059,7 @@
     "applyOnlineLink": "https://www.iitdh.ac.in/sites/default/files/2026-12/image.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-kea-english-language-teacher-general-kannada-teacher-a",
@@ -694,7 +1076,7 @@
     "applyOnlineLink": "https://cetonline.karnataka.gov.in/keawebentry456/stwdrstrkk2026/20261220203932_KKkannada.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-ippb-assistant-manager-scale-i-junior-associate",
@@ -706,12 +1088,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "karnataka-chikkaballapur district court-typist-peon-amp-more",
@@ -723,12 +1150,91 @@
     "district": "State Level",
     "vacancies": "45",
     "lastDate": "19-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/chikkaballapur-district-court-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/chikkaballapur-district-court-recruitment-2026-27/",
+    "officialWebsite": "https://chikkaballapur.dcourts.gov.in",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec01e4a93f0332b2519177ed55741ea4/uploads/2026/12/2026121914.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/chikkaballapur-district-court-recruitment-2026-27/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General Category",
+        "fee": "Rs. 300"
+      },
+      {
+        "category": "Category-1, Category-2A, 2B, 3A, 3B, Scheduled Caste / Scheduled Tribe",
+        "fee": "Rs. 150"
+      },
+      {
+        "category": "Persons with Disabilities",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "09/12/2026"
+      },
+      {
+        "event": "Online Application Starts",
+        "date": "19/12/2026"
+      },
+      {
+        "event": "Last Date to Apply Online",
+        "date": "19/01/2027"
+      },
+      {
+        "event": "Last Date for Fee Payment",
+        "date": "22/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Stenographer Grade III",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Typist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Typist-Copyist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Process Server",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Peon",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Open the official recruitment link at https://chikkaballapur.dcourts.gov.in/online-recruitment/ and register or submit the application by 11:59 PM on 19 January 2027.",
+      "Submit one application for all categories and state in it the reservations you claim.",
+      "Enter a valid mobile number and email ID – both are mandatory.",
+      "Upload a recent colour photograph (5 cm height x 3.6 cm width, 50 kb, JPG format, white background, not signed on).",
+      "Upload your signature in black ballpoint pen on white paper (2.5 cm height x 7.5 cm width, 26 kb, JPG format).",
+      "Upload a clear scan of the SSLC (or equivalent) marks card issued by the Karnataka Secondary Education Examination Board in PDF format.",
+      "Fill in all required details accurately and pay the prescribed application fee through the court website via State Bank of India’s State Bank Collect (e-Payment, net banking, credit card, debit card, or UPI ID) by 22 January 2027.",
+      "Download the filled application and the fee payment copy, retain them until the recruitment process ends, and produce them at the qualifying test/interview."
+    ]
   },
   {
     "id": "karnataka-jncasr-summer-research-fellow",
@@ -745,7 +1251,7 @@
     "applyOnlineLink": "https://www.gmuniversity.ac.in/images/documents/doc_1797661874.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-udupi zilla panchayat-cleaner-clerk-cum-data-entry-operator-amp-more",
@@ -757,12 +1263,70 @@
     "district": "State Level",
     "vacancies": "194",
     "lastDate": "08-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/udupi-zilla-panchayat-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/udupi-zilla-panchayat-recruitment-2026/",
+    "officialWebsite": "https://udupi.nic.in",
+    "notificationLink": "https://drive.google.com/file/d/1NUDzFQWDbY4j78pjKs-OJAPFu1a5tu2v/view?pli=1",
     "applyOnlineLink": "https://govtjobguru.in/jobs/udupi-zilla-panchayat-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "Fee",
+        "fee": "Not Mentioned"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "16/12/2026"
+      },
+      {
+        "event": "Start Date for Submitting Applications",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date to Apply",
+        "date": "08/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Bill Collector (Karavasuligara)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Clerk cum Data Entry Operator",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Water Operator (Pump Operator)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Cleaner (Swachhata Kelasagara)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Read the instructions and eligibility conditions in the official notification carefully before filling in the application.",
+      "Find the Gram Panchayat where you reside and the post vacant there in Section 3 of the notice.",
+      "Obtain the residence certificate from the concerned Tahsildar by the last date for applications.",
+      "Fill in the application form as per the prescribed format.",
+      "Attach required documents: Residence certificate from Tahsildar, Pass certificate of PUC or SSLC (or equivalent), and Computer training certificate (3 months for Bill Collector; 6 months for Clerk cum Data Entry Operator).",
+      "Submit the filled application to the concerned Gram Panchayat office in person or by post between 21 December 2026 and 08 January 2027."
+    ]
   },
   {
     "id": "karnataka-kea-assistant-agriculture-officer-agriculture-officer",
@@ -774,12 +1338,99 @@
     "district": "State Level",
     "vacancies": "1082",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kea-rpc-ao-aao-recruitment-2026kea-recruitment-2026-apply-online-for-1082-agriculture-officer-assistant-posts/",
-    "notificationLink": "https://govtjobguru.in/jobs/kea-rpc-ao-aao-recruitment-2026kea-recruitment-2026-apply-online-for-1082-agriculture-officer-assistant-posts/",
+    "officialWebsite": "https://cetonline.karnataka.gov.in/kea/",
+    "notificationLink": "https://cetonline.karnataka.gov.in/keawebentry456/agrirpc2026/RPCNotificatioAOAAO17122026kannada.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/kea-rpc-ao-aao-recruitment-2026kea-recruitment-2026-apply-online-for-1082-agriculture-officer-assistant-posts/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General Merit and other categories (Category 2A / 2B / 3A / 3B)",
+        "fee": "Rs. 750/- (Rs. 500 application fee + Rs. 250 processing fee)"
+      },
+      {
+        "category": "SC / ST / Category-1 / Ex-serviceman / Third gender",
+        "fee": "Rs. 500/- (Rs. 250 application fee + Rs. 250 processing fee)"
+      },
+      {
+        "category": "Persons with disabilities (more than 40% disability)",
+        "fee": "Rs. 250/- (processing fee only)"
+      },
+      {
+        "category": "Each additional post of the same exam and syllabus",
+        "fee": "Rs. 100/- per additional post"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Revised Notification Date",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Last Date for Online Application",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Last Date for Fee Payment",
+        "date": "01/01/2027"
+      },
+      {
+        "event": "Paper-1 Exam Date",
+        "date": "24/01/2027"
+      },
+      {
+        "event": "Paper-2 Exam Date",
+        "date": "24/01/2027"
+      },
+      {
+        "event": "Kannada Language Test Date",
+        "date": "25/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Agriculture Officer (85%)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Agriculture Officer (15%)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Agriculture Officer (85%)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Agriculture Officer (15%)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Open the KEA website https://cetonline.karnataka.gov.in/kea/ and select the link given for this recruitment.",
+      "Fill in the online application. Candidates for both 85% posts, or both 15% posts, use one application and select the posts.",
+      "Enter the correct RD number of each reservation certificate claimed.",
+      "Upload a recent photograph (JPEG, white background, 50KB to 200KB) and signature (JPEG).",
+      "Pay the fee online by 01.01.2027.",
+      "Keep a copy of the submitted application.",
+      "Note: No change or correction is allowed in any detail after the application is submitted."
+    ]
   },
   {
     "id": "karnataka-kea-assistant-agriculture-officer-agriculture-officer",
@@ -791,12 +1442,95 @@
     "district": "State Level",
     "vacancies": "304",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/kea-kk-ao-aao-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/kea-kk-ao-aao-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/kea-kk-ao-aao-recruitment-2026/",
+    "officialWebsite": "https://cetonline.karnataka.gov.in/kea/",
+    "notificationLink": "https://cetonline.karnataka.gov.in/keawebentry456/agrikk2026/KKNotificatioAOAAO17122026kannada.pdf",
+    "applyOnlineLink": "https://cetonline.karnataka.gov.in/kea/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General Merit and other categories (Category-2A / 2B / 3A / 3B)",
+        "fee": "Rs. 750 (Rs. 500 application fee + Rs. 250 processing fee)"
+      },
+      {
+        "category": "SC / ST / Category-1 / Ex-servicemen / Third gender",
+        "fee": "Rs. 500 (Rs. 250 application fee + Rs. 250 processing fee)"
+      },
+      {
+        "category": "Persons with disabilities",
+        "fee": "Rs. 250 (processing fee only)"
+      },
+      {
+        "category": "Each additional post of the same examination and syllabus",
+        "fee": "Rs. 100"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Revised Notification Date",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Online Application Last Date",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Last Date for Fee Payment",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Paper-1 and Paper-2 Examination",
+        "date": "23/01/2027"
+      },
+      {
+        "event": "Kannada Language Test",
+        "date": "25/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Agriculture Officer (85% share)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Agriculture Officer (15% share)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Agriculture Officer (85% share)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Agriculture Officer (15% share)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Open the KEA website https://cetonline.karnataka.gov.in/kea/ and select the recruitment link.",
+      "Fill in the online application; one application covers the 85% and 15% posts of both cadres.",
+      "Enter the correct RD number of each reservation certificate claimed.",
+      "Upload a recent JPEG photograph with white background (50KB to 200KB) and a JPEG signature.",
+      "Pay the fee online only, by 01-01-2027.",
+      "Keep a copy of the submitted application; no change is allowed after submission.",
+      "Apply on or before 31 December 2026."
+    ]
   },
   {
     "id": "karnataka-raichur university-guest-lecturer",
@@ -808,12 +1542,237 @@
     "district": "State Level",
     "vacancies": "76",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/raichur-university-guest-lecturer-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/raichur-university-guest-lecturer-recruitment-2026/",
+    "officialWebsite": "https://raichuruniversity.ac.in",
+    "notificationLink": "https://raichuruniversity.ac.in/wp-content/uploads/2026/12/Guest-Lecture-2026-27-2027-28.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/raichur-university-guest-lecturer-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "SC/ST/Category-1 Candidates",
+        "fee": "Rs. 750"
+      },
+      {
+        "category": "General & Other Candidates",
+        "fee": "Rs. 1500"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Application Start Date",
+        "date": "16/12/2026"
+      },
+      {
+        "event": "Last Date to Apply",
+        "date": "31/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Kannada (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "English (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Economics (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Economics (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "History (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "History (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Political Science (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sociology (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sociology (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Social Work (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Social Work (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Women's Studies (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Journalism & Mass Communication (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Journalism & Mass Communication (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Library & Information Science (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Chemistry (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Chemistry (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Computer Science (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Computer Science (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Mathematics (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physics (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Physics (Part-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Botany (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Zoology (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Microbiology (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Commerce (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Urdu (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sports Department (Full-Time)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Download the prescribed application form from the university official website: https://raichuruniversity.ac.in",
+      "Fill in the application form completely.",
+      "Attach self-attested copies of caste certificate and all relevant documents.",
+      "Pay the application fee via the online payment link on the university website or by depositing in the State Bank of India account No: 39874172159 (IFSC Code: SBIN0064955) and attach the receipt copy.",
+      "Submit the filled application along with fee receipt and documents to the Heads of concerned Departments, Adikavi Maharshi Valmiki University, Krishna Tunga Campus, Mantralaya Road, Yaragera 584133, Raichur, Karnataka in person or by registered post (courier service not accepted) on or before 31.12.2026."
+    ]
   },
   {
     "id": "karnataka-district urban development cell, dakshina kannada-poura-karmika",
@@ -825,12 +1784,50 @@
     "district": "State Level",
     "vacancies": "71",
     "lastDate": "15-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/district-urban-development-cell-dakshina-kannada-recruitment-2026-apply-offline-for-71-poura-karmika-posts/",
-    "notificationLink": "https://govtjobguru.in/jobs/district-urban-development-cell-dakshina-kannada-recruitment-2026-apply-offline-for-71-poura-karmika-posts/",
+    "officialWebsite": "http://ullalcity.mrc.gov.in",
+    "notificationLink": "http://ullalcity.mrc.gov.in/sites/ullalcity.mrc.gov.in/files/direct%20payment%20recruitment%20notification.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/district-urban-development-cell-dakshina-kannada-recruitment-2026-apply-offline-for-71-poura-karmika-posts/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "11/12/2026"
+      },
+      {
+        "event": "Application Form Available From",
+        "date": "15/12/2026"
+      },
+      {
+        "event": "Last Date to Submit Application",
+        "date": "15/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Pourakarmika (Sanitation Worker) - Ullal Town Municipal Council",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pourakarmika (Sanitation Worker) - Puttur Town Municipal Council",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Application forms can be obtained from the District Urban Development Cell, Office of the Deputy Commissioner, Dakshina Kannada District, Mangaluru and from the concerned Urban Local Bodies (Puttur and Ullal Town Municipal Councils) from 15.12.2026.",
+      "Fill in the application form completely with all required details.",
+      "Attach all relevant documents including ESI/PF/salary payment bank passbook or attendance records as proof of prior work experience.",
+      "Submit the filled application along with documents to the District Urban Development Cell, Dakshina Kannada District, Mangaluru or to Puttur and Ullal Town Municipal Councils on or before 15.01.2027 by 5:00 PM.",
+      "Applications submitted after the deadline will not be considered."
+    ]
   },
   {
     "id": "karnataka-debel-junior-research-fellow",
@@ -847,7 +1844,7 @@
     "applyOnlineLink": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtDEBEL17122026.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-mandya district court-typist-copyist-peon-amp-more",
@@ -859,12 +1856,90 @@
     "district": "State Level",
     "vacancies": "102",
     "lastDate": "20-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/mandya-district-court-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/mandya-district-court-recruitment-2026/",
+    "officialWebsite": "https://mandya.dcourts.gov.in/online-recruitment/",
+    "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec02731309c4bb223491a9f67eac5214/uploads/2026/12/2026121771.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/mandya-district-court-recruitment-2026/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General Merit",
+        "fee": "Rs. 400/-"
+      },
+      {
+        "category": "Category 2A, Category 2B, Category 3A, Category 3B",
+        "fee": "Rs. 200/-"
+      },
+      {
+        "category": "Scheduled Caste, Scheduled Tribe, Category-1 and Persons with Disabilities",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "15/12/2026"
+      },
+      {
+        "event": "Online Application Start",
+        "date": "17/12/2026"
+      },
+      {
+        "event": "Last Date to Apply Online",
+        "date": "20/01/2027"
+      },
+      {
+        "event": "Last Date for Fee Payment",
+        "date": "21/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Stenographer Grade-III",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Data Entry Assistant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Typist-Copyist",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Process-Server",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Peon",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Open the link given on the court website mandya.dcourts.gov.in/online-recruitment/.",
+      "Fill in all the details asked for in the online application; submit only one application and claim all your reservations in it.",
+      "Give an active mobile number and e-mail ID; the authority is not responsible if an SMS or e-mail does not reach you because of a technical fault.",
+      "Upload a recent colour photograph, 5 cm high x 3.6 cm wide, up to 50 kb, in .jpg format, with a white background; do not sign on the photograph.",
+      "Sign with a black ballpoint pen on white paper and upload the signature, 2.5 cm high x 7.5 cm wide, up to 25 kb, in .jpg format.",
+      "Pay the fee online through State Bank of India (net banking, credit card, debit card or UPI ID) by 21 January 2027, 11.59 PM.",
+      "Download the copy of the application and fee, keep it until the recruitment process ends and produce it at the qualifying test or interview."
+    ]
   },
   {
     "id": "karnataka-kptcl-junior-powerman-junior-station-attendant",
@@ -876,12 +1951,72 @@
     "district": "State Level",
     "vacancies": "1375",
     "lastDate": "31-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/kptcl-junior-powerman-recruitment-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/kptcl-junior-powerman-recruitment-2027/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/kptcl-junior-powerman-recruitment-2027/",
+    "officialWebsite": "https://kptcl.karnataka.gov.in",
+    "notificationLink": "https://kptcl.karnataka.gov.in/uploads/media_to_upload1797337434.pdf",
+    "applyOnlineLink": "https://kptcl.karnataka.gov.in/nemaka/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General Merit, Category 1, 2A, 2B, 3A and 3B",
+        "fee": "Rs. 590/- (Including GST)"
+      },
+      {
+        "category": "SC/ST Candidates",
+        "fee": "Rs. 354/- (Including GST)"
+      },
+      {
+        "category": "Persons with Disabilities",
+        "fee": "Nil"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Release Date",
+        "date": "15/12/2026"
+      },
+      {
+        "event": "Starting Date for Apply Online",
+        "date": "01/01/2027"
+      },
+      {
+        "event": "Last Date for Apply Online",
+        "date": "31/01/2027"
+      },
+      {
+        "event": "Last Date for Payment of Application Fee",
+        "date": "01/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Junior Station Attendant",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Powerman",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official KPTCL website at kptcl.karnataka.gov.in or the respective ESCOM website.",
+      "Open the Recruitment section.",
+      "Select the Junior Station Attendant or Junior Powerman recruitment notification.",
+      "Read the official notification and check the eligibility criteria.",
+      "Open the online application link once activated.",
+      "Enter the required personal, educational and reservation details using your own Aadhaar details.",
+      "Upload your photograph, signature and other documents as instructed.",
+      "Verify all the entered details and submit the application form.",
+      "Pay the applicable application fee online via UPI, Credit Card, Debit Card or Internet Banking.",
+      "Download and retain a printed copy of the completed application for future reference."
+    ]
   },
   {
     "id": "karnataka-nccs-research-associate",
@@ -898,7 +2033,7 @@
     "applyOnlineLink": "https://www.dot.gov.in/static/uploads/2026/12/ae87dd69baf32df1b17fa552b233fc69.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-aps belagavi-school-bus-driver",
@@ -915,7 +2050,7 @@
     "applyOnlineLink": "https://apsbelagavi.in/storage/uploads/home/marquees/files/marquees_6b20c1a78a3f95.43172474.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-nmpa-pilot",
@@ -932,7 +2067,7 @@
     "applyOnlineLink": "https://newmangaloreport.gov.in/sites/default/files/2026-12/Notification%20of%20Pilot%2014122026%20%281%29.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-uidai-director-technology-",
@@ -949,7 +2084,7 @@
     "applyOnlineLink": "https://career.uidai.gov.in/en/opportunities/director-technology--19961",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-raichur district court-typist-peon-amp-more",
@@ -966,7 +2101,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec0103bfc1d4783966c69cc6aef8247e/uploads/2026/12/2026121078.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-raichur district court-typist-peon-amp-more",
@@ -983,7 +2118,7 @@
     "applyOnlineLink": "https://cdnbbsr.s3waas.gov.in/s3ec0103bfc1d4783966c69cc6aef8247e/uploads/2026/12/2026121042.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-iisc-executive-level-officer-level",
@@ -1000,7 +2135,7 @@
     "applyOnlineLink": "https://odaa.iisc.ac.in/jobs-at-odaa/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-rri-various-posts",
@@ -1017,7 +2152,7 @@
     "applyOnlineLink": "https://www.rri.res.in/sites/default/files/other-openings/Advt_27_2026.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-nccs-junior-engineer-telecom-junior-telecom-officer",
@@ -1034,7 +2169,7 @@
     "applyOnlineLink": "https://nccs.gov.in/public/latest_updates/Engagement%20of%20JTO%20JE(T)%20%20employees%20on%20contract%20basis%20(02-12-2026)%20(1)_11zon.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-kshrc-court-officer",
@@ -1051,7 +2186,7 @@
     "applyOnlineLink": "https://kshrc.karnataka.gov.in/uploads/Kannanda_Notification_0001_4_1796195788.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-cabs drdo-junior-research-fellow",
@@ -1068,7 +2203,7 @@
     "applyOnlineLink": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCABS_JRF27112026.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-cmru-post-doctoral-fellow",
@@ -1085,7 +2220,7 @@
     "applyOnlineLink": "https://cmr.edu.in/blog/cmr-university-opens-applications-for-post-doctoral-fellowship/",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "karnataka-bhel-sr-medical-officer-specialist-general-duty-medical",
@@ -1097,12 +2232,105 @@
     "district": "State Level",
     "vacancies": "33",
     "lastDate": "31-12-26",
-    "officialWebsite": "https://govtjobguru.in/jobs/bhel-gdom-sr-medical-officer-recruitment-2026/",
-    "notificationLink": "https://govtjobguru.in/jobs/bhel-gdom-sr-medical-officer-recruitment-2026/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/bhel-gdom-sr-medical-officer-recruitment-2026/",
+    "officialWebsite": "https://bpl.bhel.com/bplweb_new/careers/index1.html",
+    "notificationLink": "https://bpl.bhel.com/bplweb_new/careers/recruitment/Advertisement_Revised.pdf",
+    "applyOnlineLink": "https://bpl.bhel.com/bplweb_new/careers/recruitment/recruitment.html",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General/OBC/EWS",
+        "fee": "Rs. 472/- (Rs. 400/- + 18% GST)"
+      },
+      {
+        "category": "SC/ST/PwD/Ex-Servicemen",
+        "fee": "Nil (Exempted)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Opening of Online Submission of Application",
+        "date": "01/12/2026"
+      },
+      {
+        "event": "Closing of Online Submission of Application",
+        "date": "31/12/2026"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "General Duty Medical Officer (GDMO) - E1 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - Medicine/Physician - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - Orthopedician - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - Pediatrician - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - General Surgery - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - Radiologist - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - Obst. and Gynae. - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - Ophthalmologist - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sr. Medical Officer (Specialist) - Anaesthetist - E2 Grade",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official BHEL careers website at https://careers.bhel.in and fill up the Online Application Form with all required details (Personal details, Education Qualification details, etc.).",
+      "Click on the SUBMIT button after completing the form. An APPLICATION NUMBER will be generated upon successful submission.",
+      "Upload all applicable scanned documents including Photograph (max 500KB, .jpg), Signature (max 250KB, .jpg), Date of Birth proof, Caste Certificate (if applicable), Medical Certificate (PwD), Discharge Certificate (Ex-Servicemen), Domicile Certificate (J&amp;K), e-Receipt of SBI Collect payment, MBBS Degree Certificate, PG Degree Certificate (for Sr. Medical Officer), Medical Council Registration Certificate, and Experience Certificates.",
+      "Pay the non-refundable processing fee of Rs. 400/- + GST (18%) = Rs. 472/- online through SBI Collect (search: ‘Bharat Heavy Electricals Limited Bhopal’, Payment Category: ‘Deposit of Security Deposit (SD)’). SC/ST, PwD, and Ex-Servicemen candidates are exempted from fee.",
+      "Note down the SBI Collect Reference Number (UTR Number) and upload the PDF copy of the e-Receipt to complete the submission process.",
+      "Candidates presently employed with Govt. Deptt., PSUs and Autonomous Bodies must apply through proper channel and produce a ‘No Objection Certificate’ at the time of interview."
+    ]
   },
   {
     "id": "karnataka-rri-assistant-administrative-officer-i",
@@ -1119,6 +2347,6 @@
     "applyOnlineLink": "https://www.rri.res.in/sites/default/files/other-openings/Advt_25_2026.pdf",
     "state": "Karnataka",
     "stateCode": "karnataka",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   }
 ]

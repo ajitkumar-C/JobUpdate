@@ -14,7 +14,7 @@
     "applyOnlineLink": "https://nitm.ac.in/news_details.php?p=1861",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "megha-neepco-graduate-apprentice-technician-apprentice-trade-ap",
@@ -26,12 +26,69 @@
     "district": "State Level",
     "vacancies": "140",
     "lastDate": "02-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/neepco-apprentice-recruitment-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/neepco-apprentice-recruitment-2027/",
+    "officialWebsite": "https://www.neepco.co.in",
+    "notificationLink": "https://neepco.co.in/neepco/sites/default/files/2026-12/appadvtneepcotm02_241226_0.pdf",
     "applyOnlineLink": "https://govtjobguru.in/jobs/neepco-apprentice-recruitment-2027/",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "All Categories",
+        "fee": "No Application Fee"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Advertisement Date",
+        "date": "24/12/2026"
+      },
+      {
+        "event": "Closing of Online Application (NATS/NAPS Portal)",
+        "date": "02/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Graduate Apprentice (BE/B.Tech or equivalent Degree in Engineering or Technology)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technician Apprentice (Diploma in Engineering or Technology)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Graduate Apprentice - General Streams (BA, B.Sc, B.Com)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Trade Apprentice (Electrician, Lineman, Plumber, Fitter)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "For Graduate Engineering, Diploma Engineering, Non-Engineering: Candidates must apply online at National Apprenticeship Training Scheme (NATS 2.0) at https://nats.education.gov.in/",
+      "Register/enroll at NATS 2.0 portal and obtain a valid enrolment ID.",
+      "After successful registration, log in using the registered ID and Password at NATS 2.0 Portal.",
+      "In the Dashboard, search for “NEEPCO” and locate the Advertisement ID as specified in the official advertisement.",
+      "Click Apply against the relevant Establishment of NEEPCO and select the desired stream.",
+      "For ITI Trade Apprentices (Electrician, Lineman, Plumber, Fitter): Candidates must apply online at National Apprenticeship Promotion Scheme (NAPS) at www.apprenticeshipindia.gov.in",
+      "Register at NAPS portal, log in using registered ID and password, search for NEEPCO Opportunity Code, and apply for the trade of choice.",
+      "No Application Fee is applicable.",
+      "Candidates must upload valid academic documents, age proof, caste/PwD certificate as applicable."
+    ]
   },
   {
     "id": "megha-neigrihms-project-technical-support-project-research-scienti",
@@ -48,7 +105,7 @@
     "applyOnlineLink": "https://neigrihms.gov.in/Latest%20News/Other/2026/Recruitment%20of%20project%20staff%20(on%20Contractual%20Basis)%20under%20ICMR%20Project%20Walk-in%20interview%20to%20be%20held%20on%205th%20January%202027%20at%20NEIGRIHMS%20Shillong.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "megha-ri bhoi district-lady-supervisor-stenographer-grade-iii-amp-more",
@@ -60,12 +117,239 @@
     "district": "State Level",
     "vacancies": "114",
     "lastDate": "31-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ri-bhoi-district-recruitment-2027/",
-    "notificationLink": "https://govtjobguru.in/jobs/ri-bhoi-district-recruitment-2027/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ri-bhoi-district-recruitment-2027/",
+    "officialWebsite": "http://ribhoi.gov.in",
+    "notificationLink": "https://cdn.s3waas.gov.in/s3fe8c15fed5f808006ce95eddb7366e35/uploads/2026/12/17979203403223.pdf",
+    "applyOnlineLink": "https://rpa.meghalaya.gov/rpaonline/",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General/UR",
+        "fee": "Rs. 100/-"
+      },
+      {
+        "category": "ST/SC",
+        "fee": "Rs. 50/-"
+      },
+      {
+        "category": "PWD",
+        "fee": "Exempted"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Notification Date",
+        "date": "16/12/2026"
+      },
+      {
+        "event": "Online Application Start Date",
+        "date": "22/12/2026"
+      },
+      {
+        "event": "Online Application Last Date",
+        "date": "31/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Stenographer Grade-III (Administrative Officer, Meghalaya Police Academy, Umran)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Lady Supervisor (Director of Social Welfare, Meghalaya, Shillong)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Technical Assistant (Manager, Regional Poultry Breeding Farm, Kyrdem Kulai)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Receptionist (Medical Superintendent, Civil Hospital, Nongpoh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Enforcement Inspector (Deputy Commissioner, Nongpoh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Lower Division Assistant (Deputy Commissioner, Nongpoh; Director Social Welfare, Shillong; Deputy Labour Commissioner, Nongpoh; District Medical & Health Officer, Nongpoh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Gram Sevak (Deputy Commissioner, Nongpoh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Craft Instructor (Inspector General of Prison & Correctional Services, Shillong)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Carpentry Instructor (Inspector General of Prison & Correctional Services, Shillong)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Instructor (Deputy Labour Commissioner, Nongpoh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Weaving Demonstrator (District Handloom Officer, Nongpoh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Sericulture Demonstrator (District Sericulture Officer)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Store Keeper (EE, PHE Umsning)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Data Entry Operator (Deputy Labour Commissioner)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Mechanic (EE PHE, Nongpoh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Mechanic (EE, PHE, Umsning & EE, PHE, Nongpoh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Electrician (Medical Superintendent, Civil Hospital, Nongpoh)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Plumber (EE, PHE Nongpoh Division)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Enforcement Checker (Deputy Commissioner)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Typist (Commanding Officer, District Training Center, Home Guards)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Mandal (Deputy Commissioner)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Pump Operator (EE, PHE Nongpoh Division)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Bus Driver (Jt. Director Soil & Water Conservation CTI, Byrnihat)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Truck Driver (Jt. Director Soil & Water Conservation CTI, Byrnihat)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Driver (Sr. AH & Vety Officer, Zonal Feed Mill, Bhoi Umsning; Superintendent of Fisheries; EE, Water Resource, Ri Bhoi Division; District Medical & Health Officer)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Lab Attendant (Assistant Director Feed Analytical Laboratory, Kyrdem Kulai)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Combined Grade-IV (Deputy Commissioner; Manager Central Hatchery Cum Poultry Farm, Bhoi Umsning; Sr. Inspector Legal Metrology; District Transport Officer; District Medical & Health Officer; Superintendent of Fisheries; District Sericulture Officer; District Handloom Officer)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official website at http://ribhoi.gov.in or apply at https://rpa.meghalaya.gov/rpaonline/",
+      "Check and update your profile before applying.",
+      "Fill in the online application form carefully with correct details. Mandatory fields are marked with * (asterisk).",
+      "Pay the application fee of Rs. 100/- (Rs. 50/- for ST/SC) via Internet Banking, Card Payment, or Cash at any SBI Branch.",
+      "Submit the application before 17:00 hrs on 31st January, 2027.",
+      "For any issues, contact the DSC branch directly or email ribhoi.dsc@gmail.com"
+    ]
   },
   {
     "id": "megha-cau (imphal)-part-time-medical-officer",
@@ -82,7 +366,7 @@
     "applyOnlineLink": "https://cau.ac.in/wp-content/uploads/2026/12/VMO-advertisment.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "megha-ippb-assistant-manager-scale-i-junior-associate",
@@ -94,12 +378,57 @@
     "district": "State Level",
     "vacancies": "285",
     "lastDate": "10-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/ippb-recruitment-2026-27/",
+    "officialWebsite": "https://ippbonline.bank.in",
+    "notificationLink": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "applyOnlineLink": "https://ibpsreg.ibps.in/ippblmay26/",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "All Candidates",
+        "fee": "₹750 (inclusive of intimation charges)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Start Date for Online Application",
+        "date": "21/12/2026"
+      },
+      {
+        "event": "Last Date for Final Submission of Online Application with Fee",
+        "date": "10/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Manager (Scale-I)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Associate (No Scale)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the Bank’s website at https://ippbonline.bank.in/web/ippb/currentopenings and click on the option “APPLY ONLINE”.",
+      "Choose the tab “Click here for New Registration” and enter Name, Contact details and Email-id. A Provisional Registration Number and Password will be generated.",
+      "Fill in the application form. You can save data using “SAVE AND NEXT” tab if unable to complete in one go.",
+      "Upload scanned photograph (4.5cm x 3.5cm), signature (black ink), left thumb impression, and hand-written declaration as per specifications.",
+      "Click on the Preview Tab to preview and verify the entire application form before completing registration.",
+      "Click on ‘COMPLETE REGISTRATION’ after verifying all details.",
+      "Click on ‘Payment’ Tab and proceed for payment of application fee of ₹750.",
+      "Payment can be made via Debit Cards (RuPay/Visa/MasterCard/Maestro), Credit Cards, Internet Banking, IMPS, Cash Cards/Mobile Wallets.",
+      "On successful payment, an e-Receipt will be generated. Take a printout of the e-Receipt and online Application Form.",
+      "Click on ‘Submit’ button to complete the application process.",
+      "After registering online, take a printout of the system generated online application form."
+    ]
   },
   {
     "id": "megha-nit meghalaya-guest-faculty",
@@ -116,7 +445,7 @@
     "applyOnlineLink": "https://nitm.ac.in/news_details.php?p=1857",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "megha-nesac-junior-research-fellow-project-associate-amp-more",
@@ -133,7 +462,7 @@
     "applyOnlineLink": "https://nesac.gov.in/assets/resources/2026/12/Recruitment-Advertisement-Bilingual-151226_Final.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "megha-meghalaya psc-assistant-engineer-aro-amp-other-last-date-extende",
@@ -145,12 +474,76 @@
     "district": "State Level",
     "vacancies": "20",
     "lastDate": "12-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/meghalaya-psc-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/meghalaya-psc-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/meghalaya-psc-recruitment-2026-27/",
+    "officialWebsite": "https://mpsc.meghalaya.gov.in",
+    "notificationLink": "https://mpsc.meghalaya.gov.in/advt/Advt12Nov2026.pdf",
+    "applyOnlineLink": "https://rpa.meghalaya.gov.in/rpaonline/login",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General/OBC",
+        "fee": "Rs. 460 (for posts 01, 02)"
+      },
+      {
+        "category": "SC/ST (Permanent residents of Meghalaya)",
+        "fee": "Rs. 350 (for posts 03, 04)"
+      },
+      {
+        "category": "Persons with Benchmark Disabilities (PWDs)",
+        "fee": "Rs. 320 (for post 05)"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Application Submission Deadline (Extended Upto)",
+        "date": "12/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Assistant Engineer (Mechanical) under P.W.D (R&B), Meghalaya",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Research Officer in Finance (Economic Affairs) Department",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Athletic Coach under Directorate of Sports & Youth Affairs, Meghalaya",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Junior Archery Coach under Directorate of Sports & Youth Affairs, Meghalaya",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Journalist under Directorate of Information and Public Relations",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates must register on the MPSC website for the first time",
+      "Fill in the required details in the online application form",
+      "Pay the application fee through e-Challan or online payment gateway",
+      "Submit the application before 17:00 hrs on 12th December, 2026",
+      "Candidates who have already registered may log in and apply directly"
+    ]
   },
   {
     "id": "megha-merb-garo-assistant-professor-lecturer-in-khasi",
@@ -167,7 +560,7 @@
     "applyOnlineLink": "https://megeducation.gov.in/edu_dept/notices_and_circulars/2026/KHASI%20&#038;%20GARO%20MERB%20Advertisement.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "megha-dsc-lady-supervisor-female-",
@@ -184,7 +577,7 @@
     "applyOnlineLink": "https://cdn.s3waas.gov.in/s3a67f096809415ca1c9f112d96d27689b/uploads/2026/12/17963692669075.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "megha-khadc-law-officer",
@@ -201,7 +594,7 @@
     "applyOnlineLink": "https://khadc.nic.in/acts_rules_regulations_bills/Notification_update/Law_Officer.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "megha-mati-sweeper-peon-amp-more",
@@ -218,7 +611,7 @@
     "applyOnlineLink": "https://meghalaya.gov.in/sites/default/files/announcement/MATI_7_2015_Vol_II_241_A.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "megha-nec-superintending-engineer-civil-",
@@ -235,6 +628,6 @@
     "applyOnlineLink": "https://necouncil.gov.in/sites/default/files/document-688.pdf",
     "state": "Meghalaya",
     "stateCode": "megha",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   }
 ]

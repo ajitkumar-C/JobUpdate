@@ -9,12 +9,83 @@
     "district": "State Level",
     "vacancies": "71",
     "lastDate": "25-01-27",
-    "officialWebsite": "https://govtjobguru.in/jobs/sikkim-university-teaching-recruitment-2026-27/",
-    "notificationLink": "https://govtjobguru.in/jobs/sikkim-university-teaching-recruitment-2026-27/",
-    "applyOnlineLink": "https://govtjobguru.in/jobs/sikkim-university-teaching-recruitment-2026-27/",
+    "officialWebsite": "https://cus.ac.in",
+    "notificationLink": "https://cus.ac.in/images/content/dynamic/noti/2026/Dec/TEACHING%20ADVERTISEMENT-%202026.pdf",
+    "applyOnlineLink": "https://curec.samarth.ac.in/index.php/search/site/index",
     "state": "Sikkim",
     "stateCode": "sikkim",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General & OBC",
+        "fee": "Rs. 1,000/-"
+      },
+      {
+        "category": "SC/ST/PwBD/Women",
+        "fee": "Nil"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Online Application Start Date",
+        "date": "24/12/2026"
+      },
+      {
+        "event": "Last Date for Online Application Submission",
+        "date": "25/01/2027"
+      },
+      {
+        "event": "Last Date for Receipt of Hard Copies",
+        "date": "01/02/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Professor (Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor (Backlog)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Professor (Regular)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Associate Professor (Regular)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Assistant Professor (Regular)",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Visit the official University website: https://www.cus.ac.in",
+      "Navigate to the online application portal and fill in the application form.",
+      "Upload the duly filled score sheet (PBAS) along with all necessary supporting documents, attested copies of degree certificates, mark sheets, experience certificates, category certificates (if applicable), and publications.",
+      "Pay the application fee as applicable (General &amp; OBC: Rs. 1,000/-; SC/ST/PwBD/Women: Nil).",
+      "Submit the online application on or before 25.01.2027.",
+      "Take a printout of the confirmation email/registration slip and send it along with all documentary evidence to the University so that it reaches by 01.02.2027.",
+      "Clearly write your name, post applied for, department, and application number on the envelope.",
+      "Candidates who previously applied through Appointment Notice No. SU/REG/Estt./F-2/08/2018/VolIX/1331 dated 05.01.2024 need not apply again; they may submit additional documents via hardcopy only on or before 01.02.2027."
+    ]
   },
   {
     "id": "sikkim-sikkim high court-sikkim-judicial-service-entry-level-post-",
@@ -31,7 +102,7 @@
     "applyOnlineLink": "https://hcs.gov.in/hcs/sites/default/files/Notification/Employment%20Notice%2022.12.2026.pdf",
     "state": "Sikkim",
     "stateCode": "sikkim",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "sikkim-coh bermiok-medical-officer",
@@ -48,7 +119,7 @@
     "applyOnlineLink": "https://cau.ac.in/wp-content/uploads/2026/12/cohb_mo.pdf",
     "state": "Sikkim",
     "stateCode": "sikkim",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "sikkim-sikkim university-project-associate-i",
@@ -65,7 +136,7 @@
     "applyOnlineLink": "https://cus.ac.in/images/content/dynamic/noti/2026/Dec/Advt_Dec%2026.pdf",
     "state": "Sikkim",
     "stateCode": "sikkim",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "sikkim-sikkim psc-assistant-engineer",
@@ -82,7 +153,7 @@
     "applyOnlineLink": "https://spsc.sikkim.gov.in/Advertisements/Assistant_Engineer_Agriculture_Add_05_12_2026.pdf",
     "state": "Sikkim",
     "stateCode": "sikkim",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   },
   {
     "id": "sikkim-wcsc&amp;dwd-child-welfare-committee-chairperson-amp-more",
@@ -99,6 +170,6 @@
     "applyOnlineLink": "https://sikkim.gov.in/uploads/EmploymentNotice/Employment_Notice_WCSC&#038;DW_Department_20261205.pdf",
     "state": "Sikkim",
     "stateCode": "sikkim",
-    "scrapedAt": "2026-12-31"
+    "scrapedAt": "2027-01-01"
   }
 ]

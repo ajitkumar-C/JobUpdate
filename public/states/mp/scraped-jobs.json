@@ -1,5 +1,39 @@
 [
   {
+    "id": "mp-mppsc-safety-inspector-of-factories-assistant-director-i",
+    "title": "MPPSC Recruitment 2026 – Safety (Inspector of Factories), Assistant Director Industrial Health Posts",
+    "shortInfo": "MPPSC has announced notification for Safety (Inspector of Factories), Assistant Director Industrial Health posts. Required qualification: B.Tech / B.E. Last date to apply: 14-05-27.",
+    "category": "Latest Jobs",
+    "categoryIcon": "📚",
+    "categoryMarathi": "Latest Jobs",
+    "district": "State Level",
+    "vacancies": "6",
+    "lastDate": "14-05-27",
+    "officialWebsite": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Ass_Director_Industrial_Health_and_Safety_(Inspector_of_Factories)-_2027_Dated_31_12_2026.pdf",
+    "notificationLink": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Ass_Director_Industrial_Health_and_Safety_(Inspector_of_Factories)-_2027_Dated_31_12_2026.pdf",
+    "applyOnlineLink": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Ass_Director_Industrial_Health_and_Safety_(Inspector_of_Factories)-_2027_Dated_31_12_2026.pdf",
+    "state": "Madhya Pradesh",
+    "stateCode": "mp",
+    "scrapedAt": "2027-01-01"
+  },
+  {
+    "id": "mp-iiser bhopal-junior-research-fellow",
+    "title": "IISER Bhopal Recruitment 2026 – Junior Research Fellow Posts",
+    "shortInfo": "IISER Bhopal has announced notification for Junior Research Fellow posts. Required qualification: M.E / M.Tech, B.Tech / B.E. Last date to apply: 25-01-27.",
+    "category": "Others",
+    "categoryIcon": "🏢",
+    "categoryMarathi": "Others",
+    "district": "State Level",
+    "vacancies": "1",
+    "lastDate": "25-01-27",
+    "officialWebsite": "https://www.iiserb.ac.in/assets_external/vacancy/r&#038;d/ed6c03bd2be30d43c4981ddbadee2190.pdf",
+    "notificationLink": "https://www.iiserb.ac.in/assets_external/vacancy/r&#038;d/ed6c03bd2be30d43c4981ddbadee2190.pdf",
+    "applyOnlineLink": "https://www.iiserb.ac.in/assets_external/vacancy/r&#038;d/ed6c03bd2be30d43c4981ddbadee2190.pdf",
+    "state": "Madhya Pradesh",
+    "stateCode": "mp",
+    "scrapedAt": "2027-01-01"
+  },
+  {
     "id": "mp-mppsc-mining-inspector",
     "title": "MPPSC Recruitment 2026 – Mining Inspector Posts",
     "shortInfo": "MPPSC has announced notification for Mining Inspector posts. Required qualification: Degree in Mining Engineering. Last date to apply: 18-04-27.",
@@ -457,12 +491,65 @@
     "district": "State Level",
     "vacancies": "3125",
     "lastDate": "11-01-27",
-    "officialWebsite": "https://chayan.mponline.gov.in/Portal/services/ImageShow.aspx?src=tcTxBFkjvCVFhzMm0U4xCb7Ohs+ELORKItvvzroCej1hXJlFX+4tGvmnQQLtNtzthekmMbM+HOuOzITLhbdSTIjaIKGBcI/HeTMB7IkU3OQ=",
+    "officialWebsite": "https://mpwcdmis.gov.in",
     "notificationLink": "https://chayan.mponline.gov.in/Portal/services/ImageShow.aspx?src=tcTxBFkjvCVFhzMm0U4xCb7Ohs+ELORKItvvzroCej1hXJlFX+4tGvmnQQLtNtzthekmMbM+HOuOzITLhbdSTIjaIKGBcI/HeTMB7IkU3OQ=",
-    "applyOnlineLink": "https://chayan.mponline.gov.in/Portal/services/ImageShow.aspx?src=tcTxBFkjvCVFhzMm0U4xCb7Ohs+ELORKItvvzroCej1hXJlFX+4tGvmnQQLtNtzthekmMbM+HOuOzITLhbdSTIjaIKGBcI/HeTMB7IkU3OQ=",
+    "applyOnlineLink": "https://chayan.mponline.gov.in/Portal/Services/WCDR/links.aspx?langid=en-US&Post=226",
     "state": "Madhya Pradesh",
     "stateCode": "mp",
-    "scrapedAt": "2027-01-01"
+    "scrapedAt": "2027-01-01",
+    "fees": [
+      {
+        "category": "General/OBC",
+        "fee": "As per MP Online portal"
+      },
+      {
+        "category": "SC/ST/Divyang/Women of MP",
+        "fee": "As per MP Online portal"
+      }
+    ],
+    "dates": [
+      {
+        "event": "Starting Date for Apply Online",
+        "date": "31/12/2026"
+      },
+      {
+        "event": "Last Date for Online Application",
+        "date": "11/01/2027"
+      },
+      {
+        "event": "Last Date for Fee Payment",
+        "date": "11/01/2027"
+      },
+      {
+        "event": "Last Date for Final Submission",
+        "date": "13/01/2027"
+      }
+    ],
+    "vacancyList": [
+      {
+        "postName": "Anganwadi Worker",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      },
+      {
+        "postName": "Anganwadi Helper",
+        "count": "",
+        "qualification": "",
+        "ageLimit": "",
+        "payScale": ""
+      }
+    ],
+    "howToApply": [
+      "Candidates must apply online through MP Online portal at https://chayan.mponline.gov.in",
+      "For SC/ST/OBC/Divyang/Women candidates of MP, apply through MP Online portal at https://chayan.mponline.gov.in or through mpwcdmis.gov.in",
+      "Last date for online application: 11.01.2027",
+      "Last date for fee payment: 11.01.2027",
+      "Last date for final submission: 13.01.2027",
+      "For MP Online helpline, contact: 0755-6720208",
+      "For department helpline, contact: 0755-2550909, 2550910"
+    ]
   },
   {
     "id": "mp-aps mhow-tgt-ldc-amp-more",
